@@ -1,0 +1,96 @@
+name: iOS 限免监控
+
+on:
+  schedule:
+    # 每 30 分钟运行一次（UTC）。GitHub Actions 的 cron 最小间隔为 5 分钟。
+    - cron: '*/30 * * * *'
+  workflow_dispatch: # 支持在 Actions 页面手动触发
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**' # 数据提交不回环触发
+
+# 允许 push 回仓库 & 部署 Pages
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# 同一时间只跑一个，避免并发写数据
+concurrency:
+  group: ios-deals
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 运行限免扫描并推送
+        env:
+          # ===== 通知渠道（在仓库 Settings -> Secrets and variables -> Actions 配置）=====
+          BARK_URL: ${{ secrets.BARK_URL }}
+          BARK_GROUP: ${{ vars.BARK_GROUP }}
+          BARK_SOUND: ${{ vars.BARK_SOUND }}
+          PUSHDEER_URL: ${{ secrets.PUSHDEER_URL }}
+          PUSHDEER_KEY: ${{ secrets.PUSHDEER_KEY }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          # ===== 行为配置 =====
+          APP_REGIONS: ${{ vars.APP_REGIONS }} # 例如 cn,hk,us
+          FEED_LIMIT: ${{ vars.FEED_LIMIT }} # 每区抓取的榜单长度，默认 100
+          MAX_DEALS: ${{ vars.MAX_DEALS }} # 前端保留条数，默认 500
+          NOTIFY_ON_FIRST_RUN: ${{ vars.NOTIFY_ON_FIRST_RUN }} # 首次运行是否推送，默认 false
+          SITE_URL: ${{ vars.SITE_URL }} # 前端站点地址，用于推送里的"查看全部"按钮
+        run: node scripts/index.js
+
+      - name: 提交数据到仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "数据无变化，跳过提交"
+            exit 0
+          fi
+          git add data/
+          git commit -m "chore(data): 更新限免数据 $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # 防止并发导致 push 失败，重试几次
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push && break
+            sleep 5
+          done
+
+  # 将仓库部署为 GitHub Pages（静态前端）
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - name: 检出
+        uses: actions/checkout@v4
+
+      - name: 同步到 scan 刚提交的最新 main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上传站点
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+      - name: 部署到 Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

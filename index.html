@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>iOS 限免 · 每日限免推送</title>
+    <meta name="description" content="中国区 / 港区 / 美区 App Store 限免应用实时汇总" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎁%3C/text%3E%3C/svg%3E" />
+    <style>
+      :root {
+        --bg: #f5f5f7;
+        --card: #ffffff;
+        --text: #1d1d1f;
+        --sub: #6e6e73;
+        --line: #e5e5ea;
+        --accent: #ff3b30;
+        --free: #34c759;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.06);
+        --radius: 20px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #000000;
+          --card: #1c1c1e;
+          --text: #f5f5f7;
+          --sub: #98989d;
+          --line: #2c2c2e;
+          --shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+      }
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+          "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
+        line-height: 1.5;
+        padding-bottom: env(safe-area-inset-bottom);
+        min-height: 100vh;
+      }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+
+      /* Header */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: saturate(180%) blur(20px);
+        -webkit-backdrop-filter: saturate(180%) blur(20px);
+        background: color-mix(in srgb, var(--bg) 78%, transparent);
+        border-bottom: 1px solid var(--line);
+      }
+      .head-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 0 10px;
+      }
+      .brand { display: flex; align-items: center; gap: 10px; }
+      .brand h1 { font-size: 19px; margin: 0; letter-spacing: -0.3px; }
+      .brand .logo { font-size: 24px; }
+      .brand small { display: block; font-size: 12px; color: var(--sub); font-weight: 400; }
+      .updated { font-size: 12px; color: var(--sub); text-align: right; white-space: nowrap; }
+
+      /* Tabs */
+      .tabs { display: flex; gap: 8px; padding: 10px 0 12px; overflow-x: auto; scrollbar-width: none; }
+      .tabs::-webkit-scrollbar { display: none; }
+      .tab {
+        flex: 0 0 auto;
+        border: 1px solid var(--line);
+        background: var(--card);
+        color: var(--text);
+        border-radius: 999px;
+        padding: 7px 16px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.15s ease;
+        user-select: none;
+      }
+      .tab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+      .tab .count { opacity: 0.6; font-size: 12px; margin-left: 4px; }
+
+      /* Search */
+      .search {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 9px 12px;
+        margin-bottom: 16px;
+        box-shadow: var(--shadow);
+      }
+      .search input { flex: 1; border: 0; background: transparent; color: var(--text); font-size: 15px; outline: none; }
+      .search svg { opacity: 0.45; flex: 0 0 auto; }
+
+      /* Grid */
+      .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+      @media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+      .card {
+        display: flex;
+        gap: 14px;
+        background: var(--card);
+        border-radius: var(--radius);
+        padding: 14px;
+        box-shadow: var(--shadow);
+        text-decoration: none;
+        color: inherit;
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.12s ease;
+        animation: fadeIn 0.35s ease both;
+      }
+      .card:active { transform: scale(0.985); }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+      .icon {
+        width: 64px; height: 64px; border-radius: 14px; flex: 0 0 auto;
+        object-fit: cover; background: var(--line);
+      }
+      .body { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+      .name { font-weight: 600; font-size: 15px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .artist { font-size: 12.5px; color: var(--sub); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
+      .price-old { font-size: 12.5px; color: var(--sub); text-decoration: line-through; }
+      .price-free {
+        font-size: 13px; font-weight: 700; color: #fff; background: var(--free);
+        padding: 1px 8px; border-radius: 6px; letter-spacing: 0.2px;
+      }
+      .region-badge {
+        position: absolute; top: 10px; right: 10px;
+        font-size: 11px; color: var(--sub);
+      }
+      .rating { font-size: 12px; color: var(--sub); display: inline-flex; align-items: center; gap: 2px; }
+      .rating .star { color: #b35b00; }
+
+      .empty {
+        text-align: center; color: var(--sub); padding: 60px 20px; font-size: 15px; line-height: 1.8;
+      }
+      .empty .big { font-size: 44px; display: block; margin-bottom: 12px; }
+
+      footer { text-align: center; color: var(--sub); font-size: 12px; padding: 32px 0 40px; }
+      footer a { color: var(--sub); }
+      :root {
+        color-scheme: light dark;
+        --bg: #f5f5f7; --card: #fff; --text: #1d1d1f; --sub: #68686f;
+        --line: rgba(29, 29, 31, 0.09); --accent: #2878f0; --free: #187a3e;
+        --shadow: 0 2px 8px rgba(27, 31, 43, 0.035), 0 14px 38px rgba(27, 31, 43, 0.045);
+        --radius: 20px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111114; --card: #1c1c1f; --text: #f5f5f7; --sub: #a1a1a9;
+          --line: rgba(255, 255, 255, 0.10);
+          --shadow: 0 2px 10px rgba(0, 0, 0, 0.12), 0 16px 42px rgba(0, 0, 0, 0.16);
+        }
+      }
+      body { letter-spacing: -0.012em; }
+      .wrap { max-width: 1000px; padding-inline: 26px; }
+      header { background: color-mix(in srgb, var(--bg) 88%, transparent); border-bottom-color: var(--line); }
+      .head-inner { min-height: 68px; padding-block: 12px; }
+      .brand { gap: 12px; }
+      .brand h1 { font-size: 16px; font-weight: 650; letter-spacing: -0.025em; }
+      .brand small { margin-top: 1px; font-size: 11px; }
+      .brand .logo {
+        display: grid; width: 40px; height: 40px; place-items: center;
+        border: 1px solid color-mix(in srgb, var(--accent) 12%, transparent);
+        border-radius: 14px; background: color-mix(in srgb, var(--accent) 8%, var(--card));
+        color: var(--accent); font-size: 20px;
+      }
+      .updated { font-size: 11px; }
+      .tabs { gap: 7px; padding: 0 0 14px; overscroll-behavior-inline: contain; }
+      .tab {
+        min-height: 36px; padding: 7px 13px; border-color: transparent; background: transparent;
+        font-size: 13px; font-weight: 550;
+        transition: background-color 160ms ease, color 160ms ease;
+      }
+      .tab:hover:not(.active) { background: color-mix(in srgb, var(--text) 5%, transparent); }
+      .tab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+      .tab .count { display: inline-block; min-width: 17px; margin-left: 5px; font-variant-numeric: tabular-nums; }
+      .main { min-height: calc(100vh - 180px); }
+      .intro {
+        display: flex; align-items: flex-end; justify-content: space-between; gap: 24px;
+        padding: 55px 0 32px;
+      }
+      .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--sub); font-size: 12px; font-weight: 550; }
+      .eyebrow-dot {
+        width: 7px; height: 7px; border-radius: 50%; background: var(--free);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--free) 12%, transparent);
+      }
+      .intro h2 { margin: 13px 0 7px; font-size: clamp(32px, 5vw, 46px); font-weight: 700; letter-spacing: -0.065em; line-height: 1.13; }
+      .intro h2 span { color: var(--accent); }
+      .intro-copy > p { margin: 0; color: var(--sub); font-size: 14px; }
+      .deal-summary {
+        flex: 0 0 auto; display: flex; align-items: baseline; gap: 9px; padding: 12px 15px;
+        border: 1px solid var(--line); border-radius: 15px;
+        background: color-mix(in srgb, var(--card) 88%, transparent); color: var(--sub); font-size: 12px;
+      }
+      .deal-summary strong { color: var(--text); font-size: 21px; font-variant-numeric: tabular-nums; letter-spacing: -0.05em; }
+      .collection-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 15px; }
+      .collection-title { margin: 0; font-size: 18px; font-weight: 650; letter-spacing: -0.04em; }
+      .collection-note { margin: 3px 0 0; color: var(--sub); font-size: 12px; }
+      .search {
+        flex: 0 1 280px; min-height: 40px; margin: 0; padding: 8px 12px;
+        border-color: var(--line); border-radius: 12px;
+        background: color-mix(in srgb, var(--card) 92%, transparent); box-shadow: none;
+        transition: border-color 160ms ease, box-shadow 160ms ease;
+      }
+      .search:focus-within { border-color: color-mix(in srgb, var(--accent) 48%, var(--line)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent); }
+      .search svg { width: 16px; height: 16px; opacity: 0.53; }
+      .search input { min-width: 0; font-size: 13px; }
+      .search input::placeholder { color: var(--sub); opacity: 0.82; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+      .card {
+        min-height: 112px; align-items: center; gap: 14px; padding: 18px;
+        border: 1px solid var(--line); box-shadow: var(--shadow);
+        animation-duration: 230ms;
+        transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+      }
+      .card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--accent) 22%, var(--line)); box-shadow: 0 5px 14px rgba(27, 31, 43, 0.05), 0 18px 40px rgba(27, 31, 43, 0.065); }
+      .card:active { transform: scale(0.985); }
+      .icon { width: 62px; height: 62px; border: 1px solid rgba(0, 0, 0, 0.055); border-radius: 17px; }
+      .body { gap: 5px; padding-right: 35px; }
+      .name { font-size: 14px; font-weight: 620; line-height: 1.4; }
+      .artist { font-size: 12px; }
+      .row { gap: 7px; }
+      .price-old { font-size: 11px; }
+      .price-free { padding: 3px 8px; border-radius: 999px; font-size: 10px; font-weight: 650; }
+      .region-badge { top: 15px; right: 15px; font-size: 10px; }
+      .rating { font-size: 11px; }
+      .empty { margin-top: 6px; padding: 68px 20px; }
+      .empty .big { font-size: 35px; margin-bottom: 10px; }
+      footer { padding: 40px 16px max(32px, env(safe-area-inset-bottom)); font-size: 11px; }
+      footer a { text-decoration-color: color-mix(in srgb, var(--sub) 40%, transparent); text-underline-offset: 3px; }
+      :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      .card:focus-visible { outline-offset: -3px; border-color: var(--accent); }
+      .search :focus-visible { outline: 0; }
+      [hidden] { display: none !important; }
+      @media (prefers-contrast: more) {
+        :root { --sub: #505057; --line: rgba(29, 29, 31, 0.26); --shadow: none; }
+        .tab:not(.active) { border-color: var(--line); }
+      }
+      @media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+        :root { --sub: #c5c5cc; --line: rgba(255, 255, 255, 0.3); }
+      }
+      @media (prefers-reduced-transparency: reduce) {
+        header { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+        .deal-summary { background: var(--card); }
+      }
+      @media (max-width: 680px) {
+        .wrap { padding-inline: 19px; }
+        .intro { padding-top: 43px; }
+        .grid { gap: 11px; }
+        .card { gap: 12px; padding: 15px; }
+        .icon { width: 56px; height: 56px; border-radius: 15px; }
+        .body { padding-right: 25px; }
+      }
+      @media (max-width: 520px) {
+        .wrap { padding-inline: 18px; }
+        .head-inner { min-height: 63px; }
+        .brand small { font-size: 10px; }
+        .brand .logo { width: 36px; height: 36px; border-radius: 12px; }
+        .updated { max-width: 150px; white-space: normal; font-size: 10px; line-height: 1.4; }
+        .tabs { margin-right: -18px; padding-right: 18px; }
+        .intro { align-items: flex-start; flex-direction: column; gap: 17px; padding: 34px 0 29px; }
+        .intro h2 { margin-top: 11px; font-size: clamp(33px, 9.4vw, 42px); }
+        .intro-copy > p { font-size: 13px; }
+        .deal-summary { padding: 8px 12px; }
+        .deal-summary strong { font-size: 18px; }
+        .collection-head { align-items: stretch; flex-direction: column; gap: 12px; margin-bottom: 13px; }
+        .search { flex-basis: auto; min-height: 42px; }
+        .grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+        .card { min-height: 100px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap head-inner">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">✳</span>
+          <div>
+            <h1>iOS 限免</h1>
+            <small>中国区 · 港区 · 美区</small>
+          </div>
+        </div>
+        <div class="updated" id="updated">加载中…</div>
+      </div>
+      <div class="wrap">
+        <div class="tabs" id="tabs" role="group" aria-label="按地区筛选"></div>
+      </div>
+    </header>
+
+    <main class="wrap main">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>每日发现 · 精选限免</div>
+          <h2 id="intro-title">好应用，<span>趁免费。</span></h2>
+          <p>把值得拥有的 iOS 应用，留在你的数字收藏里。</p>
+        </div>
+        <p class="deal-summary" id="deal-summary" aria-live="polite"></p>
+      </section>
+      <section aria-labelledby="collection-title">
+        <div class="collection-head">
+          <div>
+            <h2 class="collection-title" id="collection-title">正在限免</h2>
+            <p class="collection-note">精选中国区、港区与美区 App Store 应用</p>
+          </div>
+          <label class="search">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <input id="q" type="search" aria-label="搜索应用名称或开发者" placeholder="搜索应用名称或开发者" autocomplete="off" />
+          </label>
+        </div>
+        <div class="grid" id="grid" aria-label="限时免费的应用"></div>
+        <div class="empty" id="empty" role="status" hidden>
+          <span class="big">🍃</span>
+          <strong id="empty-title">正在查找限免应用</strong><br />
+          <span id="empty-message">监控任务定时更新，稍后再来看看。</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      数据来自 App Store 公开榜单 · 每 <span id="interval">30</span> 分钟自动更新<br />
+      <a id="site-link" href="#" hidden>推送配置说明</a>
+    </footer>
+
+    <script>
+      const state = { deals: [], meta: null, region: 'all', q: '', loadError: false };
+      const REGION_META = {
+        cn: { name: '中国区', flag: '🇨🇳' },
+        hk: { name: '港区', flag: '🇭🇰' },
+        us: { name: '美区', flag: '🇺🇸' },
+      };
+
+      async function load() {
+        // 加时间戳规避缓存
+        const bust = `?t=${Date.now()}`;
+        try {
+          const [dealsRes, metaRes] = await Promise.all([
+            fetch(`./data/deals.json${bust}`),
+            fetch(`./data/meta.json${bust}`).catch(() => null),
+          ]);
+          if (!dealsRes.ok) throw new Error(`限免数据请求失败（${dealsRes.status}）`);
+          const dealsDoc = await dealsRes.json();
+          state.deals = Array.isArray(dealsDoc.deals) ? dealsDoc.deals : [];
+          state.loadError = false;
+          if (metaRes && metaRes.ok) state.meta = await metaRes.json().catch(() => null);
+        } catch (e) {
+          console.error('加载数据失败', e);
+          state.loadError = true;
+        }
+        render();
+      }
+
+      function regionInfo(code) {
+        return state.meta?.regions?.find((r) => r.code === code) || REGION_META[code] || { name: code, flag: '🌐' };
+      }
+
+      function renderTabs() {
+        const tabs = document.getElementById('tabs');
+        const counts = { all: state.deals.length };
+        for (const d of state.deals) counts[d.region] = (counts[d.region] || 0) + 1;
+        const regions = state.meta?.regions?.length
+          ? state.meta.regions
+          : Object.entries(REGION_META).map(([code, m]) => ({ code, ...m }));
+
+        const items = [{ code: 'all', name: '全部', flag: '🌐', count: counts.all }];
+        for (const r of regions) items.push({ code: r.code, name: r.name, flag: r.flag, count: counts[r.code] || 0 });
+
+        tabs.innerHTML = items
+          .map(
+            (it) =>
+              `<button class="tab ${state.region === it.code ? 'active' : ''}" data-region="${it.code}" aria-pressed="${state.region === it.code}" type="button">${it.flag} ${esc(it.name)}<span class="count">${it.count}</span></button>`,
+          )
+          .join('');
+        tabs.querySelectorAll('.tab').forEach((btn) =>
+          btn.addEventListener('click', () => {
+            state.region = btn.dataset.region;
+            render();
+          }),
+        );
+      }
+
+      function esc(s) {
+        return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+      }
+
+      function renderCards() {
+        const grid = document.getElementById('grid');
+        const empty = document.getElementById('empty');
+        let list = state.deals;
+        if (state.region !== 'all') list = list.filter((d) => d.region === state.region);
+        if (state.q) {
+          const q = state.q.toLowerCase();
+          list = list.filter(
+            (d) => (d.name || '').toLowerCase().includes(q) || (d.artist || '').toLowerCase().includes(q),
+          );
+        }
+        if (!list.length) {
+          grid.innerHTML = '';
+          empty.hidden = false;
+          const emptyTitle = document.getElementById('empty-title');
+          const emptyMessage = document.getElementById('empty-message');
+          if (state.loadError) {
+            emptyTitle.textContent = '暂时无法加载限免信息';
+            emptyMessage.textContent = '请检查网络连接，稍后重试。';
+          } else if (state.q) {
+            emptyTitle.textContent = '没有找到匹配的应用';
+            emptyMessage.textContent = '试试其他应用名称或开发者。';
+          } else if (state.region !== 'all') {
+            emptyTitle.textContent = '该地区暂时没有限免';
+            emptyMessage.textContent = '切换地区，看看还有哪些应用正在免费。';
+          } else {
+            emptyTitle.textContent = '新一批限免正在路上';
+            emptyMessage.textContent = '监控任务定时更新，稍后再来看看。';
+          }
+          return;
+        }
+        empty.hidden = true;
+        grid.innerHTML = list
+          .map((d, i) => {
+            const r = regionInfo(d.region);
+            const iconFallback = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#dcdce0'/></svg>`)}`;
+            const old = d.originalPriceLabel || (d.originalPrice ? `${r.currencySymbol || ''}${d.originalPrice}` : '付费');
+            const rating = d.rating
+              ? `<span class="rating"><span class="star">★</span>${d.rating.toFixed(1)}${d.ratingCount ? ` (${formatCount(d.ratingCount)})` : ''}</span>`
+              : '';
+            return `
+              <a class="card" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer" style="animation-delay:${Math.min(i * 20, 300)}ms">
+                <span class="region-badge">${r.flag} ${esc(r.name)}</span>
+                <img class="icon" loading="lazy" src="${esc(d.icon || iconFallback)}" onerror="this.src='${iconFallback}'" alt="" />
+                <div class="body">
+                  <div class="name" title="${esc(d.name)}">${esc(d.name)}</div>
+                  <div class="artist">${esc(d.artist || '')}</div>
+                  <div class="row">
+                    <span class="price-old">${esc(old)}</span>
+                    <span class="price-free">免费</span>
+                    ${rating}
+                  </div>
+                </div>
+              </a>`;
+          })
+          .join('');
+      }
+
+      function formatCount(n) {
+        if (n >= 10000) return (n / 10000).toFixed(1) + '万';
+        if (n >= 1000) return (n / 1000).toFixed(1) + 'k';
+        return String(n);
+      }
+
+      function render() {
+        renderTabs();
+        renderCards();
+        document.getElementById('deal-summary').innerHTML =
+          `<strong>${new Intl.NumberFormat('zh-CN').format(state.deals.length)}</strong><span>款应用正在限免</span>`;
+        const updatedEl = document.getElementById('updated');
+        const ts = state.meta?.updatedAt || '';
+        if (ts) {
+          const d = new Date(ts);
+          updatedEl.textContent = `更新于 ${d.toLocaleString('zh-CN', { hour12: false })}`;
+        } else if (state.loadError) {
+          updatedEl.textContent = '暂时无法连接';
+        } else {
+          updatedEl.textContent = state.deals.length ? '' : '暂无数据';
+        }
+      }
+
+      document.getElementById('q').addEventListener('input', (e) => {
+        state.q = e.target.value.trim();
+        renderCards();
+      });
+
+      // 点击卡片时，用 meta.siteUrl 若未设置 App URL
+      load();
+      // 每 5 分钟尝试静默刷新数据
+      setInterval(load, 5 * 60 * 1000);
+    </script>
+  </body>
+</html>

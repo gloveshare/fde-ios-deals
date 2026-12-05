@@ -1,0 +1,11 @@
+{
+  "name": "ios-deals-push",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "iOS 限免监控 + 多通道推送（Bark/PushDeer/飞书/Webhook），纯静态前端展示",
+  "scripts": {
+    "run": "node scripts/index.js",
+    "test:notify": "node scripts/test-notify.js"
+  }
+}
