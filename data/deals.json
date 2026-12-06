@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:55:33.597Z",
+  "updatedAt": "2026-12-06T08:36:05.009Z",
   "total": 303,
   "deals": [
     {
@@ -11,14 +11,11 @@
       "region": "cn",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "443646748",
@@ -29,14 +26,11 @@
       "region": "cn",
       "originalPrice": 298,
       "originalPriceLabel": "",
-      "price": 198,
-      "dealType": "price-drop",
       "rating": 4.34483,
       "ratingCount": 29,
       "genre": "Health & Fitness",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1587301632",
@@ -47,14 +41,11 @@
       "region": "cn",
       "originalPrice": 28,
       "originalPriceLabel": "",
-      "price": 1,
-      "dealType": "price-drop",
       "rating": 4.60767,
       "ratingCount": 339,
       "genre": "Utilities",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6752503669",
@@ -65,14 +56,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 4.44444,
       "ratingCount": 9,
       "genre": "Photo & Video",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1140451547",
@@ -83,14 +71,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Sports",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1551596643",
@@ -101,14 +86,11 @@
       "region": "cn",
       "originalPrice": 9,
       "originalPriceLabel": "",
-      "price": 6,
-      "dealType": "price-drop",
       "rating": 4.82501,
       "ratingCount": 18281,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1437479513",
@@ -119,14 +101,11 @@
       "region": "cn",
       "originalPrice": 15,
       "originalPriceLabel": "",
-      "price": 10,
-      "dealType": "price-drop",
       "rating": 4.60221,
       "ratingCount": 17341,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1159700098",
@@ -137,14 +116,11 @@
       "region": "cn",
       "originalPrice": 30,
       "originalPriceLabel": "",
-      "price": 12,
-      "dealType": "price-drop",
       "rating": 4.74841,
       "ratingCount": 4706,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6450877530",
@@ -155,14 +131,11 @@
       "region": "cn",
       "originalPrice": 12,
       "originalPriceLabel": "",
-      "price": 3,
-      "dealType": "price-drop",
       "rating": 4.67563,
       "ratingCount": 1116,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6819720065",
@@ -173,14 +146,11 @@
       "region": "cn",
       "originalPrice": 98,
       "originalPriceLabel": "",
-      "price": 78,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 9,
       "genre": "Entertainment",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6803329435",
@@ -191,14 +161,11 @@
       "region": "cn",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 47,
-      "dealType": "price-drop",
       "rating": 3.42857,
       "ratingCount": 7,
       "genre": "Photo & Video",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6824686276",
@@ -209,14 +176,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3,
       "ratingCount": 2,
       "genre": "Utilities",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1587301632",
@@ -227,14 +191,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 2.81818,
       "ratingCount": 11,
       "genre": "Utilities",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6752503669",
@@ -245,14 +206,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 2,
       "genre": "Photo & Video",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1140451547",
@@ -263,14 +221,11 @@
       "region": "hk",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Sports",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1619867109",
@@ -281,14 +236,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1159700098",
@@ -299,14 +251,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.61904,
       "ratingCount": 63,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6819720065",
@@ -317,14 +266,11 @@
       "region": "hk",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Entertainment",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6762582312",
@@ -335,14 +281,11 @@
       "region": "hk",
       "originalPrice": 2,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4,
       "ratingCount": 19,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1620202676",
@@ -353,14 +296,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.80356,
       "ratingCount": 112,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6824686276",
@@ -371,14 +311,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 1.84375,
       "ratingCount": 96,
       "genre": "Utilities",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1619867109",
@@ -389,14 +326,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.41667,
       "ratingCount": 12,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1140451547",
@@ -407,14 +341,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Sports",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1587301632",
@@ -425,14 +356,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 3.58696,
       "ratingCount": 46,
       "genre": "Utilities",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1159700098",
@@ -443,14 +371,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.58317,
       "ratingCount": 511,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6752503669",
@@ -461,14 +386,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.60606,
       "ratingCount": 33,
       "genre": "Photo & Video",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6819720065",
@@ -479,14 +401,11 @@
       "region": "us",
       "originalPrice": 14.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Entertainment",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6762582312",
@@ -497,14 +416,11 @@
       "region": "us",
       "originalPrice": 0.29,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 1,
       "ratingCount": 2,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1620202676",
@@ -515,14 +431,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.66012,
       "ratingCount": 1936,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "495937600",
@@ -533,14 +446,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.56285,
       "ratingCount": 899,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1359652100",
@@ -551,14 +461,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.70097,
       "ratingCount": 1341,
       "genre": "Games",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1309638846",
@@ -569,14 +476,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.2619,
       "ratingCount": 42,
       "genre": "Photo & Video",
       "foundAt": "2026-11-02T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1236657805",
@@ -587,14 +491,11 @@
       "region": "cn",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 12,
-      "dealType": "price-drop",
       "rating": 4.8,
       "ratingCount": 45,
       "genre": "Education",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1600925588",
@@ -605,14 +506,11 @@
       "region": "cn",
       "originalPrice": 50,
       "originalPriceLabel": "",
-      "price": 1,
-      "dealType": "price-drop",
       "rating": 4.7937,
       "ratingCount": 1333,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6821872148",
@@ -623,14 +521,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1303222868",
@@ -641,14 +536,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3.625,
       "ratingCount": 8,
       "genre": "Food & Drink",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1020541183",
@@ -659,14 +551,11 @@
       "region": "cn",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.41385,
       "ratingCount": 505,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "931188326",
@@ -677,14 +566,11 @@
       "region": "cn",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.73602,
       "ratingCount": 644,
       "genre": "Finance",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6770101449",
@@ -695,14 +581,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1600925588",
@@ -713,14 +596,11 @@
       "region": "hk",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.82979,
       "ratingCount": 47,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6821872148",
@@ -731,14 +611,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1303222868",
@@ -749,14 +626,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.61904,
       "ratingCount": 42,
       "genre": "Food & Drink",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6760948683",
@@ -767,14 +641,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.7,
       "ratingCount": 20,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1020541183",
@@ -785,14 +656,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.33333,
       "ratingCount": 12,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "931188326",
@@ -803,14 +671,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.46479,
       "ratingCount": 71,
       "genre": "Finance",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6759970821",
@@ -821,14 +686,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6770101449",
@@ -839,14 +701,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1621267448",
@@ -857,14 +716,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Health & Fitness",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1600925588",
@@ -875,14 +731,11 @@
       "region": "us",
       "originalPrice": 7.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.52991,
       "ratingCount": 117,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1020541183",
@@ -893,14 +746,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.66256,
       "ratingCount": 812,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6821872148",
@@ -911,14 +761,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Photo & Video",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6760948683",
@@ -929,14 +776,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.7619,
       "ratingCount": 21,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1303222868",
@@ -947,14 +791,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.88527,
       "ratingCount": 54806,
       "genre": "Food & Drink",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "931188326",
@@ -965,14 +806,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.48768,
       "ratingCount": 203,
       "genre": "Finance",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6786115854",
@@ -983,14 +821,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 5.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6759970821",
@@ -1001,14 +836,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1580067723",
@@ -1019,14 +851,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.25,
       "ratingCount": 40,
       "genre": "Games",
       "foundAt": "2026-11-09T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6760446039",
@@ -1037,14 +866,11 @@
       "region": "cn",
       "originalPrice": 128,
       "originalPriceLabel": "",
-      "price": 98,
-      "dealType": "price-drop",
       "rating": 4.6909,
       "ratingCount": 55,
       "genre": "Reference",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6744430250",
@@ -1055,14 +881,11 @@
       "region": "cn",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 4.5,
       "ratingCount": 2,
       "genre": "Developer Tools",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740698426",
@@ -1073,14 +896,11 @@
       "region": "cn",
       "originalPrice": 11,
       "originalPriceLabel": "",
-      "price": 9.9,
-      "dealType": "price-drop",
       "rating": 4.28244,
       "ratingCount": 131,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1500126852",
@@ -1091,14 +911,11 @@
       "region": "cn",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.28571,
       "ratingCount": 14,
       "genre": "Education",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6747138769",
@@ -1109,14 +926,11 @@
       "region": "cn",
       "originalPrice": 98,
       "originalPriceLabel": "",
-      "price": 68,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Productivity",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6786557574",
@@ -1127,14 +941,11 @@
       "region": "cn",
       "originalPrice": 15,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3,
       "ratingCount": 1,
       "genre": "Utilities",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6749542417",
@@ -1145,14 +956,11 @@
       "region": "cn",
       "originalPrice": 12,
       "originalPriceLabel": "",
-      "price": 9.9,
-      "dealType": "price-drop",
       "rating": 4.85886,
       "ratingCount": 2990,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1662217862",
@@ -1163,14 +971,11 @@
       "region": "cn",
       "originalPrice": 168,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 5,
       "genre": "Utilities",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6760446039",
@@ -1181,14 +986,11 @@
       "region": "hk",
       "originalPrice": 148,
       "originalPriceLabel": "",
-      "price": 118,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Reference",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6479395335",
@@ -1199,14 +1001,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6744430250",
@@ -1217,14 +1016,11 @@
       "region": "hk",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Developer Tools",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1504760106",
@@ -1235,14 +1031,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 2,
-      "dealType": "price-drop",
       "rating": 4.76,
       "ratingCount": 25,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1500126852",
@@ -1253,14 +1046,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 1,
       "ratingCount": 1,
       "genre": "Education",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6743349595",
@@ -1271,14 +1061,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 2.83333,
       "ratingCount": 6,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "924438909",
@@ -1289,14 +1076,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.61864,
       "ratingCount": 236,
       "genre": "Photo & Video",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6747138769",
@@ -1307,14 +1091,11 @@
       "region": "hk",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Productivity",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1453661259",
@@ -1325,14 +1106,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.90909,
       "ratingCount": 11,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6816896250",
@@ -1343,14 +1121,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 4,
       "genre": "Entertainment",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1504000687",
@@ -1361,14 +1136,11 @@
       "region": "hk",
       "originalPrice": 4,
       "originalPriceLabel": "",
-      "price": 2,
-      "dealType": "price-drop",
       "rating": 4.46154,
       "ratingCount": 13,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6786557574",
@@ -1379,14 +1151,11 @@
       "region": "hk",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1580629864",
@@ -1397,14 +1166,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 4.66667,
       "ratingCount": 15,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6758114235",
@@ -1415,14 +1181,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 2,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1575414319",
@@ -1433,14 +1196,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 4.82383,
       "ratingCount": 193,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6449233549",
@@ -1451,14 +1211,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 4.91667,
       "ratingCount": 84,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6480058345",
@@ -1469,14 +1226,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.12,
       "ratingCount": 25,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1439262206",
@@ -1487,14 +1241,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 4.79577,
       "ratingCount": 142,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1642733080",
@@ -1505,14 +1256,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.83638,
       "ratingCount": 929,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6479395335",
@@ -1523,14 +1271,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.33333,
       "ratingCount": 3,
       "genre": "Utilities",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1504760106",
@@ -1541,14 +1286,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0.29,
-      "dealType": "price-drop",
       "rating": 4.67225,
       "ratingCount": 1846,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1500126852",
@@ -1559,14 +1301,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.75309,
       "ratingCount": 81,
       "genre": "Education",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6743349595",
@@ -1577,14 +1316,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4,
       "ratingCount": 12,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1453661259",
@@ -1595,14 +1331,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.91253,
       "ratingCount": 423,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6747138769",
@@ -1613,14 +1346,11 @@
       "region": "us",
       "originalPrice": 12.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Productivity",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6816896250",
@@ -1631,14 +1361,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.625,
       "ratingCount": 192,
       "genre": "Entertainment",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6786557574",
@@ -1649,14 +1376,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1580629864",
@@ -1667,14 +1391,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 7.99,
-      "dealType": "price-drop",
       "rating": 4.81961,
       "ratingCount": 1580,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1575414319",
@@ -1685,14 +1406,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 6.99,
-      "dealType": "price-drop",
       "rating": 4.8777,
       "ratingCount": 5135,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6449233549",
@@ -1703,14 +1421,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 7.99,
-      "dealType": "price-drop",
       "rating": 4.84238,
       "ratingCount": 1345,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1439262206",
@@ -1721,14 +1436,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 4.99,
-      "dealType": "price-drop",
       "rating": 4.87631,
       "ratingCount": 6096,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1642733080",
@@ -1739,14 +1451,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.84615,
       "ratingCount": 611,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6758114235",
@@ -1757,14 +1466,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0.29,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6480058345",
@@ -1775,14 +1481,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.47368,
       "ratingCount": 57,
       "genre": "Games",
       "foundAt": "2026-11-16T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "904280696",
@@ -1793,14 +1496,11 @@
       "region": "cn",
       "originalPrice": 328,
       "originalPriceLabel": "",
-      "price": 229,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "904237743",
@@ -1811,14 +1511,11 @@
       "region": "cn",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 47,
-      "dealType": "price-drop",
       "rating": 4.79345,
       "ratingCount": 5103,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6801866888",
@@ -1829,14 +1526,11 @@
       "region": "cn",
       "originalPrice": 28,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1142623977",
@@ -1847,14 +1541,11 @@
       "region": "cn",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3.99757,
       "ratingCount": 1235,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1447768809",
@@ -1865,14 +1556,11 @@
       "region": "cn",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 4.63415,
       "ratingCount": 82,
       "genre": "Music",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "432850619",
@@ -1883,14 +1571,11 @@
       "region": "cn",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 44,
-      "dealType": "price-drop",
       "rating": 2.78059,
       "ratingCount": 237,
       "genre": "Music",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "953426154",
@@ -1901,14 +1586,11 @@
       "region": "cn",
       "originalPrice": 98,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 4.2557,
       "ratingCount": 219,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1250601531",
@@ -1919,14 +1601,11 @@
       "region": "cn",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 68,
-      "dealType": "price-drop",
       "rating": 4.51366,
       "ratingCount": 183,
       "genre": "Photo & Video",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "441142802",
@@ -1937,14 +1616,11 @@
       "region": "cn",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6751309563",
@@ -1955,14 +1631,11 @@
       "region": "cn",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 15,
-      "dealType": "price-drop",
       "rating": 4.02867,
       "ratingCount": 1081,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "445270462",
@@ -1973,14 +1646,11 @@
       "region": "cn",
       "originalPrice": 168,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3.33333,
       "ratingCount": 9,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1557637265",
@@ -1991,14 +1661,11 @@
       "region": "cn",
       "originalPrice": 30,
       "originalPriceLabel": "",
-      "price": 15,
-      "dealType": "price-drop",
       "rating": 4.73651,
       "ratingCount": 4095,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "904280696",
@@ -2009,14 +1676,11 @@
       "region": "hk",
       "originalPrice": 388,
       "originalPriceLabel": "",
-      "price": 270,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "904237743",
@@ -2027,14 +1691,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 61,
-      "dealType": "price-drop",
       "rating": 4.76659,
       "ratingCount": 437,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6801866888",
@@ -2045,14 +1706,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1142623977",
@@ -2063,14 +1721,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.06121,
       "ratingCount": 49,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6502634839",
@@ -2081,14 +1736,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 3.66667,
       "ratingCount": 3,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1447768809",
@@ -2099,14 +1751,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 4.69231,
       "ratingCount": 13,
       "genre": "Music",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "432850619",
@@ -2117,14 +1766,11 @@
       "region": "hk",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 1,
       "genre": "Music",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "953426154",
@@ -2135,14 +1781,11 @@
       "region": "hk",
       "originalPrice": 149,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 4.45714,
       "ratingCount": 35,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1662217862",
@@ -2153,14 +1796,11 @@
       "region": "hk",
       "originalPrice": 188,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 8,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6749684876",
@@ -2171,14 +1811,11 @@
       "region": "hk",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.66667,
       "ratingCount": 6,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1576521142",
@@ -2189,14 +1826,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.33333,
       "ratingCount": 6,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1250601531",
@@ -2207,14 +1841,11 @@
       "region": "hk",
       "originalPrice": 98,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 4.42307,
       "ratingCount": 26,
       "genre": "Photo & Video",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6466296603",
@@ -2225,14 +1856,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6478843819",
@@ -2243,14 +1871,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.74775,
       "ratingCount": 222,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822746934",
@@ -2261,14 +1886,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6805775608",
@@ -2279,14 +1901,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 5,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "441142802",
@@ -2297,14 +1916,11 @@
       "region": "hk",
       "originalPrice": 128,
       "originalPriceLabel": "",
-      "price": 98,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "445270462",
@@ -2315,14 +1931,11 @@
       "region": "hk",
       "originalPrice": 188,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4,
       "ratingCount": 12,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "904237743",
@@ -2333,14 +1946,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 6.99,
-      "dealType": "price-drop",
       "rating": 4.81702,
       "ratingCount": 28150,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6801866888",
@@ -2351,14 +1961,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 3.49,
-      "dealType": "price-drop",
       "rating": 3,
       "ratingCount": 2,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1142623977",
@@ -2369,14 +1976,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.03268,
       "ratingCount": 153,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "904280696",
@@ -2387,14 +1991,11 @@
       "region": "us",
       "originalPrice": 49.99,
       "originalPriceLabel": "",
-      "price": 34.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "953426154",
@@ -2405,14 +2006,11 @@
       "region": "us",
       "originalPrice": 19.99,
       "originalPriceLabel": "",
-      "price": 11.99,
-      "dealType": "price-drop",
       "rating": 4.63645,
       "ratingCount": 2979,
       "genre": "Productivity",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "951627022",
@@ -2423,14 +2021,11 @@
       "region": "us",
       "originalPrice": 47.99,
       "originalPriceLabel": "",
-      "price": 19.99,
-      "dealType": "price-drop",
       "rating": 4.78665,
       "ratingCount": 22550,
       "genre": "Photo & Video",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6749684876",
@@ -2441,14 +2036,11 @@
       "region": "us",
       "originalPrice": 6.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.81633,
       "ratingCount": 98,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6785438432",
@@ -2459,14 +2051,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.49,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1642139491",
@@ -2477,14 +2066,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 0.49,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 1,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1250601531",
@@ -2495,14 +2081,11 @@
       "region": "us",
       "originalPrice": 12.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 4.58124,
       "ratingCount": 874,
       "genre": "Photo & Video",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1576521142",
@@ -2513,14 +2096,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.82979,
       "ratingCount": 47,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6466296603",
@@ -2531,14 +2111,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.63809,
       "ratingCount": 105,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1444636541",
@@ -2549,14 +2126,11 @@
       "region": "us",
       "originalPrice": 39.99,
       "originalPriceLabel": "",
-      "price": 29.99,
-      "dealType": "price-drop",
       "rating": 4.54206,
       "ratingCount": 3887,
       "genre": "Photo & Video",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6478843819",
@@ -2567,14 +2141,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 2.49,
-      "dealType": "price-drop",
       "rating": 4.40711,
       "ratingCount": 253,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822746934",
@@ -2585,14 +2156,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6805775608",
@@ -2603,14 +2171,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 1.19,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6760122905",
@@ -2621,14 +2186,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 1,
       "ratingCount": 1,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6748056918",
@@ -2639,14 +2201,11 @@
       "region": "us",
       "originalPrice": 7.99,
       "originalPriceLabel": "",
-      "price": 4.99,
-      "dealType": "price-drop",
       "rating": 4.01154,
       "ratingCount": 520,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6746152489",
@@ -2657,14 +2216,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6753102218",
@@ -2675,14 +2231,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 1,
       "ratingCount": 1,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "445270462",
@@ -2693,14 +2246,11 @@
       "region": "us",
       "originalPrice": 23.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1291429551",
@@ -2711,14 +2261,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.73536,
       "ratingCount": 427,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1474716211",
@@ -2729,14 +2276,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.77644,
       "ratingCount": 2013,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6444400410",
@@ -2747,14 +2291,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.33783,
       "ratingCount": 2223,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1380582804",
@@ -2765,14 +2306,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 2.6,
       "ratingCount": 15,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1453808408",
@@ -2783,14 +2321,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.30508,
       "ratingCount": 295,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1271620263",
@@ -2801,14 +2336,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.60476,
       "ratingCount": 210,
       "genre": "Games",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "510249014",
@@ -2819,14 +2351,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.85881,
       "ratingCount": 85,
       "genre": "Utilities",
       "foundAt": "2026-11-23T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6834208556",
@@ -2837,14 +2366,11 @@
       "region": "cn",
       "originalPrice": 45,
       "originalPriceLabel": "",
-      "price": 30,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Travel",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6816097524",
@@ -2855,14 +2381,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Weather",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6792524904",
@@ -2873,14 +2396,11 @@
       "region": "cn",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 24,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6834179800",
@@ -2891,14 +2411,11 @@
       "region": "cn",
       "originalPrice": 34,
       "originalPriceLabel": "",
-      "price": 25,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822194774",
@@ -2909,14 +2426,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 15,
-      "dealType": "price-drop",
       "rating": 4.5,
       "ratingCount": 2,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6819090967",
@@ -2927,14 +2441,11 @@
       "region": "cn",
       "originalPrice": 28,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6763518834",
@@ -2945,14 +2456,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 3.83333,
       "ratingCount": 6,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1575364575",
@@ -2963,14 +2471,11 @@
       "region": "cn",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 3,
-      "dealType": "price-drop",
       "rating": 4.375,
       "ratingCount": 8,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "596026805",
@@ -2981,14 +2486,11 @@
       "region": "cn",
       "originalPrice": 78,
       "originalPriceLabel": "",
-      "price": 38,
-      "dealType": "price-drop",
       "rating": 3.81818,
       "ratingCount": 33,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1438243180",
@@ -2999,14 +2501,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 15,
-      "dealType": "price-drop",
       "rating": 4.4375,
       "ratingCount": 48,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1309638846",
@@ -3017,14 +2516,11 @@
       "region": "cn",
       "originalPrice": 15,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.27273,
       "ratingCount": 66,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1524418421",
@@ -3035,14 +2531,11 @@
       "region": "cn",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1534488108",
@@ -3053,14 +2546,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1561849298",
@@ -3071,14 +2561,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1464666446",
@@ -3089,14 +2576,11 @@
       "region": "cn",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 1,
-      "dealType": "price-drop",
       "rating": 4.68539,
       "ratingCount": 534,
       "genre": "Navigation",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6749824842",
@@ -3107,14 +2591,11 @@
       "region": "cn",
       "originalPrice": 98,
       "originalPriceLabel": "",
-      "price": 52,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1537057699",
@@ -3125,14 +2606,11 @@
       "region": "cn",
       "originalPrice": 128,
       "originalPriceLabel": "",
-      "price": 68,
-      "dealType": "price-drop",
       "rating": 4.825,
       "ratingCount": 80,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "592398757",
@@ -3143,14 +2621,11 @@
       "region": "cn",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 3.66667,
       "ratingCount": 3,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1062022008",
@@ -3161,14 +2636,11 @@
       "region": "cn",
       "originalPrice": 198,
       "originalPriceLabel": "",
-      "price": 131,
-      "dealType": "price-drop",
       "rating": 4.62821,
       "ratingCount": 2800,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1033342465",
@@ -3179,14 +2651,11 @@
       "region": "cn",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 4.2732,
       "ratingCount": 582,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1549126927",
@@ -3197,14 +2666,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Health & Fitness",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1269488509",
@@ -3215,14 +2681,11 @@
       "region": "cn",
       "originalPrice": 15,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 25,
       "genre": "Entertainment",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6742457882",
@@ -3233,14 +2696,11 @@
       "region": "cn",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 13,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Graphics & Design",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6832405958",
@@ -3251,14 +2711,11 @@
       "region": "cn",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 6,
-      "dealType": "price-drop",
       "rating": 3.18182,
       "ratingCount": 22,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6811795155",
@@ -3269,14 +2726,11 @@
       "region": "cn",
       "originalPrice": 33.8,
       "originalPriceLabel": "",
-      "price": 16.8,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Lifestyle",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6834208556",
@@ -3287,14 +2741,11 @@
       "region": "hk",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Travel",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6816097524",
@@ -3305,14 +2756,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Weather",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6792524904",
@@ -3323,14 +2771,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822285409",
@@ -3341,14 +2786,11 @@
       "region": "hk",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "News",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6834179800",
@@ -3359,14 +2801,11 @@
       "region": "hk",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 48,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6828960722",
@@ -3377,14 +2816,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822194774",
@@ -3395,14 +2831,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 2,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6819090967",
@@ -3413,14 +2846,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6763518834",
@@ -3431,14 +2861,11 @@
       "region": "hk",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 4.5,
       "ratingCount": 2,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1005098334",
@@ -3449,14 +2876,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 4.72973,
       "ratingCount": 37,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6786115854",
@@ -3467,14 +2891,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 48,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6476489377",
@@ -3485,14 +2906,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1575364575",
@@ -3503,14 +2921,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 2,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1434690170",
@@ -3521,14 +2936,11 @@
       "region": "hk",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6738282698",
@@ -3539,14 +2951,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3.7,
       "ratingCount": 10,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1448849222",
@@ -3557,14 +2966,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 4.42957,
       "ratingCount": 142,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1659903900",
@@ -3575,14 +2981,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6503088710",
@@ -3593,14 +2996,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 4.66667,
       "ratingCount": 3,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "596026805",
@@ -3611,14 +3011,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 42,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 10,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1438243180",
@@ -3629,14 +3026,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.42856,
       "ratingCount": 7,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1309638846",
@@ -3647,14 +3041,11 @@
       "region": "hk",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 3.85714,
       "ratingCount": 7,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1524418421",
@@ -3665,14 +3056,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 1,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1534488108",
@@ -3683,14 +3071,11 @@
       "region": "hk",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1561849298",
@@ -3701,14 +3086,11 @@
       "region": "hk",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "342115564",
@@ -3719,14 +3101,11 @@
       "region": "hk",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.50769,
       "ratingCount": 65,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6813841355",
@@ -3737,14 +3116,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 7,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1465288147",
@@ -3755,14 +3131,11 @@
       "region": "hk",
       "originalPrice": 88,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 3.88889,
       "ratingCount": 9,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6445992619",
@@ -3773,14 +3146,11 @@
       "region": "hk",
       "originalPrice": 78,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 4.25,
       "ratingCount": 4,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6749824842",
@@ -3791,14 +3161,11 @@
       "region": "hk",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 58,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6748572801",
@@ -3809,14 +3176,11 @@
       "region": "hk",
       "originalPrice": 50,
       "originalPriceLabel": "",
-      "price": 19,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740349855",
@@ -3827,14 +3191,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6478572512",
@@ -3845,14 +3206,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 28,
-      "dealType": "price-drop",
       "rating": 4.94444,
       "ratingCount": 18,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740349587",
@@ -3863,14 +3221,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1571643809",
@@ -3881,14 +3236,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.88525,
       "ratingCount": 61,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1537057699",
@@ -3899,14 +3251,11 @@
       "region": "hk",
       "originalPrice": 148,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 4.91667,
       "ratingCount": 12,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "592398757",
@@ -3917,14 +3266,11 @@
       "region": "hk",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 2.5,
       "ratingCount": 2,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1642715290",
@@ -3935,14 +3281,11 @@
       "region": "hk",
       "originalPrice": 78,
       "originalPriceLabel": "",
-      "price": 15,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 4,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1062022008",
@@ -3953,14 +3296,11 @@
       "region": "hk",
       "originalPrice": 228,
       "originalPriceLabel": "",
-      "price": 118,
-      "dealType": "price-drop",
       "rating": 4.7562,
       "ratingCount": 927,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1033342465",
@@ -3971,14 +3311,11 @@
       "region": "hk",
       "originalPrice": 58,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 4.12727,
       "ratingCount": 55,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1481181827",
@@ -3989,14 +3326,11 @@
       "region": "hk",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "549432607",
@@ -4007,14 +3341,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.26667,
       "ratingCount": 30,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1592505377",
@@ -4025,14 +3356,11 @@
       "region": "hk",
       "originalPrice": 78,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 4.69231,
       "ratingCount": 13,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740349666",
@@ -4043,14 +3371,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1369179088",
@@ -4061,14 +3386,11 @@
       "region": "hk",
       "originalPrice": 48,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 4.75166,
       "ratingCount": 302,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1549126927",
@@ -4079,14 +3401,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Health & Fitness",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1236657805",
@@ -4097,14 +3416,11 @@
       "region": "hk",
       "originalPrice": 22,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.66667,
       "ratingCount": 6,
       "genre": "Education",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1479808939",
@@ -4115,14 +3431,11 @@
       "region": "hk",
       "originalPrice": 8,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 3.66667,
       "ratingCount": 3,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1269488509",
@@ -4133,14 +3446,11 @@
       "region": "hk",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Entertainment",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1672085276",
@@ -4151,14 +3461,11 @@
       "region": "hk",
       "originalPrice": 188,
       "originalPriceLabel": "",
-      "price": 148,
-      "dealType": "price-drop",
       "rating": 4.46666,
       "ratingCount": 15,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6743115658",
@@ -4169,14 +3476,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 16,
-      "dealType": "price-drop",
       "rating": 3.78571,
       "ratingCount": 28,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6811795155",
@@ -4187,14 +3491,11 @@
       "region": "hk",
       "originalPrice": 44,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Lifestyle",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1287138671",
@@ -4205,14 +3506,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 9,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1389752090",
@@ -4223,14 +3521,11 @@
       "region": "hk",
       "originalPrice": 68,
       "originalPriceLabel": "",
-      "price": 32,
-      "dealType": "price-drop",
       "rating": 4.44,
       "ratingCount": 525,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6819090967",
@@ -4241,14 +3536,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1448849222",
@@ -4259,14 +3551,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 4.51014,
       "ratingCount": 1578,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1438243180",
@@ -4277,14 +3566,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.26042,
       "ratingCount": 288,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6830056796",
@@ -4295,14 +3581,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6813841355",
@@ -4313,14 +3596,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.84354,
       "ratingCount": 473,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1465288147",
@@ -4331,14 +3611,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.26667,
       "ratingCount": 225,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6445992619",
@@ -4349,14 +3626,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 243,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6749824842",
@@ -4367,14 +3641,11 @@
       "region": "us",
       "originalPrice": 14.99,
       "originalPriceLabel": "",
-      "price": 7.49,
-      "dealType": "price-drop",
       "rating": 4.56452,
       "ratingCount": 124,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6748572801",
@@ -4385,14 +3656,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740349855",
@@ -4403,14 +3671,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.14473,
       "ratingCount": 152,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6478572512",
@@ -4421,14 +3686,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 3.89,
-      "dealType": "price-drop",
       "rating": 4.61599,
       "ratingCount": 125,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740349587",
@@ -4439,14 +3701,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 3.88109,
       "ratingCount": 698,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1571643809",
@@ -4457,14 +3716,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.89696,
       "ratingCount": 165,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1537057699",
@@ -4475,14 +3731,11 @@
       "region": "us",
       "originalPrice": 17.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 4.73065,
       "ratingCount": 672,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1524418421",
@@ -4493,14 +3746,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.2,
       "ratingCount": 10,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1534488108",
@@ -4511,14 +3761,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.58621,
       "ratingCount": 29,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1561849298",
@@ -4529,14 +3776,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.81818,
       "ratingCount": 11,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1642715290",
@@ -4547,14 +3791,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.125,
       "ratingCount": 24,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1062022008",
@@ -4565,14 +3806,11 @@
       "region": "us",
       "originalPrice": 29.99,
       "originalPriceLabel": "",
-      "price": 19.99,
-      "dealType": "price-drop",
       "rating": 4.74706,
       "ratingCount": 24868,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1481181827",
@@ -4583,14 +3821,11 @@
       "region": "us",
       "originalPrice": 8.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 3.33333,
       "ratingCount": 12,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "342115564",
@@ -4601,14 +3836,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.7415,
       "ratingCount": 4561,
       "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "549432607",
@@ -4619,14 +3851,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.56497,
       "ratingCount": 354,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1592505377",
@@ -4637,14 +3866,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 4.23898,
       "ratingCount": 703,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6740349666",
@@ -4655,14 +3881,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.02436,
       "ratingCount": 1560,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1422480068",
@@ -4673,14 +3896,11 @@
       "region": "us",
       "originalPrice": 14.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.56902,
       "ratingCount": 3267,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "592398757",
@@ -4691,14 +3911,11 @@
       "region": "us",
       "originalPrice": 6.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 3.72632,
       "ratingCount": 95,
       "genre": "Music",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1033342465",
@@ -4709,14 +3926,11 @@
       "region": "us",
       "originalPrice": 6.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.25196,
       "ratingCount": 1528,
       "genre": "Utilities",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1369179088",
@@ -4727,14 +3941,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 4.85066,
       "ratingCount": 9803,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1549126927",
@@ -4745,14 +3956,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Health & Fitness",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1236657805",
@@ -4763,14 +3971,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.75904,
       "ratingCount": 166,
       "genre": "Education",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6743115658",
@@ -4781,14 +3986,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 2.49,
-      "dealType": "price-drop",
       "rating": 4.04031,
       "ratingCount": 918,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1479808939",
@@ -4799,14 +4001,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 5,
       "ratingCount": 12,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1269488509",
@@ -4817,14 +4016,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Entertainment",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1672085276",
@@ -4835,14 +4031,11 @@
       "region": "us",
       "originalPrice": 24,
       "originalPriceLabel": "",
-      "price": 19,
-      "dealType": "price-drop",
       "rating": 4.68895,
       "ratingCount": 344,
       "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6811795155",
@@ -4853,14 +4046,11 @@
       "region": "us",
       "originalPrice": 19.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 3,
       "genre": "Lifestyle",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1287138671",
@@ -4871,14 +4061,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.61203,
       "ratingCount": 665,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1389752090",
@@ -4889,14 +4076,11 @@
       "region": "us",
       "originalPrice": 8.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.80446,
       "ratingCount": 12504,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1441522083",
@@ -4907,14 +4091,11 @@
       "region": "cn",
       "originalPrice": 28,
       "originalPriceLabel": "",
-      "price": 12,
-      "dealType": "price-drop",
       "rating": 4.70721,
       "ratingCount": 222,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1447509164",
@@ -4925,14 +4106,11 @@
       "region": "cn",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Medical",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6746649752",
@@ -4943,14 +4121,11 @@
       "region": "cn",
       "originalPrice": 15,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.55,
       "ratingCount": 20,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "364876095",
@@ -4961,14 +4136,11 @@
       "region": "cn",
       "originalPrice": 98,
       "originalPriceLabel": "",
-      "price": 68,
-      "dealType": "price-drop",
       "rating": 3.95918,
       "ratingCount": 98,
       "genre": "Business",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1441522083",
@@ -4979,14 +4151,11 @@
       "region": "hk",
       "originalPrice": 32,
       "originalPriceLabel": "",
-      "price": 18,
-      "dealType": "price-drop",
       "rating": 4.6875,
       "ratingCount": 16,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1447509164",
@@ -4997,14 +4166,11 @@
       "region": "hk",
       "originalPrice": 38,
       "originalPriceLabel": "",
-      "price": 22,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 2,
       "genre": "Medical",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6469419567",
@@ -5015,14 +4181,11 @@
       "region": "hk",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 8,
-      "dealType": "price-drop",
       "rating": 4.33333,
       "ratingCount": 3,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6746649752",
@@ -5033,14 +4196,11 @@
       "region": "hk",
       "originalPrice": 18,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.45455,
       "ratingCount": 11,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "364876095",
@@ -5051,14 +4211,11 @@
       "region": "hk",
       "originalPrice": 118,
       "originalPriceLabel": "",
-      "price": 88,
-      "dealType": "price-drop",
       "rating": 4.34091,
       "ratingCount": 44,
       "genre": "Business",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1441522083",
@@ -5069,14 +4226,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.48485,
       "ratingCount": 33,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1447509164",
@@ -5087,14 +4241,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 4.51149,
       "ratingCount": 174,
       "genre": "Medical",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6469419567",
@@ -5105,14 +4256,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.36275,
       "ratingCount": 510,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6746649752",
@@ -5123,14 +4271,11 @@
       "region": "us",
       "originalPrice": 1.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.93333,
       "ratingCount": 30,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "966489322",
@@ -5141,14 +4286,11 @@
       "region": "us",
       "originalPrice": 14.99,
       "originalPriceLabel": "",
-      "price": 12.99,
-      "dealType": "price-drop",
       "rating": 4.36538,
       "ratingCount": 52,
       "genre": "Lifestyle",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "364876095",
@@ -5159,14 +4301,11 @@
       "region": "us",
       "originalPrice": 14.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 4.50196,
       "ratingCount": 1789,
       "genre": "Business",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6834208556",
@@ -5177,14 +4316,11 @@
       "region": "us",
       "originalPrice": 14.99,
       "originalPriceLabel": "",
-      "price": 9.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Travel",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6816097524",
@@ -5195,14 +4331,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 5,
       "ratingCount": 1,
       "genre": "Weather",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6792524904",
@@ -5213,14 +4346,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 3.69,
-      "dealType": "price-drop",
       "rating": 3.66667,
       "ratingCount": 3,
       "genre": "Productivity",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822285409",
@@ -5231,14 +4361,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "News",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6834179800",
@@ -5249,14 +4376,11 @@
       "region": "us",
       "originalPrice": 7.99,
       "originalPriceLabel": "",
-      "price": 5.99,
-      "dealType": "price-drop",
       "rating": 0,
       "ratingCount": 0,
       "genre": "Utilities",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6828960722",
@@ -5267,14 +4391,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.60606,
       "ratingCount": 33,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6822194774",
@@ -5285,14 +4406,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4.52597,
       "ratingCount": 154,
       "genre": "Productivity",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6763518834",
@@ -5303,14 +4421,11 @@
       "region": "us",
       "originalPrice": 5.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 4.76712,
       "ratingCount": 73,
       "genre": "Music",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1005098334",
@@ -5321,14 +4436,11 @@
       "region": "us",
       "originalPrice": 4.99,
       "originalPriceLabel": "",
-      "price": 2.99,
-      "dealType": "price-drop",
       "rating": 4.45432,
       "ratingCount": 416,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6476489377",
@@ -5339,14 +4451,11 @@
       "region": "us",
       "originalPrice": 3.99,
       "originalPriceLabel": "",
-      "price": 1.99,
-      "dealType": "price-drop",
       "rating": 4,
       "ratingCount": 7,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1575364575",
@@ -5357,14 +4466,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0.49,
-      "dealType": "price-drop",
       "rating": 4.74359,
       "ratingCount": 78,
       "genre": "Music",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1434690170",
@@ -5375,14 +4481,11 @@
       "region": "us",
       "originalPrice": 8.99,
       "originalPriceLabel": "",
-      "price": 3.99,
-      "dealType": "price-drop",
       "rating": 2.46153,
       "ratingCount": 26,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6738282698",
@@ -5393,14 +4496,11 @@
       "region": "us",
       "originalPrice": 0.99,
       "originalPriceLabel": "",
-      "price": 0,
-      "dealType": "paid-to-free",
       "rating": 4.10092,
       "ratingCount": 109,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "1659903900",
@@ -5411,14 +4511,11 @@
       "region": "us",
       "originalPrice": 2.99,
       "originalPriceLabel": "",
-      "price": 0.99,
-      "dealType": "price-drop",
       "rating": 4.5,
       "ratingCount": 10,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "6503088710",
@@ -5429,14 +4526,11 @@
       "region": "us",
       "originalPrice": 9.99,
       "originalPriceLabel": "",
-      "price": 6.99,
-      "dealType": "price-drop",
       "rating": 4.03704,
       "ratingCount": 54,
       "genre": "Games",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     },
     {
       "id": "596026805",
@@ -5447,14 +4541,11 @@
       "region": "us",
       "originalPrice": 10.99,
       "originalPriceLabel": "",
-      "price": 5.49,
-      "dealType": "price-drop",
       "rating": 4.70855,
       "ratingCount": 1544,
       "genre": "Photo & Video",
       "foundAt": "2026-11-30T12:00:00.000Z",
-      "ended": false,
-      "source": "backfill"
+      "notified": false
     }
   ]
 }
