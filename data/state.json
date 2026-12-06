@@ -1,0 +1,2706 @@
+{
+  "paidSeen": {
+    "cn": {
+      "388624839": {
+        "id": "388624839",
+        "name": "扫描全能王 - 官方出品1元畅用版，扫描PDF文件，文字识别",
+        "artist": "Linguan Data",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "432850619": {
+        "id": "432850619",
+        "name": "FL Studio Mobile",
+        "artist": "Image Line Software",
+        "price": 88,
+        "priceLabel": "¥88.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "469338840": {
+        "id": "469338840",
+        "name": "飞常准PRO-全球航班查询机票酒店预订",
+        "artist": "FEEYO.COM E-COMMERCE CORP.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "530425820": {
+        "id": "530425820",
+        "name": "东方财富领先版-财经资讯&股票开户",
+        "artist": "东方财富信息股份有限公司",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "598581396": {
+        "id": "598581396",
+        "name": "Kingdom Rush Frontiers 塔防史诗冒险",
+        "artist": "Ironhide S.A.",
+        "price": 15,
+        "priceLabel": "¥15.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "768160271": {
+        "id": "768160271",
+        "name": "航旅纵横PRO-民航官方直销平台",
+        "artist": "China Travelsky Technology Limited",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "807317212": {
+        "id": "807317212",
+        "name": "每日精选-天文地理人文自然之美&摄影",
+        "artist": "北京上下四方文化有限公司",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "901738789": {
+        "id": "901738789",
+        "name": "地下城堡: 炼金术师的魔幻之旅",
+        "artist": "XIAMEN TAOJIN INTERACTIVE NETWORK CO.,LTD",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "904237743": {
+        "id": "904237743",
+        "name": "Things 3",
+        "artist": "Cultured Code GmbH & Co. KG",
+        "price": 68,
+        "priceLabel": "¥68.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "916366645": {
+        "id": "916366645",
+        "name": "Procreate Pocket",
+        "artist": "Savage Interactive Pty Ltd",
+        "price": 38,
+        "priceLabel": "¥38.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "935528099": {
+        "id": "935528099",
+        "name": "同步音律",
+        "artist": "秋驰 张",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "954724812": {
+        "id": "954724812",
+        "name": "同花顺至尊版-股票软件",
+        "artist": "Zhejiang Royalflush Cloud Software Co., Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "959272198": {
+        "id": "959272198",
+        "name": "指尖帝国",
+        "artist": "Suzhou Xinda thinking Software Technology Co. Ltd.",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "982227026": {
+        "id": "982227026",
+        "name": "聚爆Implosion",
+        "artist": "chengdu longyuan Network Technology Co. Ltd.",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1028950091": {
+        "id": "1028950091",
+        "name": "贪婪洞窟",
+        "artist": "AvalonGames",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1062745479": {
+        "id": "1062745479",
+        "name": "HeartWatch: 心脏和活动监测器",
+        "artist": "Tantsissa",
+        "price": 38,
+        "priceLabel": "¥38.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1077639630": {
+        "id": "1077639630",
+        "name": "说剑The Swords",
+        "artist": "X.D. Network Inc.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1095903651": {
+        "id": "1095903651",
+        "name": "【到了吗】-线下约会·甜蛙·约K歌、看电影、密室逃脱...",
+        "artist": "鹏 郑",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1099088440": {
+        "id": "1099088440",
+        "name": "火柴人联盟2",
+        "artist": "Xiamen Stickgame Technology Co.,Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1110646984": {
+        "id": "1110646984",
+        "name": "地下城堡2: 黑暗觉醒",
+        "artist": "XIAMEN TAOJIN INTERACTIVE NETWORK CO.,LTD",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1134805859": {
+        "id": "1134805859",
+        "name": "迷失岛",
+        "artist": "COTTONGAME Network Technology Co., Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1152396902": {
+        "id": "1152396902",
+        "name": "凤凰新闻专业版",
+        "artist": "Beijing TianyingJiuzhou Network Technology Co. Ltd",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1157863540": {
+        "id": "1157863540",
+        "name": "泰拉瑞亚",
+        "artist": "X.D. Network Inc.",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1164801111": {
+        "id": "1164801111",
+        "name": "AutoSleep - 苹果手表睡眠监测，睡觉记录及智能闹钟",
+        "artist": "Tantsissa",
+        "price": 38,
+        "priceLabel": "¥38.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1197275827": {
+        "id": "1197275827",
+        "name": "金十数据专业版-为交易而生",
+        "artist": "Guangzhou Jinshi Information and Technology Co., Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1217732174": {
+        "id": "1217732174",
+        "name": "TA - 一对一聊天，遇见对的人",
+        "artist": "奕鑫 史",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1238778050": {
+        "id": "1238778050",
+        "name": "纪念碑谷2",
+        "artist": "ustwo games",
+        "price": 24,
+        "priceLabel": "¥24.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1246083840": {
+        "id": "1246083840",
+        "name": "荒野日记：孤岛",
+        "artist": "Suzhou sector 51 Network Technology Co., Ltd.",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "1261944766": {
+        "id": "1261944766",
+        "name": "Alook浏览器 - 8倍速",
+        "artist": "Baoding Lehuo Network Technology Co., Ltd.",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1271620263": {
+        "id": "1271620263",
+        "name": "艾希 - ICEY",
+        "artist": "X.D. Network Inc.",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1329434099": {
+        "id": "1329434099",
+        "name": "乱斗堂3",
+        "artist": "Obsidian Games",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1339516665": {
+        "id": "1339516665",
+        "name": "奥特曼传奇英雄VIP版",
+        "artist": "Global Mobile Games",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1361473095": {
+        "id": "1361473095",
+        "name": "喵斯快跑",
+        "artist": "peropero",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1437479513": {
+        "id": "1437479513",
+        "name": "逃脱者：困境突围",
+        "artist": "East2west Network Tech. Co. Ltd.",
+        "price": 10,
+        "priceLabel": "¥10.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1439723850": {
+        "id": "1439723850",
+        "name": "时间规划局 - 倒计时与提醒事项",
+        "artist": "霞 王",
+        "price": 3,
+        "priceLabel": "¥3.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1458460469": {
+        "id": "1458460469",
+        "name": "人类跌落梦境",
+        "artist": "X.D. Network Inc.",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1459076631": {
+        "id": "1459076631",
+        "name": "隐形守护者",
+        "artist": "Tencent Technology (Chengdu) Co., Ltd.",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "1459749978": {
+        "id": "1459749978",
+        "name": "List背单词",
+        "artist": "文华 肖",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "1464850921": {
+        "id": "1464850921",
+        "name": "每日英语阅读",
+        "artist": "Shanghai Qianyan Network Co,ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1476649036": {
+        "id": "1476649036",
+        "name": "帕斯卡契约",
+        "artist": "Giant Global",
+        "price": 35,
+        "priceLabel": "¥35.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "1517349382": {
+        "id": "1517349382",
+        "name": "群雄时代 - 单机三国战棋策略游戏",
+        "artist": "Yanyue Games",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1523446532": {
+        "id": "1523446532",
+        "name": "重生细胞",
+        "artist": "Shanghai Hode Information Technology Co.,Ltd.",
+        "price": 30,
+        "priceLabel": "¥30.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1531462734": {
+        "id": "1531462734",
+        "name": "桂林字牌手机版",
+        "artist": "广西拓米网络科技有限公司",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1544190466": {
+        "id": "1544190466",
+        "name": "避难所：生存",
+        "artist": "East2west Network Tech. Co. Ltd.",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1544722749": {
+        "id": "1544722749",
+        "name": "拣爱",
+        "artist": "GUANGZHOU CHIYE CO., LIMITED",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1551263854": {
+        "id": "1551263854",
+        "name": "打金传奇:官方正版 搬砖回收永不关服超爆加强版，传奇王者霸业",
+        "artist": "Guangzhou Chuangxiang Information Technology Co., Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1551596643": {
+        "id": "1551596643",
+        "name": "模拟地铁",
+        "artist": "East2west Network Tech. Co. Ltd.",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1576329230": {
+        "id": "1576329230",
+        "name": "传奇1.76官方正版盛大首发(重置版)今日开服送点卡迷失传说",
+        "artist": "Guangzhou Fenglin Information Technology Co., Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1578203914": {
+        "id": "1578203914",
+        "name": "电子宠物机",
+        "artist": "Funsora LIMITED",
+        "price": 15,
+        "priceLabel": "¥15.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1600873673": {
+        "id": "1600873673",
+        "name": "炭炭背单词｜四六级考研等英语单词学习",
+        "artist": "清远炭炭科技有限公司",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1614200925": {
+        "id": "1614200925",
+        "name": "部落与弯刀",
+        "artist": "X.D. Network Inc.",
+        "price": 25,
+        "priceLabel": "¥25.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1625289361": {
+        "id": "1625289361",
+        "name": "空气投篮",
+        "artist": "AIRGO LIMITED",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1635315427": {
+        "id": "1635315427",
+        "name": "暖雪",
+        "artist": "Shanghai Hode Information Technology Co.,Ltd.",
+        "price": 25,
+        "priceLabel": "¥25.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1659211813": {
+        "id": "1659211813",
+        "name": "动森圈圈",
+        "artist": "Beijing Stardust Universal Technology Co., Ltd.",
+        "price": 28,
+        "priceLabel": "¥28.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "1659316190": {
+        "id": "1659316190",
+        "name": "钢铁战队(R)",
+        "artist": "East2west Network Tech. Co. Ltd.",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1661419573": {
+        "id": "1661419573",
+        "name": "atvTools",
+        "artist": "Oleksandr Hamlii",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "1671505630": {
+        "id": "1671505630",
+        "name": "迷失岛外传南瓜镇",
+        "artist": "COTTONGAME Network Technology Co., Ltd.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "6834809690": {
+        "id": "6834809690",
+        "name": "DeepHarness",
+        "artist": "少波 陈",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6755228041": {
+        "id": "6755228041",
+        "name": "潜水员戴夫",
+        "artist": "X.D. Network Inc.",
+        "price": 30,
+        "priceLabel": "¥30.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6740246950": {
+        "id": "6740246950",
+        "name": "花皮 - 同城约会，无面具社交，解压释放正念素颜",
+        "artist": "燕芳 罗",
+        "price": 9.9,
+        "priceLabel": "¥9.90",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6448477521": {
+        "id": "6448477521",
+        "name": "BiuBiuBiu - 空气枪",
+        "artist": "承远 李",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6833608280": {
+        "id": "6833608280",
+        "name": "FarView 远迹",
+        "artist": "Haoran Song",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6838599710": {
+        "id": "6838599710",
+        "name": "Pulsie",
+        "artist": "武汉挑灯文化传媒有限公司",
+        "price": 9.9,
+        "priceLabel": "¥9.90",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6749045841": {
+        "id": "6749045841",
+        "name": "王国保卫战5",
+        "artist": "East2west Network Tech. Co. Ltd.",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6737795387": {
+        "id": "6737795387",
+        "name": "鬼谷八荒",
+        "artist": "Guangzhou Dahuang Network Technology Co., Ltd.",
+        "price": 28,
+        "priceLabel": "¥28.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6822574853": {
+        "id": "6822574853",
+        "name": "饭耳 - Watch全天录音智能体",
+        "artist": "佳文 石",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6743148949": {
+        "id": "6743148949",
+        "name": "盛世天下：女王的游戏",
+        "artist": "Shenzhen Tencent Tianyou Technology Ltd",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6753931080": {
+        "id": "6753931080",
+        "name": "小小梦魇",
+        "artist": "Hong Kong Leyuan Interactive Entertainment Technology Company Limited",
+        "price": 24,
+        "priceLabel": "¥24.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6741474933": {
+        "id": "6741474933",
+        "name": "Berry胶片相机 - 韩系自拍神器",
+        "artist": "Seungyun Kim",
+        "price": 15,
+        "priceLabel": "¥15.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6443786927": {
+        "id": "6443786927",
+        "name": "全面憨憨战争模拟器",
+        "artist": "X.D. Network Inc.",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6766922910": {
+        "id": "6766922910",
+        "name": "悟饭游戏厅-经典游戏大全",
+        "artist": "兴 罗",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6502489827": {
+        "id": "6502489827",
+        "name": "大侠立志传",
+        "artist": "X.D. Network Inc.",
+        "price": 25,
+        "priceLabel": "¥25.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6757729278": {
+        "id": "6757729278",
+        "name": "劫后公司",
+        "artist": "DIVASKY LIMITED",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6749542417": {
+        "id": "6749542417",
+        "name": "迷雾北境",
+        "artist": "厦门快爆游网络科技有限公司",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6752631667": {
+        "id": "6752631667",
+        "name": "召唤三国:锦绣江山",
+        "artist": "APNGame",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6756657026": {
+        "id": "6756657026",
+        "name": "高塔旅人-巴别塔圣歌",
+        "artist": "厦门快爆游网络科技有限公司",
+        "price": 24,
+        "priceLabel": "¥24.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6831588472": {
+        "id": "6831588472",
+        "name": "手机警报器Pro",
+        "artist": "继亨 徐",
+        "price": 10,
+        "priceLabel": "¥10.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6825181273": {
+        "id": "6825181273",
+        "name": "AltoPaint: Oil & Watercolor",
+        "artist": "High Line Labs LLC",
+        "price": 38,
+        "priceLabel": "¥38.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6751309563": {
+        "id": "6751309563",
+        "name": "火山的女儿：再度重逢",
+        "artist": "X.D. Network Inc.",
+        "price": 18,
+        "priceLabel": "¥18.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6504854196": {
+        "id": "6504854196",
+        "name": "下一站江湖Ⅱ",
+        "artist": "Chengdu Yimoxuan Network Technology Co., Ltd",
+        "price": 9.9,
+        "priceLabel": "¥9.90",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6444782083": {
+        "id": "6444782083",
+        "name": "王国保卫战4",
+        "artist": "East2west Network Tech. Co. Ltd.",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6746777407": {
+        "id": "6746777407",
+        "name": "魔法工艺",
+        "artist": "Shanghai Hode Information Technology Co.,Ltd.",
+        "price": 25,
+        "priceLabel": "¥25.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6760693468": {
+        "id": "6760693468",
+        "name": "对不起，我是警察",
+        "artist": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6832405958": {
+        "id": "6832405958",
+        "name": "指尖乐器－腕上演奏",
+        "artist": "竞元 黎",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6814210373": {
+        "id": "6814210373",
+        "name": "Auday - Watch全天AI录音",
+        "artist": "航江 郭",
+        "price": 68,
+        "priceLabel": "¥68.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6740115177": {
+        "id": "6740115177",
+        "name": "破门而入：行动小队",
+        "artist": "厦门快爆游网络科技有限公司",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6499125531": {
+        "id": "6499125531",
+        "name": "完蛋！我被美女包围了！",
+        "artist": "GUANGZHOU XIAOYOU CONTENT INTERACTIVE ENTERTAINMENT CO., LTD.",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6752695482": {
+        "id": "6752695482",
+        "name": "莫比乌斯之恋 - 真人悬疑恋爱互动影游",
+        "artist": "天津思索信科软件科技有限公司",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6810281811": {
+        "id": "6810281811",
+        "name": "悟空游戏厅-悟饭经典版模拟器",
+        "artist": "思容 姚",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6747717070": {
+        "id": "6747717070",
+        "name": "VoidLink",
+        "artist": "伟敏 张",
+        "price": 12,
+        "priceLabel": "¥12.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6756336898": {
+        "id": "6756336898",
+        "name": "三国英雄传奇-开局千抽自选SSR",
+        "artist": "锐 赵",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6756371706": {
+        "id": "6756371706",
+        "name": "逻辑练习扫雷无广告·2048·数独·华容道·俄罗斯方块·数和",
+        "artist": "哲庆 史",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6775828757": {
+        "id": "6775828757",
+        "name": "新世界：暗影成双",
+        "artist": "ALT Lab",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6742782416": {
+        "id": "6742782416",
+        "name": "空气PiuPiu枪-iWatch解压枪械名枪声狙击手枪模拟器",
+        "artist": "轻时空(济南)信息科技有限公司",
+        "price": 3,
+        "priceLabel": "¥3.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.807Z"
+      },
+      "6757433259": {
+        "id": "6757433259",
+        "name": "勇敢幻想-创新碰撞卡牌·放置三国挂机·新国风q版剪纸",
+        "artist": "HNQYGAME",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "6639610182": {
+        "id": "6639610182",
+        "name": "武士零",
+        "artist": "厦门快爆游网络科技有限公司",
+        "price": 24,
+        "priceLabel": "¥24.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "6808677259": {
+        "id": "6808677259",
+        "name": "腕温周期-睡觉测温看例假排卵月经体温曲线",
+        "artist": "福荣 贺",
+        "price": 8,
+        "priceLabel": "¥8.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "6759942571": {
+        "id": "6759942571",
+        "name": "百炼仙途-高爆率仙侠大世界渡劫飞升手游",
+        "artist": "FYGame",
+        "price": 1,
+        "priceLabel": "¥1.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "6553988080": {
+        "id": "6553988080",
+        "name": "筑梦水乡-治愈解压建造",
+        "artist": "厦门快爆游网络科技有限公司",
+        "price": 6,
+        "priceLabel": "¥6.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      },
+      "6828296696": {
+        "id": "6828296696",
+        "name": "方寸文明",
+        "artist": "BD Games",
+        "price": 7,
+        "priceLabel": "¥7.00",
+        "currency": "CNY",
+        "lastSeen": "2026-12-06T04:15:57.808Z"
+      }
+    },
+    "hk": {
+      "364876095": {
+        "id": "364876095",
+        "name": "Jump Desktop (RDP, VNC, Fluid)",
+        "artist": "Phase Five Systems",
+        "price": 118,
+        "priceLabel": "HK$ 118.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "373493387": {
+        "id": "373493387",
+        "name": "AnkiMobile Flashcards",
+        "artist": "Anki Software, LLC",
+        "price": 188,
+        "priceLabel": "HK$ 188.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "449735650": {
+        "id": "449735650",
+        "name": "鱷魚小頑皮愛洗澡",
+        "artist": "Disney",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "479516143": {
+        "id": "479516143",
+        "name": "Minecraft",
+        "artist": "Mojang",
+        "price": 56,
+        "priceLabel": "HK$ 56.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "510119487": {
+        "id": "510119487",
+        "name": "AnatomyMapp",
+        "artist": "Books of Discovery",
+        "price": 148,
+        "priceLabel": "HK$ 148.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "525818839": {
+        "id": "525818839",
+        "name": "Plague Inc. (瘟疫公司)",
+        "artist": "Ndemic Creations",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "578448682": {
+        "id": "578448682",
+        "name": "Grand Theft Auto: Vice City",
+        "artist": "Rockstar Games",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "578665578": {
+        "id": "578665578",
+        "name": "《Threema》- 安全即時通訊工具",
+        "artist": "Threema GmbH",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "598581396": {
+        "id": "598581396",
+        "name": "Kingdom Rush Frontiers 塔防生存戰爭",
+        "artist": "Ironhide S.A.",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "625334537": {
+        "id": "625334537",
+        "name": "Geometry Dash",
+        "artist": "RobTop Games AB",
+        "price": 32,
+        "priceLabel": "HK$ 32.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "763692274": {
+        "id": "763692274",
+        "name": "Grand Theft Auto: San Andreas",
+        "artist": "Rockstar Games",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "792638268": {
+        "id": "792638268",
+        "name": "合戰忍者村物語",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "828392046": {
+        "id": "828392046",
+        "name": "Teach Your Monster to Read",
+        "artist": "Teach Your Monster",
+        "price": 68,
+        "priceLabel": "HK$ 68.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "837860959": {
+        "id": "837860959",
+        "name": "迷你地鐵",
+        "artist": "Dinosaur Polo Club",
+        "price": 32,
+        "priceLabel": "HK$ 32.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "860809977": {
+        "id": "860809977",
+        "name": "Fongo World Edition",
+        "artist": "Fongo Inc.",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "892298572": {
+        "id": "892298572",
+        "name": "進攻的勇士",
+        "artist": "Buff Studio Co.Ltd.",
+        "price": 3,
+        "priceLabel": "HK$ 3.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "904237743": {
+        "id": "904237743",
+        "name": "Things 3",
+        "artist": "Cultured Code GmbH & Co. KG",
+        "price": 88,
+        "priceLabel": "HK$ 88.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "916366645": {
+        "id": "916366645",
+        "name": "Procreate Pocket",
+        "artist": "Savage Interactive Pty Ltd",
+        "price": 48,
+        "priceLabel": "HK$ 48.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "932747118": {
+        "id": "932747118",
+        "name": "Shadowrocket",
+        "artist": "Shadow Launch Technology Limited",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1012298403": {
+        "id": "1012298403",
+        "name": "Don't Starve: Pocket Edition",
+        "artist": "Klei",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1114127463": {
+        "id": "1114127463",
+        "name": "王權 (Reigns)",
+        "artist": "Devolver",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1118115766": {
+        "id": "1118115766",
+        "name": "Bloons TD 6",
+        "artist": "Ninja Kiwi",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1129429340": {
+        "id": "1129429340",
+        "name": "RaceChrono Pro",
+        "artist": "RaceChrono Oy",
+        "price": 148,
+        "priceLabel": "HK$ 148.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1164801111": {
+        "id": "1164801111",
+        "name": "AutoSleep – 在手錶上追蹤睡眠",
+        "artist": "Tantsissa",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1166143148": {
+        "id": "1166143148",
+        "name": "暴力街區2",
+        "artist": "Black Pearl Games Limited",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1239299402": {
+        "id": "1239299402",
+        "name": "Street Fighter IV CE",
+        "artist": "CAPCOM",
+        "price": 40,
+        "priceLabel": "HK$ 40.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1261944766": {
+        "id": "1261944766",
+        "name": "Alook瀏覽器 - 8倍速",
+        "artist": "Baoding Lehuo Network Technology Co., Ltd.",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1290687550": {
+        "id": "1290687550",
+        "name": "Cytus II",
+        "artist": "Rayark International Limited",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1321340307": {
+        "id": "1321340307",
+        "name": "夏日水上樂園物語",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1373567447": {
+        "id": "1373567447",
+        "name": "Loon",
+        "artist": "Loon Lab Limited",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1406710800": {
+        "id": "1406710800",
+        "name": "Stardew Valley",
+        "artist": "ConcernedApe",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1439886655": {
+        "id": "1439886655",
+        "name": "Cultist Simulator",
+        "artist": "Playdigious",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1443988620": {
+        "id": "1443988620",
+        "name": "Quantumult X",
+        "artist": "Cross Utility Ltd",
+        "price": 88,
+        "priceLabel": "HK$ 88.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1444761746": {
+        "id": "1444761746",
+        "name": "RFS - Real Flight Simulator",
+        "artist": "RORTOS SRL",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1450144092": {
+        "id": "1450144092",
+        "name": "三國志天下布武 - 單機戰棋策略遊戲",
+        "artist": "Yanyue Games",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1504000687": {
+        "id": "1504000687",
+        "name": "雙人遊戲 2 Player Offline Games",
+        "artist": "Anthony Harvey",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1517281887": {
+        "id": "1517281887",
+        "name": "Baba Is You",
+        "artist": "Hempuli",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1531654315": {
+        "id": "1531654315",
+        "name": "画師牆紙",
+        "artist": "道杰 林",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1566275194": {
+        "id": "1566275194",
+        "name": "森林露營物語",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1596063349": {
+        "id": "1596063349",
+        "name": "Stash",
+        "artist": "STASH NETWORKS LIMITED",
+        "price": 48,
+        "priceLabel": "HK$ 48.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1609910024": {
+        "id": "1609910024",
+        "name": "泰拉瑞亞",
+        "artist": "X.D. Network Inc.",
+        "price": 28,
+        "priceLabel": "HK$ 28.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1621853947": {
+        "id": "1621853947",
+        "name": "Loop ◈",
+        "artist": "TEAM CHILI S.C.",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1622869542": {
+        "id": "1622869542",
+        "name": "Kingdom Rush 5: Alliance TD",
+        "artist": "Ironhide S.A.",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1631867592": {
+        "id": "1631867592",
+        "name": "珍寶機場物語",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1642139491": {
+        "id": "1642139491",
+        "name": "東京電車",
+        "artist": "masahiro goto",
+        "price": 3,
+        "priceLabel": "HK$ 3.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1659271912": {
+        "id": "1659271912",
+        "name": "東京電車２",
+        "artist": "masahiro goto",
+        "price": 4,
+        "priceLabel": "HK$ 4.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "1668755109": {
+        "id": "1668755109",
+        "name": "Brotato:Premium",
+        "artist": "Erabit Studios",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6832066524": {
+        "id": "6832066524",
+        "name": "삼국지 군웅혈전",
+        "artist": "WOO GEUN KIM",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6502453075": {
+        "id": "6502453075",
+        "name": "Balatro",
+        "artist": "Playstack Ltd",
+        "price": 75,
+        "priceLabel": "HK$ 75.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6821326318": {
+        "id": "6821326318",
+        "name": "JockeyBox：騎師賽馬遊戲",
+        "artist": "BOX LLC (Japan)",
+        "price": 48,
+        "priceLabel": "HK$ 48.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6822194774": {
+        "id": "6822194774",
+        "name": "TypeDraw",
+        "artist": "Trautmann & Dorre GbR Shaped Agency",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6766557247": {
+        "id": "6766557247",
+        "name": "Sky Routes: 航空公司經營",
+        "artist": "Yves Flueckiger",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6741474933": {
+        "id": "6741474933",
+        "name": "Berry底片相機 - 韓系奶霜感攝影",
+        "artist": "Seungyun Kim",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6815756255": {
+        "id": "6815756255",
+        "name": "在地城入口來場戰術對決吧。",
+        "artist": "Makio Abe",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6471479898": {
+        "id": "6471479898",
+        "name": "Cat Calendar：日曆 & 行事曆 & 時間管理",
+        "artist": "Nicole Cat",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6786246807": {
+        "id": "6786246807",
+        "name": "時尚購物中心物語",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6759664029": {
+        "id": "6759664029",
+        "name": "Kingdom Rush 6: Genesis TD",
+        "artist": "Ironhide S.A.",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6838187792": {
+        "id": "6838187792",
+        "name": "異世界防線",
+        "artist": "JUNYONG YOU",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6800287771": {
+        "id": "6800287771",
+        "name": "Crownfall：自動探索刷寶RPG",
+        "artist": "KOKI HONDA",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6771652722": {
+        "id": "6771652722",
+        "name": "ONE PIECE 海洋盛宴",
+        "artist": "Bandai Namco Entertainment Inc.",
+        "price": 98,
+        "priceLabel": "HK$ 98.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6752607219": {
+        "id": "6752607219",
+        "name": "Warhammer Survivors",
+        "artist": "Auroch Digital Ltd",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6817019580": {
+        "id": "6817019580",
+        "name": "Door Kickers 2",
+        "artist": "KILLHOUSE GAMES SRL",
+        "price": 88,
+        "priceLabel": "HK$ 88.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6759556305": {
+        "id": "6759556305",
+        "name": "輕鬆省錢 - 記帳預算",
+        "artist": "Persnormal",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6810914372": {
+        "id": "6810914372",
+        "name": "來地下城入口露營吧。",
+        "artist": "Makio Abe",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6468845068": {
+        "id": "6468845068",
+        "name": "GTA: San Andreas – 最終版",
+        "artist": "Rockstar Games",
+        "price": 158,
+        "priceLabel": "HK$ 158.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6670749900": {
+        "id": "6670749900",
+        "name": "再戰江湖 - 金庸群俠傳MOD復刻",
+        "artist": "Suzhou Sweet potato network technology Co.,Ltd",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6474194438": {
+        "id": "6474194438",
+        "name": "饑荒聯機版",
+        "artist": "Playdigious",
+        "price": 88,
+        "priceLabel": "HK$ 88.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6826860555": {
+        "id": "6826860555",
+        "name": "Stray Cat Days：貓旅館經營",
+        "artist": "Mun Wai Lee",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6785550835": {
+        "id": "6785550835",
+        "name": "LomoHi 菲林相機",
+        "artist": "Tsz Chung Chau",
+        "price": 3,
+        "priceLabel": "HK$ 3.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6825995553": {
+        "id": "6825995553",
+        "name": "Ember Outpost: Colony Sim",
+        "artist": "Denys Dertwinkel",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6748751735": {
+        "id": "6748751735",
+        "name": "Servant of the Lake",
+        "artist": "Rusty Lake",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6816896250": {
+        "id": "6816896250",
+        "name": "Tiny Computers",
+        "artist": "Fountain Interactive Ltd",
+        "price": 32,
+        "priceLabel": "HK$ 32.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6741892043": {
+        "id": "6741892043",
+        "name": "女王的遊戲：盛世天下",
+        "artist": "Sixjoy Hong Kong Limited",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6751397514": {
+        "id": "6751397514",
+        "name": "PDF掃瞄器 - 極速簡單PDF文件掃瞄 超高清導出PDF",
+        "artist": "Tsz Chung Chau",
+        "price": 3,
+        "priceLabel": "HK$ 3.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6456751953": {
+        "id": "6456751953",
+        "name": "MyTan - AI Bot",
+        "artist": "清远炭炭科技有限公司",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6763747722": {
+        "id": "6763747722",
+        "name": "Knight & Dragon Side Story",
+        "artist": "Chiori Nakagawa",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6478843819": {
+        "id": "6478843819",
+        "name": "家園、異星與獵人",
+        "artist": "Black Pearl Games Limited",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6775108560": {
+        "id": "6775108560",
+        "name": "消防處投考全攻略",
+        "artist": "SUET MUI NG",
+        "price": 128,
+        "priceLabel": "HK$ 128.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6761811652": {
+        "id": "6761811652",
+        "name": "折言",
+        "artist": "Kodansha Ltd.",
+        "price": 32,
+        "priceLabel": "HK$ 32.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6831618502": {
+        "id": "6831618502",
+        "name": "假裝鋼琴：手錶空氣樂器",
+        "artist": "天雄 王",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6755103808": {
+        "id": "6755103808",
+        "name": "VoidLink - Extreme",
+        "artist": "伟敏 张",
+        "price": 15,
+        "priceLabel": "HK$ 15.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6547834967": {
+        "id": "6547834967",
+        "name": "動物森友會 口袋露營廣場 集合版",
+        "artist": "Nintendo Co., Ltd.",
+        "price": 118,
+        "priceLabel": "HK$ 118.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6503427918": {
+        "id": "6503427918",
+        "name": "前進！！英雄戰隊物語DX",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6830056796": {
+        "id": "6830056796",
+        "name": "詛咒武器庫 CURSED ARSENAL：割草肉鴿",
+        "artist": "Junghee Lee",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6828347986": {
+        "id": "6828347986",
+        "name": "Ripple Player",
+        "artist": "Recital Records Ltd",
+        "price": 38,
+        "priceLabel": "HK$ 38.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6738534883": {
+        "id": "6738534883",
+        "name": "Console Remote",
+        "artist": "莼乾 沈",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6749560544": {
+        "id": "6749560544",
+        "name": "魔王城物語",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6744878177": {
+        "id": "6744878177",
+        "name": "探險異星飛行隊",
+        "artist": "Kairosoft Co.,Ltd",
+        "price": 22,
+        "priceLabel": "HK$ 22.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6473001577": {
+        "id": "6473001577",
+        "name": "Aerofly FS Global",
+        "artist": "IPACS",
+        "price": 32,
+        "priceLabel": "HK$ 32.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6763737180": {
+        "id": "6763737180",
+        "name": "YoungPhoto - 質感構圖相機",
+        "artist": "Seungyun Kim",
+        "price": 18,
+        "priceLabel": "HK$ 18.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6841396712": {
+        "id": "6841396712",
+        "name": "ipodME | Offline Music Player",
+        "artist": "Ecologicalm UAB",
+        "price": 32,
+        "priceLabel": "HK$ 32.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6754314772": {
+        "id": "6754314772",
+        "name": "Monster Hunter Puzzles Furever",
+        "artist": "CAPCOM",
+        "price": 148,
+        "priceLabel": "HK$ 148.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6802547078": {
+        "id": "6802547078",
+        "name": "社署投考全攻略 SWDReady",
+        "artist": "SUET MUI NG",
+        "price": 128,
+        "priceLabel": "HK$ 128.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6479307181": {
+        "id": "6479307181",
+        "name": "靈體偵測器: 能量、超自然感測雷達",
+        "artist": "Kai Chi Tsao",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6788134172": {
+        "id": "6788134172",
+        "name": "Poppy Playtime Chapter 5",
+        "artist": "Mob Entertainment, Inc",
+        "price": 58,
+        "priceLabel": "HK$ 58.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6761328517": {
+        "id": "6761328517",
+        "name": "地牢深處",
+        "artist": "GameCoaster",
+        "price": 48,
+        "priceLabel": "HK$ 48.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6747665848": {
+        "id": "6747665848",
+        "name": "TimeGlean - 重要事情日曆 & 回憶日記",
+        "artist": "Nicole Cat",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6502623166": {
+        "id": "6502623166",
+        "name": "金武江湖 - 單機金庸群俠傳復刻",
+        "artist": "Suzhou Sweet potato network technology Co.,Ltd",
+        "price": 2,
+        "priceLabel": "HK$ 2.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      },
+      "6788989728": {
+        "id": "6788989728",
+        "name": "EasyTier",
+        "artist": "Chengdu Yisitai Technology Co., Ltd.",
+        "price": 8,
+        "priceLabel": "HK$ 8.00",
+        "currency": "HKD",
+        "lastSeen": "2026-12-06T04:15:58.904Z"
+      }
+    },
+    "us": {
+      "288419283": {
+        "id": "288419283",
+        "name": "RadarScope",
+        "artist": "Base Velocity, LLC",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "294934058": {
+        "id": "294934058",
+        "name": "HotSchedules",
+        "artist": "HotSchedules",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "298206806": {
+        "id": "298206806",
+        "name": "iReal Pro",
+        "artist": "Technimo LLC",
+        "price": 21.99,
+        "priceLabel": "$21.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "317809458": {
+        "id": "317809458",
+        "name": "LiveATC Air Radio",
+        "artist": "Dave Pascoe",
+        "price": 5.99,
+        "priceLabel": "$5.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "364876095": {
+        "id": "364876095",
+        "name": "Jump Desktop (RDP, VNC, Fluid)",
+        "artist": "Phase Five Systems",
+        "price": 14.99,
+        "priceLabel": "$14.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "373493387": {
+        "id": "373493387",
+        "name": "AnkiMobile Flashcards",
+        "artist": "Anki Software, LLC",
+        "price": 24.99,
+        "priceLabel": "$24.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "404990064": {
+        "id": "404990064",
+        "name": "SkyView®",
+        "artist": "Terminal Eleven LLC",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "405835358": {
+        "id": "405835358",
+        "name": "MilGPS",
+        "artist": "Cascode Labs Pty Ltd",
+        "price": 12.99,
+        "priceLabel": "$12.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "432850619": {
+        "id": "432850619",
+        "name": "FL Studio Mobile",
+        "artist": "Image Line Software",
+        "price": 14.99,
+        "priceLabel": "$14.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "443321291": {
+        "id": "443321291",
+        "name": "CCW – Concealed Carry 50 State",
+        "artist": "Workman Consulting LLC",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "449735650": {
+        "id": "449735650",
+        "name": "Where's My Water?",
+        "artist": "Disney",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "454086751": {
+        "id": "454086751",
+        "name": "Flick Home Run !",
+        "artist": "infinity pocket",
+        "price": 0.29,
+        "priceLabel": "$0.29",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "459313476": {
+        "id": "459313476",
+        "name": "Tenuto",
+        "artist": "musictheory.net",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "479516143": {
+        "id": "479516143",
+        "name": "Minecraft: Play with Friends!",
+        "artist": "Mojang",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "479662730": {
+        "id": "479662730",
+        "name": "Grand Theft Auto III",
+        "artist": "Rockstar Games",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "497716362": {
+        "id": "497716362",
+        "name": "TonalEnergy Tuner & Metronome",
+        "artist": "TonalEnergy, Inc",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "525818839": {
+        "id": "525818839",
+        "name": "Plague Inc.",
+        "artist": "Ndemic Creations",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "549105915": {
+        "id": "549105915",
+        "name": "True Skate",
+        "artist": "True Axis",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "563718995": {
+        "id": "563718995",
+        "name": "Bloons TD 5",
+        "artist": "Ninja Kiwi",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "575154654": {
+        "id": "575154654",
+        "name": "Pou",
+        "artist": "Zakeh Limited",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "578448682": {
+        "id": "578448682",
+        "name": "Grand Theft Auto: Vice City",
+        "artist": "Rockstar Games",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "578665578": {
+        "id": "578665578",
+        "name": "Threema. The Secure Messenger",
+        "artist": "Threema GmbH",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "586149216": {
+        "id": "586149216",
+        "name": "Monash FODMAP Diet",
+        "artist": "Monash University",
+        "price": 7.99,
+        "priceLabel": "$7.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "600626116": {
+        "id": "600626116",
+        "name": "Papa's Burgeria To Go!",
+        "artist": "Flipline Studios",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "623592465": {
+        "id": "623592465",
+        "name": "Heads Up!",
+        "artist": "Warner Bros.",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "625334537": {
+        "id": "625334537",
+        "name": "Geometry Dash",
+        "artist": "RobTop Games AB",
+        "price": 3.99,
+        "priceLabel": "$3.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "640364616": {
+        "id": "640364616",
+        "name": "Terraria",
+        "artist": "505 Games (US), Inc.",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "763692274": {
+        "id": "763692274",
+        "name": "Grand Theft Auto: San Andreas",
+        "artist": "Rockstar Games",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "824305459": {
+        "id": "824305459",
+        "name": "Papa's Freezeria To Go!",
+        "artist": "Flipline Studios",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "891194610": {
+        "id": "891194610",
+        "name": "Earn to Die 2",
+        "artist": "Not Doppler",
+        "price": 0.29,
+        "priceLabel": "$0.29",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "892347083": {
+        "id": "892347083",
+        "name": "FORScan Lite - for Ford, Mazda",
+        "artist": "Aleksei Savin",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "904237743": {
+        "id": "904237743",
+        "name": "Things 3",
+        "artist": "Cultured Code GmbH & Co. KG",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "912536422": {
+        "id": "912536422",
+        "name": "Five Nights at Freddy's",
+        "artist": "CLICKTEAM LLC USA",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "916366645": {
+        "id": "916366645",
+        "name": "Procreate Pocket",
+        "artist": "Savage Interactive Pty Ltd",
+        "price": 5.99,
+        "priceLabel": "$5.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "925494667": {
+        "id": "925494667",
+        "name": "Papa's Pizzeria To Go!",
+        "artist": "Flipline Studios",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "932747118": {
+        "id": "932747118",
+        "name": "Shadowrocket",
+        "artist": "Shadow Launch Technology Limited",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "941143328": {
+        "id": "941143328",
+        "name": "Five Nights at Freddy's 2",
+        "artist": "CLICKTEAM LLC USA",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "963034692": {
+        "id": "963034692",
+        "name": "Streaks",
+        "artist": "Crunchy Bagel",
+        "price": 5.99,
+        "priceLabel": "$5.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1010311475": {
+        "id": "1010311475",
+        "name": "QuickBend: Conduit Bending",
+        "artist": "Bret Hardman",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1012298403": {
+        "id": "1012298403",
+        "name": "Don't Starve: Pocket Edition",
+        "artist": "Klei",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1023146677": {
+        "id": "1023146677",
+        "name": "Five Nights at Freddy's 4",
+        "artist": "CLICKTEAM LLC USA",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1062745479": {
+        "id": "1062745479",
+        "name": "HeartWatch: Heart Rate Monitor",
+        "artist": "Tantsissa",
+        "price": 8.99,
+        "priceLabel": "$8.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1093131935": {
+        "id": "1093131935",
+        "name": "Incredibox",
+        "artist": "So Far So Good",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1118115766": {
+        "id": "1118115766",
+        "name": "Bloons TD 6",
+        "artist": "Ninja Kiwi",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1164801111": {
+        "id": "1164801111",
+        "name": "AutoSleep: Watch Sleep Tracker",
+        "artist": "Tantsissa",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1234266367": {
+        "id": "1234266367",
+        "name": "iDrumTune Precision Drum Tuner",
+        "artist": "RT Sixty Ltd",
+        "price": 12.99,
+        "priceLabel": "$12.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1400579543": {
+        "id": "1400579543",
+        "name": "imo video calls and chat HD",
+        "artist": "Baby Penguin",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1406710800": {
+        "id": "1406710800",
+        "name": "Stardew Valley",
+        "artist": "ConcernedApe",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1439886655": {
+        "id": "1439886655",
+        "name": "Cultist Simulator",
+        "artist": "Playdigious",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1449584007": {
+        "id": "1449584007",
+        "name": "Koala Sampler • Beat Maker",
+        "artist": "Mazbox Limited",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1451873044": {
+        "id": "1451873044",
+        "name": "Papa's Wingeria To Go!",
+        "artist": "Flipline Studios",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1477966166": {
+        "id": "1477966166",
+        "name": "MONOPOLY: The Board Game",
+        "artist": "Marmalade Game Studio",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1479608271": {
+        "id": "1479608271",
+        "name": "Arcadia - Watch Games",
+        "artist": "Raffaele D'Amato",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1491530147": {
+        "id": "1491530147",
+        "name": "Slay the Spire",
+        "artist": "Balor Games",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1563932741": {
+        "id": "1563932741",
+        "name": "Taboo",
+        "artist": "Marmalade Game Studio",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1596063349": {
+        "id": "1596063349",
+        "name": "Stash - Rule Based Proxy",
+        "artist": "STASH NETWORKS LIMITED",
+        "price": 5.99,
+        "priceLabel": "$5.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1596736236": {
+        "id": "1596736236",
+        "name": "Red's First Flight",
+        "artist": "Rovio Entertainment Oyj",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1631859420": {
+        "id": "1631859420",
+        "name": "After Inc.",
+        "artist": "Ndemic Creations",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "1662217862": {
+        "id": "1662217862",
+        "name": "Wipr 2",
+        "artist": "Kaylee Calderolla",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6502453075": {
+        "id": "6502453075",
+        "name": "Balatro",
+        "artist": "Playstack Ltd",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6793744610": {
+        "id": "6793744610",
+        "name": "2AM CAM",
+        "artist": "Aiden Magarian",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6833548041": {
+        "id": "6833548041",
+        "name": "Zombies Aren't Real",
+        "artist": "Jordan O'Leary",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6816896250": {
+        "id": "6816896250",
+        "name": "Tiny Computers",
+        "artist": "Fountain Interactive Ltd",
+        "price": 3.99,
+        "priceLabel": "$3.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6830418753": {
+        "id": "6830418753",
+        "name": "Super C80: Epic Synth + MPE",
+        "artist": "AudioKit Pro",
+        "price": 7.99,
+        "priceLabel": "$7.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6801113954": {
+        "id": "6801113954",
+        "name": "Booster Pack Heroes",
+        "artist": "Funday Games ApS",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6813841355": {
+        "id": "6813841355",
+        "name": "Toastie: grilled cheese game",
+        "artist": "Tomasz Szykulski",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6759664029": {
+        "id": "6759664029",
+        "name": "Kingdom Rush 6: Genesis TD",
+        "artist": "Ironhide S.A.",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6805318319": {
+        "id": "6805318319",
+        "name": "ROLLIE'S: 35mm Film Camera",
+        "artist": "마야크루",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6822194774": {
+        "id": "6822194774",
+        "name": "TypeDraw",
+        "artist": "Trautmann & Dorre GbR Shaped Agency",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6803329435": {
+        "id": "6803329435",
+        "name": "Chromagraph Camera",
+        "artist": "Chromatic Applications LLC",
+        "price": 12.99,
+        "priceLabel": "$12.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6817070335": {
+        "id": "6817070335",
+        "name": "Deck-Man: Cassette Player",
+        "artist": "Squircle Apps LLP",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6819150080": {
+        "id": "6819150080",
+        "name": "Duo Aquarium",
+        "artist": "Kendal Slack",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6817019580": {
+        "id": "6817019580",
+        "name": "Door Kickers 2",
+        "artist": "KILLHOUSE GAMES SRL",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6788134172": {
+        "id": "6788134172",
+        "name": "Poppy Playtime Chapter 5",
+        "artist": "Mob Entertainment, Inc",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6752607219": {
+        "id": "6752607219",
+        "name": "Warhammer Survivors",
+        "artist": "Auroch Digital Ltd",
+        "price": 7.19,
+        "priceLabel": "$7.19",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6748056918": {
+        "id": "6748056918",
+        "name": "Farming Simulator 26 Mobile",
+        "artist": "GIANTS Software GmbH",
+        "price": 7.99,
+        "priceLabel": "$7.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6449003064": {
+        "id": "6449003064",
+        "name": "Goblin Tools",
+        "artist": "Skyhook",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6761811652": {
+        "id": "6761811652",
+        "name": "and Roger",
+        "artist": "Kodansha Ltd.",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6758328352": {
+        "id": "6758328352",
+        "name": "Scritchy Scratchy",
+        "artist": "Funday Games ApS",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6832066524": {
+        "id": "6832066524",
+        "name": "Three Kingdoms: Warlords",
+        "artist": "WOO GEUN KIM",
+        "price": 0.29,
+        "priceLabel": "$0.29",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6468845068": {
+        "id": "6468845068",
+        "name": "GTA: San Andreas – Definitive",
+        "artist": "Rockstar Games",
+        "price": 19.99,
+        "priceLabel": "$19.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6823045499": {
+        "id": "6823045499",
+        "name": "IvyPod",
+        "artist": "Jeremy Siegel",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6763063611": {
+        "id": "6763063611",
+        "name": "Bills Must Be Paid",
+        "artist": "Rike Games",
+        "price": 5.99,
+        "priceLabel": "$5.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6754894237": {
+        "id": "6754894237",
+        "name": "CloverPit",
+        "artist": "Future Friends Games",
+        "price": 6.99,
+        "priceLabel": "$6.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6836381482": {
+        "id": "6836381482",
+        "name": "Rudolph, Snowman and Santa",
+        "artist": "Cristian Loloiu",
+        "price": 0.99,
+        "priceLabel": "$0.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6834473200": {
+        "id": "6834473200",
+        "name": "Hamburger Hill",
+        "artist": "Wesley William Moses",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6833613428": {
+        "id": "6833613428",
+        "name": "Clackity – Split Flap Clock",
+        "artist": "Brian Lowen",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6547834967": {
+        "id": "6547834967",
+        "name": "Animal Crossing: Pocket Camp C",
+        "artist": "Nintendo Co., Ltd.",
+        "price": 19.99,
+        "priceLabel": "$19.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6762803589": {
+        "id": "6762803589",
+        "name": "Slots & Daggers",
+        "artist": "Future Friends Games",
+        "price": 3.99,
+        "priceLabel": "$3.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6463616555": {
+        "id": "6463616555",
+        "name": "Ticket to Ride®",
+        "artist": "Marmalade Game Studio",
+        "price": 4.99,
+        "priceLabel": "$4.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6714479204": {
+        "id": "6714479204",
+        "name": "Lowriders Comeback: Boulevard",
+        "artist": "Oleh Chernykh",
+        "price": 1.99,
+        "priceLabel": "$1.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6753077755": {
+        "id": "6753077755",
+        "name": "How Many Dudes?",
+        "artist": "Butterscotch Shenanigans, Inc.",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6764310415": {
+        "id": "6764310415",
+        "name": "Wobbly Life",
+        "artist": "CURVE DIGITAL PUBLISHING LIMITED",
+        "price": 9.99,
+        "priceLabel": "$9.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6821710782": {
+        "id": "6821710782",
+        "name": "Satisfy: ASMR Fidget Toys",
+        "artist": "Pietro Messineo (CZ)",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6746390893": {
+        "id": "6746390893",
+        "name": "Red Dead Redemption",
+        "artist": "Rockstar Games",
+        "price": 39.99,
+        "priceLabel": "$39.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6826469579": {
+        "id": "6826469579",
+        "name": "Fairway Duo",
+        "artist": "Jacob Boyles",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6790417429": {
+        "id": "6790417429",
+        "name": "Cut the Rope Remastered",
+        "artist": "ZeptoLab UK Limited",
+        "price": 2.99,
+        "priceLabel": "$2.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6747752407": {
+        "id": "6747752407",
+        "name": "Gambonanza",
+        "artist": "Stray Fawn Studio",
+        "price": 5.99,
+        "priceLabel": "$5.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      },
+      "6447090616": {
+        "id": "6447090616",
+        "name": "Whisper Notes - Speech to Text",
+        "artist": "SmashMelon LLC",
+        "price": 7.99,
+        "priceLabel": "$7.99",
+        "currency": "USD",
+        "lastSeen": "2026-12-06T04:15:59.980Z"
+      }
+    }
+  },
+  "notified": {},
+  "initialized": true,
+  "lastRun": {
+    "at": "2026-12-06T04:15:59.981Z",
+    "regions": [
+      "cn",
+      "hk",
+      "us"
+    ],
+    "found": 0,
+    "notified": 0,
+    "errors": [],
+    "channels": []
+  }
+}
