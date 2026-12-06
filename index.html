@@ -130,6 +130,16 @@
         font-size: 13px; font-weight: 700; color: #fff; background: var(--free);
         padding: 1px 8px; border-radius: 6px; letter-spacing: 0.2px;
       }
+      .price-drop {
+        font-size: 13px; font-weight: 700; color: #fff; background: #e8830c;
+        padding: 1px 8px; border-radius: 6px; letter-spacing: 0.2px;
+      }
+      .day-sep {
+        display: flex; align-items: center; gap: 12px;
+        margin: 26px 0 12px; font-size: 13px; font-weight: 600; color: var(--sub);
+      }
+      .day-sep::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+      .price-end { font-size: 11px; color: var(--sub); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; }
       .region-badge {
         position: absolute; top: 10px; right: 10px;
         font-size: 11px; color: var(--sub);
@@ -428,6 +438,9 @@
           return;
         }
         empty.hidden = true;
+        // 按发现日期分组（数据本身按时间倒序），形成时间线
+        const dayFmt = new Intl.DateTimeFormat('zh-CN', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+        let lastDay = null;
         grid.innerHTML = list
           .map((d, i) => {
             const r = regionInfo(d.region);
@@ -436,7 +449,20 @@
             const rating = d.rating
               ? `<span class="rating"><span class="star">★</span>${d.rating.toFixed(1)}${d.ratingCount ? ` (${formatCount(d.ratingCount)})` : ''}</span>`
               : '';
+            const isFree = d.dealType !== 'price-drop' || !d.price;
+            const newPrice = !isFree && d.price != null
+              ? `<span class="price-drop">${esc(`${r.currencySymbol || ''}${d.price}`)}</span>`
+              : '';
+            const ended = d.ended
+              ? '<span class="price-end">优惠已结束</span>'
+              : '';
+            const day = (d.foundAt || '').slice(0, 10);
+            const sep = day && day !== lastDay
+              ? `<div class="day-sep" style="grid-column:1/-1">${dayFmt.format(new Date(day + 'T12:00:00Z'))}</div>`
+              : '';
+            lastDay = day || lastDay;
             return `
+              ${sep}
               <a class="card" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer" style="animation-delay:${Math.min(i * 20, 300)}ms">
                 <span class="region-badge">${r.flag} ${esc(r.name)}</span>
                 <img class="icon" loading="lazy" src="${esc(d.icon || iconFallback)}" onerror="this.src='${iconFallback}'" alt="" />
@@ -445,7 +471,8 @@
                   <div class="artist">${esc(d.artist || '')}</div>
                   <div class="row">
                     <span class="price-old">${esc(old)}</span>
-                    <span class="price-free">免费</span>
+                    ${isFree ? '<span class="price-free">免费</span>' : newPrice}
+                    ${ended}
                     ${rating}
                   </div>
                 </div>
@@ -463,8 +490,10 @@
       function render() {
         renderTabs();
         renderCards();
+        const freeCount = state.deals.filter((d) => d.dealType !== 'price-drop' || !d.price).length;
+        const dropCount = state.deals.length - freeCount;
         document.getElementById('deal-summary').innerHTML =
-          `<strong>${new Intl.NumberFormat('zh-CN').format(state.deals.length)}</strong><span>款应用正在限免</span>`;
+          `<strong>${new Intl.NumberFormat('zh-CN').format(state.deals.length)}</strong><span>条优惠记录（限免 ${freeCount} · 降价 ${dropCount}）</span>`;
         const updatedEl = document.getElementById('updated');
         const ts = state.meta?.updatedAt || '';
         if (ts) {

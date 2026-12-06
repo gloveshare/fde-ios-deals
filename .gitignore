@@ -4,3 +4,5 @@ node_modules/
 *.log
 .agents/
 .apple-design-skill/
+.tmp_scan/
+.playwright-mcp/

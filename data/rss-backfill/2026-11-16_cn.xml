@@ -1,0 +1,1668 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://github.com/appstore-discounts/appstore-discounts/rss/cn.xml</id>
+    <title>App Store Discounts（CN）</title>
+    <updated>2026-11-15T20:12:15.210Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <author>
+        <name>Eyelly wu</name>
+        <email>eyelly.wu@gmail.com</email>
+        <uri>https://github.com/eyelly-wu</uri>
+    </author>
+    <link rel="alternate" href="https://apps.apple.com/cn/app"/>
+    <subtitle>App Store Discounts - Made with love by appstore-discounts(https://github.com/appstore-discounts/appstore-discounts)
+feedId:49753297431966720+userId:73658201673997312
+feedId:157007849019630592+userId:73658201673997312
+</subtitle>
+    <logo>https://s3.bmp.ovh/imgs/2024/07/20/491487aec936222a.png</logo>
+    <icon>https://s3.bmp.ovh/imgs/2024/07/20/491487aec936222a.png</icon>
+    <rights>Copyright (c) 2024-present Eyelly Wu</rights>
+    <entry>
+        <title type="html"><![CDATA[🎉 欢迎订阅 App Store Discounts]]></title>
+        <id>welcomecn</id>
+        <link href="https://github.com/appstore-discounts/appstore-discounts"/>
+        <updated>2026-11-15T20:12:15.211Z</updated>
+        <summary type="html"><![CDATA[感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！]]></summary>
+        <content type="html"><![CDATA[<p>感谢您订阅我们的 RSS 源，我们是一个致力于为全球用户带来 App Store 最新折扣信息的社区驱动项目。我们的目标是让每一位用户都能第一时间掌握心爱应用的优惠动态，无论是应用本身的价格下调，还是内购项目的限时促销，我们都将为您一网打尽！</p><h1>关于我们的 RSS 源</h1><ul>
+  <li>专注于推送 App Store 应用的优惠信息</li><li>只要应用价格降低或内购项降价，我们就会及时推送</li><li>每个应用的优惠信息以单独的 feed 形式呈现</li><li>RSS 源完全开源，您可以随时查看、贡献和添加您关注的应用</li>
+</ul><h1>找到我们</h1><a href="https://github.com/appstore-discounts/appstore-discounts">App Store Discounts</a><h1>最后</h1><p>如果本项目对你有帮助，请帮我们点个 ⭐️ 可好</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[统计数据报告]]></title>
+        <id>rankingcnSun, 15 Nov 2026 20:12:15 GMT</id>
+        <link href="https://github.com/appstore-discounts/appstore-discounts"/>
+        <updated>2026-11-15T20:12:15.212Z</updated>
+        <summary type="html"><![CDATA[最新统计数据报告]]></summary>
+        <content type="html"><![CDATA[<h2>追踪的国家或地区</h2><ol>
+  <li>
+    <b>中国大陆(CN)</b>
+  </li><li>中国香港(HK)</li><li>中国澳门(MO)</li><li>中国台湾(TW)</li><li>美国(US)</li><li>土耳其(TR)</li><li>葡萄牙(PT)</li>
+</ol><h2>追踪的应用数量统计</h2><table>
+  <thead>
+    <tr>
+      <th>类别</th>
+      <th>总应用</th>
+      <th>人为添加</th>
+      <th>自动添加</th>
+      <th>禁止推送</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>所有</td>
+      <td>
+        <b>2431</b>
+      </td>
+      <td>
+        <b>204</b>
+      </td>
+      <td>
+        <b>2227</b>
+      </td>
+      <td>
+        <b>108</b>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>CN</b>
+      </td>
+      <td>
+        <b>1380</b>
+      </td>
+      <td>
+        <b>165</b>
+      </td>
+      <td>
+        <b>1215</b>
+      </td>
+      <td>
+        <b>63</b>
+      </td>
+    </tr>
+  </tbody>
+</table><p>
+  <a href="https://appstore-discounts.eyelly.me/cn/apps?lang=zh-CN">查看所有应用</a>
+</p><h2>本月应用优惠次数排行(CN)</h2><blockquote>由于支持了根据付费应用排行榜自动添加追踪的应用，现目前大部分应用是自动添加的，应用的质量是未知不可控的，当前这个排行榜会作为后续禁用推送的一个参考</blockquote><table>
+  <thead>
+    <tr>
+      <th>名次</th>
+      <th>应用</th>
+      <th>优惠次数</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>1</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6824686276?lang=zh-CN">Wider - Fullscreen Browsing</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>2</b>
+          </li><li>
+            <span>价格</span>：<b>2</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>2</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6821872148?lang=zh-CN">Duopaper: 折叠屏全景壁纸，展开发现画中隐藏的小惊喜</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>2</b>
+          </li><li>
+            <span>价格</span>：<b>2</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>3</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6740698426?lang=zh-CN">帝国传奇：像素英雄</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>2</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>New Hero</i>：<b>1</b>
+              </li><li>
+                <i>New Clan</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>4</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/443646748?lang=zh-CN">健身伙伴+：健身房锻炼</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>Fitness Buddy Premium</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>5</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/931188326?lang=zh-CN">DayCost</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>6</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/954982733?lang=zh-CN">Tuner T1 Pro</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>7</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1020541183?lang=zh-CN">电影精灵 - 专业视频编辑和电影制作</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>8</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1236657805?lang=zh-CN">Cube CFOP：F2L、OLL、PLL 魔方公式</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>9</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1303222868?lang=zh-CN">Paprika食谱管理4</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>10</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1304822713?lang=zh-CN">无尽坦克大战 - 八位元单机王者 完美模拟穿越旧经典电视手游</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>11</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1441522083?lang=zh-CN">LED弹幕-手持弹幕显示屏，跑马灯滚动字幕</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>12</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1500126852?lang=zh-CN">Chord</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>13</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1587301632?lang=zh-CN">全能记(录音,备忘,流水)</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>14</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1591620171?lang=zh-CN">Stay for Safari - 用户脚本与广告拦截插件</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>永久</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>15</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1600925588?lang=zh-CN">GR Linker - 理光相机传图 Image Sync</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>16</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1662217862?lang=zh-CN">Wipr 2</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>Filtr</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>17</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6801866888?lang=zh-CN">上次是什么时候 - 家务·保养记录</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>18</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6759358968?lang=zh-CN">PadLab - Live Pads</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>PadLab Full App</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>19</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6444508254?lang=zh-CN">汉末霸业</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>美术升级包</i>：<b>1</b>
+              </li><li>
+                <i>群英荟</i>：<b>1</b>
+              </li><li>
+                <i>苍天之志</i>：<b>1</b>
+              </li><li>
+                <i>出类拔萃</i>：<b>1</b>
+              </li><li>
+                <i>山河归一</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>20</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6479395335?lang=zh-CN">RPGViewer</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>21</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6752503669?lang=zh-CN">Solar Arc: 黄金时刻 日出日落</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>22</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6775828757?lang=zh-CN">新世界：暗影成双</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>单人份完整版</i>：<b>1</b>
+              </li><li>
+                <i>双人份完整版</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>23</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6471594918?lang=zh-CN">Just a Simple Image Converter</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>24</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6473332700?lang=zh-CN">逐鹿 - 历史沙盘战棋</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>战国七雄</i>：<b>1</b>
+              </li><li>
+                <i>群雄争霸</i>：<b>1</b>
+              </li><li>
+                <i>楚汉争霸</i>：<b>1</b>
+              </li><li>
+                <i>重振汉室</i>：<b>1</b>
+              </li><li>
+                <i>无双战神</i>：<b>1</b>
+              </li><li>
+                <i>斜谷残阳</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>25</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6747717070?lang=zh-CN">VoidLink</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>绘画工具套装</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>26</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6743526212?lang=zh-CN">AutoSeat 2</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>27</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6786557574?lang=zh-CN">油耗管家-加油记录省油统计车辆里程费用记账工具专用版</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>28</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6749542417?lang=zh-CN">迷雾北境</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>29</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6747138769?lang=zh-CN">Easy Text to Speech Reader Pro</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>30</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6760446039?lang=zh-CN">般若心灯</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>0</b>
+          </li><li>
+            <span>App内购买</span><ol>
+              <li>
+                <i>年度护持</i>：<b>1</b>
+              </li>
+            </ol>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>31</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6744430250?lang=zh-CN">Python 學習計劃</a>
+      </td>
+      <td>
+        <ul>
+          <li>
+            <span>总次数</span>：<b>1</b>
+          </li><li>
+            <span>价格</span>：<b>1</b>
+          </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table><h2>禁用推送应用列表</h2><table>
+  <thead>
+    <tr>
+      <th>序号</th>
+      <th>应用</th>
+      <th>添加方式</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>1</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6794760301?lang=zh-CN">FileFlip: Convert Files</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>2</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6785557805?lang=zh-CN">Antizuck Smart Glasses Scanner</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>3</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/330247123?lang=zh-CN">Sun Seeker - Tracker & Compass</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>4</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6455495086?lang=zh-CN">3D Pinball Space Cadet</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>5</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6451352949?lang=zh-CN">鱼影 - 体感钓鱼，甩手可得</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>6</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/401818935?lang=zh-CN">Genius Scan Enterprise - PDF</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>7</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/807752194?lang=zh-CN">大提琴调音器专业版 - Cello Tuner Pro</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>8</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6754364266?lang=zh-CN">臻心贷-小额贷款秒批现金借款金融贷款短期借钱花好分期借款软件</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>9</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/327742738?lang=zh-CN">聖經(和合本)(繁體中英對照)</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>10</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6754613166?lang=zh-CN">Trackless Links Pro</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>11</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6749045841?lang=zh-CN">王国保卫战5</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>12</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1067575393?lang=zh-CN">照片橡皮擦 - 去除水印杂物多余人物</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>13</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6749845582?lang=zh-CN">NPD知识普及</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>14</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6745578435?lang=zh-CN">正版传奇-鸡哥爆款表情包之战,多开打金高爆超变至尊极品传世界</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>15</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1133083101?lang=zh-CN">实时天气Pro -国家天气预报&空气质量</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>16</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1551273147?lang=zh-CN">Otter - 饮食日记</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>17</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/319295332?lang=zh-CN">TuneIn Radio Pro</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>18</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/519561306?lang=zh-CN">ATracker PRO - 每日时间管理</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>19</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1567658979?lang=zh-CN">SkySafari 7 Pro</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>20</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1423585518?lang=zh-CN">ROMAN: 进食计画、减肥、减脂一体化。 体重管理。</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>21</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6738272916?lang=zh-CN">全球电视 - 国际电视直播</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>22</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6446178861?lang=zh-CN">PlayNav - 影片内无广告！</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>23</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/352247139?lang=zh-CN">Calorie Counter PRO MyNetDiary</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>24</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/403684733?lang=zh-CN">Badoo高级版</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>25</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/406541444?lang=zh-CN">8毫米相机</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>26</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/829581836?lang=zh-CN">Driving Theory Test 4 in 1 Kit</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>27</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/916976066?lang=zh-CN">短语键盘</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>28</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/918609651?lang=zh-CN">Money Pro: Personal Finance AR</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>29</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1028950091?lang=zh-CN">贪婪洞窟：猿神降临</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>30</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1095903651?lang=zh-CN">【约吗】-约会附近的人，同城陌生人交友陪玩聊天软件</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>31</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1217732174?lang=zh-CN">TA - 一对一聊天，遇见对的人</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>32</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1436429074?lang=zh-CN">FILCA - SLR Film Camera</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>33</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1439881811?lang=zh-CN">RadarOmega</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>34</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1449893235?lang=zh-CN">Earthquake Network</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>35</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1551263854?lang=zh-CN">打金传奇:官方正版 搬砖回收永不关服超爆加强版，传奇王者霸业</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>36</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1576329230?lang=zh-CN">传奇1.76官方正版盛大首发(重置版)今日开服送点卡迷失传说</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>37</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1603421749?lang=zh-CN">传奇高爆99999% 攻速9999倍PC同款三职业:战无不胜</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>38</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1659316190?lang=zh-CN">钢铁战队(R)</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>39</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6444782083?lang=zh-CN">王国保卫战4</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>40</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/6740471827?lang=zh-CN">手表经典迷宫游戏</a>
+      </td>
+      <td>自动添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>41</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1198176727?lang=zh-CN">Controller for HomeKit</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>42</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1055511498?lang=zh-CN">Day One Journal</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>43</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1444383602?lang=zh-CN">Goodnotes 6：笔记，PDF，AI</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>44</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1473785373?lang=zh-CN">钱迹记账-无广告自动记账软件 & 预算 & 资产管理</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>45</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1610668825?lang=zh-CN">FyTube - 没有广告的 YouTube</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>46</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/533055404?lang=zh-CN">夜星 (Night Stars)</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>47</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1576004936?lang=zh-CN">化学 - 元素周期表 2026</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>48</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/598581396?lang=zh-CN">Kingdom Rush Frontiers 塔防史诗冒险</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>49</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/460661291?lang=zh-CN">安全笔记+ Pro</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>50</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/505904421?lang=zh-CN">AirDisk Pro</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>51</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1527841661?lang=zh-CN">沙盒星球</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>52</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/431033044?lang=zh-CN">Phone Drive - 云储存管理和文件共享</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>53</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/456637671?lang=zh-CN">安全监控照片+视频Pro</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>54</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1453318714?lang=zh-CN">Vostok — 创建美丽快拍页面</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>55</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/818394449?lang=zh-CN">时间轴-全球历史</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>56</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1485101937?lang=zh-CN">Juice Watch</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>57</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/488674899?lang=zh-CN">雨雷達-實時天氣圖。 亞洲和中國。°</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>58</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1361473095?lang=zh-CN">喵斯快跑</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>59</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/373454750?lang=zh-CN">随手记Pro–个人家庭生意记账</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>60</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/866450515?lang=zh-CN">Forest 专注森林 - 番茄钟学习计时器</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>61</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/388624839?lang=zh-CN">扫描全能王 - 官方出品1元畅用版，扫描PDF文件，文字识别</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>62</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1659622164?lang=zh-CN">VidHub - 高清影片视频播放器，快速播放云盘网盘</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+    <tr>
+      <td>
+        <b>63</b>
+      </td>
+      <td>
+        <a href="https://appstore-discounts.eyelly.me/cn/1067198688?lang=zh-CN">彩云天气Pro</a>
+      </td>
+      <td>人为添加</td>
+    </tr>
+  </tbody>
+</table>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[般若心灯]]></title>
+        <id>般若心灯-cn-1794767452594</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6760446039?lang=zh-CN"/>
+        <updated>2026-11-15T18:30:52.594Z</updated>
+        <summary type="html"><![CDATA[年度护持: ¥128.00 → ¥98.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6760446039?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/d6/bb/85d6bb9c-0e8f-3455-fe37-806af7146121/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
+  <li>
+    <strong>年度护持：</strong><span>¥128.00</span> → <b>
+  <strong>¥98.00</strong>
+</b><span>[¥20.00 ~ ¥128.00]</span>
+  </li>
+</ul><h2>全部价格信息</h2><p>
+  价格：<b>免费</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    3-day Trial：<b>¥0.00</b>
+  </li><li>
+    年度护持：<b>¥98.00</b>
+  </li><li>
+    月度护持：<b>¥8.00</b>
+  </li><li>
+    终身护持：<b>¥108.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>
+  般若心灯是一款佛教经典导读、念佛计数与佛乐聆听应用，帮助您随时随地诵读经文、聆听梵音、记录功课，在日常中安住身心、亲近佛法。
+
+    【经书收录】
+    收录心经、金刚经、普门品、药师经、普光明藏经、阿弥陀经、法华经、六祖坛经、楞严经、地藏经等经典，大悲咒、楞严咒、准提咒、百字明咒、往生咒、绿度母心咒等咒语真言，以及大忏悔文、回向文、课诵仪轨、药师经仪轨、地藏经
+  前仪等课诵内容，共二十四部经典与仪轨，持续更新中。
+
+    【课诵仪轨】
+    香赞、净口业与净三业真言、安土地真言、普供养真言、开经偈为前行，补阙真言、普回向真言、三皈依为结行，诵持任一经典皆可依用；另立药师专篇，收药师赞、药师偈与药师灌顶真言。
+
+    【逐字拼音】
+    每一个汉字上方都标注了准确的拼音，方便初学者正确诵读经文，不再因生僻字而困扰。
+
+    【白话文解释】
+    关键经文配有通俗易懂的白话文解释，轻触即可查看，帮助您深入理解经文含义。
+
+    【经文朗读】
+    部分经典内置音频朗读，支持进度拖动、0.25x 至 2.0x 变速播放，以及后台与锁屏播放；未配音的经典仍可使用逐字拼音安心诵读。
+
+    【歌词式阅读指示】
+    阅读经文时，屏幕中央显示虚线定位指示器与当前行号，当前行高亮、远处渐淡，方便随时找回诵读位置。
+
+    【佛乐聆听】
+    精选 34 首佛教音乐，涵盖大悲咒、密咒真言、凡歌咏法、一心念佛等八大分类，支持播放列表、上下曲切换、进度拖动与变速播放，后台锁屏亦可聆听。可设 10 至 90 分钟定时关闭或「播完本曲」，到点前音量渐渐淡出，不会突然静下
+  来。
+
+    【佛珠念佛】
+    轻触或沿珠串滑动即可拨珠计数，每颗都有木珠相碰的音效与触感反馈，108 颗圆满一圈。本次声数叠在佛珠环心，今日与本圈进度并列其下；长按佛珠可按本次、今日、累计分别归零。圣号可下拉切换或自行添加，拨珠音色可选佛珠或木
+  鱼，振动强度分轻、中、强三档。自动记录今日声数与念佛时长，可一键生成水墨风格卡片分享今日修持。
+
+    【自定义功课】
+    可新建功课，设定名称、圣号、总目标与目标天数，每天该念多少自动算出。念佛页显示目标进度、剩余声数与今日完成情况，每份功课可单独设定回向文，发愿时自动填入；达成每日目标或圆满总目标时给出提示。
+
+    【佛历】
+    二十七个佛菩萨圣诞与初一、十五集中一页，按农历月分组，农历与公历对照，只列当年剩余的日子。可开启提醒，于前一日傍晚收到通知，斋日提醒可单独开关。
+
+    【修行打卡】
+    每日打卡记录修行，日历视图直观展示诵经轨迹，连续天数激励您坚持修行。偶尔忘记打卡也无妨，支持补打最近数日的功课，连续天数自动接上。
+
+    【功德牌与足迹】
+    诵读、打卡、念佛皆可累积功德牌，涵盖单经精进、广学多闻、持之以恒、念佛功课与佛菩萨圣诞时节。轻触日历上的打卡点，可回看那一天诵读过哪些经书，并为当日功课写下心愿。
+
+    【发愿回向】
+    念佛之后可写下愿文与回向，一日多愿亦可分别留档。所有发愿按时间成串收在「发愿记录」中，可随时修改或删除，日后回看重温初心。
+
+    【修行回顾】
+    按年汇总修行天数、最长连续与常诵经典，生成水墨风格回顾卡片，可保存分享。
+
+    【iCloud 同步】
+    开启后，打卡记录、功德牌、诵经进度、自定义功课与圣号在您的各台设备间保持一致，无需额外费用。
+
+    【个性设置】
+    支持夜间模式，经文字号自由调节，打造舒适的阅读体验。
+
+    【收藏与进度】
+    收藏常读经书，自动记录阅读进度，每次打开都能继续上次的修行。
+
+    般若心灯，愿以智慧之光，照亮您的修行之路。
+
+    【随喜护持】
+    佛经、佛咒与仪轨全部免费诵读。念佛计数、佛乐聆听与离线下载、修行记录与打卡、自定义背景与佛像、经文听诵、自定义功课、年度回顾为护持功能，可选月度护持、年度护持（自动续订，可随时在 Apple ID 设置中取消）或终身护持（一次性购买）。付费下载时期已购买的用户自动视为终身护持。
+
+    使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+    隐私政策：https://prajnalamp.com/privacy
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/52/fb/b252fb4e-10d5-bd8b-fab4-f5fa540ccf13/01_home.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/47/00/3e4700b1-97d5-c73e-f58b-861e9f36b144/02_detail.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/9b/23/289b2313-5457-fac9-6cbd-628515dbe8a4/04_calendar.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/86/96/92869621-8a61-d012-4887-e0c0f0c6fae9/09-v180-b.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/ce/70/20ce70f2-97b2-bd4f-2176-5f1c69f06c29/10-v180-c.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/1f/c3/891fc364-996d-bade-b2e0-04ff246e5212/08-v180-a.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/94/8d/5a948d0b-ff45-7c39-f7be-2d3cc56c2757/foyue_1284x2778.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/54/8c/a1548cf0-fa2a-897e-8d95-c554094f6b2a/02_detail.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/8e/c7/678ec746-49c6-8c79-31a5-8f1e2af00baf/03_chanting.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/3c/17/223c1714-7ba2-770e-1746-e46644c8724c/05-settings.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/19/65/f819659e-fa02-313a-3a2f-479bac6d53ca/07-expnation.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/61/8a/ef618aa6-c367-8433-7a43-7dd010fd42bd/01_home.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/0c/95/310c957a-5b39-fd7e-15bf-8c0f81e970df/04_calendar.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python 學習計劃]]></title>
+        <id>Python 學習計劃-cn-1794767452594</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6744430250?lang=zh-CN"/>
+        <updated>2026-11-15T18:30:52.594Z</updated>
+        <summary type="html"><![CDATA[价格: ¥58.00 → ¥38.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6744430250?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/9b/7a/899b7ad5-f764-9dcd-6e84-f57646d77b5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥58.00</span> → <b>
+  <strong>¥38.00</strong>
+</b><span>[免费 ~ ¥58.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥38.00</b>
+</p><h2>应用描述</h2><p>
+  AI 時代還要學程式設計嗎？事實是要，但已經不是過去的學習方式，怎麼說呢？以前的老前輩總是要學初學者先掌握一門程式語言，這裡所謂的掌握，拿 C 語言來舉例，就是要到能開發出 C 語言編譯器甚至到用 C 語言寫出作業系統，所以程式設計專科像是資訊工程系的課程就是這樣安排。
+
+換句話說，過去的觀念強調用背誦培養，不管學生懂不懂，反正學生不懂也是可以先背起來，很多前輩的求學歷程不外都是先背了一堆知識，等到了未來某一天見到了某個知識點，才總算觸類旁通，以前不懂的，才在突然懂了，也就是到了特定知識點才對程式設計開竅。
+
+先記住等到以後才弄懂的模式，坦白說是要在戰後快速培養人才，這樣記性好、學習效率高，也就是遴選出智商高的人才，問題是記性不等於悟性，所以記住是記住，卻不等於理解到懂的程度。
+
+這就導致一種很詭異的現象，智商高的人記住了但是不懂，結果就是一直耍小聰明，賣弄他記住的知識，卻難以真正做創造或發明的工作，其實現在的 AI 幾乎可以說是就是智商極高的智能體， AI 可以依據提示詞做推論，但也僅只於推論而已，正確與否或是否符合需求則需要由另一套機制驗證。
+
+所以 AI 強在可以跟你講知識，依據你輸入的文字推論你想要的結果，但目前的 AI 無法體察你言語間細微的變化，也無法分辨你言語的意思是否是 AI 能夠理解的意思，換句話說沒辦法察言觀色，也就是 AI 理解不了你懂或是不懂，或是你的理解與 AI 的理解是否相同，結果是你讓智商高的 AI 一直賣弄小聰明，向你堆知識，瞬間給你座圖書館，這就引出真正的難題，你不懂就不會用，你能做的頂多是跟 AI 一樣，依樣畫葫蘆，如果你不想畫一樣的葫蘆，你還是得懂。
+
+正因為是弄懂了才會用，從另一種角度來講，懂了才知道要去記什麼，從而長出記性，多年的教學經驗給我的感受是讓多數學習程式設計的人，恍然大悟的知識點是弄懂產品的概念，換言之，從前是先學什麼是程式，從程式慢慢擴張到軟體，再從軟體的角度去學開發產品，這時候軟體規格到整個軟體的架構才出來，然後才懂得程式只是零件，所以說到頭，軟體開發是有了基本的邏輯概念後，去寫構成零件的程式，然後才能去組合零件到產品。
+
+所以本 App 的設計理念反其道而行，從產品的角度出發，總共分成四個部份
+
+基礎學習篇
+軟體開發篇
+GUI 篇
+Brython 篇
+「基礎學習篇」著重帶領學習者寫 Python 的小程式，藉此熟悉 Python 的語法，目的不是為了精通 Python 程式語言，而是為了「軟體開發篇」做準備。「軟體開發篇」從軟體規格出發，重點是繼續帶領學習者進一步開發能把英文句子編密碼的 Encrypt 類別。 Encrypt 類別作為「GUI 篇」的計算核心，繼續帶領學習者用 Tk 製作「編密碼小工具」的 GUI 視窗軟體。
+
+-geany-
+「Brython 篇」則是藉由第三方程式庫 Brython ，繼續把「邊密碼小工具」移植到網頁上。換言之，「編密碼小工具」就是本 App 依教學需求所開發的產品，這是一個宏觀的角度，先理解軟體的架構，再回推需要補強學習之處，畢竟現在電腦早已不再是先寫編譯器才能讓程式運作，也就是說，目的是讓學習者能先弄懂軟體開發是怎麼一回事，懂了軟體開發，往後再由其他管道，例如 AI 補強語法細節。
+
+現階段 AI 還是一個提示詞給一組回應，當然也可以用如 agent 排程去做，講到提示詞就跟過去指令一樣，換句話說還沒走出自動化程式那一套， Python 就是適合在系統中寫自動化程式工作的程式語言。
+
+有沒有發現一件事情，現在的 AI 是利用自然語言將工作自動化，但是維護能做自動化工作的 agent ，還是需要程式設計師，相對是要求經驗更豐富程式設計師，因此想要當程式設計師，就需要不斷的強化程式設計能力，如果能先弄懂軟體開發是什麼一回事，再來的程式語言的語法細節到電腦底層邏輯，本來很枯燥要死背的東西，一下子就變成有趣了起來。
+
+有趣，學習才有意義，不是嗎？況且要自己手動寫出能跑得程式碼才有成就感，如果像前些日子從網路抄程式碼到現在跟 AI 要程式碼，那其實都不太會產生成就的快感，而且可能需要一直懊惱的除錯，說到這裡，無論網路或 AI 都是寶劍，你手持寶劍是要斬妖除魔，但如果你被寶劍反制控制住你的心靈，寶劍就無法成為你自身力量的延伸，那還不如棄之不用。
+
+最後感謝購買本 App ，但由於每個人的基礎不同，希望本 App 設計的教學方式能對學習程式設計有所幫助。懂不是一件容易的事，但是總是要懂了才知道要怎麼做，做了才會有真正的幫助。
+
+張凱慶 2026/05/13
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/f5/e1/e6f5e185-fac4-cbc5-120f-412c89ee5747/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.07.03.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/c4/81/e4c48176-729d-ab10-c9e1-c98e51d2d1fc/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.08.13.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/8b/63/1b8b6375-d8ba-1f83-b60d-49c6f9cd5f18/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.08.08.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/06/56/c006566d-97a0-7838-bfa8-d752d6467d0a/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.07.58.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/cb/f1/b6cbf1f5-d0fa-d919-7405-100ed4a2dc12/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.08.17.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/41/30/654130d4-3e5a-05d4-7f51-74d2374e4ec6/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.07.18.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/bb/d6/19bbd6cc-d210-a0d9-4e10-5617933e84d6/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.07.28.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/e2/1d/15e21daf-b8a6-af2a-208f-128875873731/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-05-30_at_15.07.23.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/6e/4d/996e4d9d-c449-1c2b-1e43-b312190c5c56/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-26_at_12.59.16.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/f5/73/1bf573f5-36c2-cf55-969c-db00380a2e2b/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-26_at_12.59.29.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/d4/8a/12d48ac2-56d7-d272-cfb8-73e8e7b5c49b/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-26_at_12.57.45.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/e4/7e/4ee47e69-dbbf-4f17-85b3-c9db8358588b/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-26_at_12.58.12.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/e7/ed/76e7ed85-f47b-bcf5-e67b-e256c29db0d4/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-26_at_12.58.57.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/46/d8/bc46d8e0-5b2e-ff8f-2c65-649be4d4755b/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-05-26_at_12.58.39.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[帝国传奇：像素英雄]]></title>
+        <id>帝国传奇：像素英雄-cn-1794703649883</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6740698426?lang=zh-CN"/>
+        <updated>2026-11-15T00:47:29.883Z</updated>
+        <summary type="html"><![CDATA[New Clan: ¥11.00 → ¥9.90]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6740698426?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/fc/d6/43fcd620-ee36-f1cc-55c9-05142874168e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg" />
+</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
+  <li>
+    <strong>New Clan：</strong><span>¥11.00</span> → <b>
+  <strong>¥9.90</strong>
+</b><span>[¥9.90 ~ ¥148.00]</span>
+  </li>
+</ul><h2>全部价格信息</h2><p>
+  价格：<b>¥18.00</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    New Clan：<b>¥9.90</b>
+  </li><li>
+    New Hero：<b>¥68.00</b>
+  </li><li>
+    Privilege：<b>¥1.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>这是一款以《英雄无敌》玩法为游戏原型，战斗参考了《英雄之时》采用快节奏的自走棋模式的单局存档式回合制策略游戏。游戏以《帝国时代》为游戏背景，游戏内拥有多个种族，每个种族以各个国家的文明特点作为种族风格，如法兰西、华夏、古罗马，等。美术风格采用Q版像素呈现。玩家在单局游戏内，发展家园、培养英雄、建立部队、探索地图，结合各种策略，击败所有对手，获得最终胜利。</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/5d/1d/b85d1d66-1894-28f7-345e-02b657975dd8/IMG_1555.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/23/51/9623513e-a023-7682-e38b-5bed9e7a7a12/IMG_1559.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/29/e0/be29e009-5fde-cd23-c2b0-e535af2240ff/IMG_1551.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/53/3d/1e533d43-9aa4-5d93-646b-32808e9bf265/IMG_9699.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/bb/ee/6cbbee3e-4894-8ab2-f33e-54f5807382d6/IMG_1550.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/0c/7f/d70c7f68-1433-3972-2409-d660944786a5/IMG_1560.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/93/c9/1493c948-fef7-8550-a4a6-9e41867973c4/IMG_1553.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/66/65/64666535-04cc-1a91-e1ca-32b3066c25d3/IMG_9692.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/e0/04/0de00497-5f5d-86d8-6bf6-29dd1e09686c/IMG_1556.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/15/9b/16159b1d-2319-e651-2515-dd437dc286b4/IMG_1554.PNG/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/83/b1/c783b11b-d7db-6a32-9324-edd126e54808/Screenshot_20260624-155536.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/dc/dc/9fdcdc4e-b918-6408-b71e-128932d79dc5/Screenshot_20260624-160142.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/8b/91/908b91b5-57d3-c01d-2838-eb62f92dfd27/Screenshot_20260624-155754.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/16/63/f51663d2-889a-30ca-8621-74a121dfd9a0/Screenshot_20260624-155704.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/14/52/1314524f-2840-435f-54a7-5de8fd127905/Screenshot_20260624-160533.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/9d/f8/ad9df88a-9587-37db-ef0a-4e7ebd369b7e/Screenshot_20260624-160409.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/54/b2/6f54b2fd-5cf5-2f60-257c-b179a133d703/Screenshot_20260624-160150.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/a0/7c/dda07c42-3983-8f69-f6ed-5ad94707fe36/Screenshot_20260624-160339.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/77/a5/e177a5b3-1615-a7da-3edb-62778a142a17/Screenshot_20260624-155639.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[帝国传奇：像素英雄]]></title>
+        <id>帝国传奇：像素英雄-cn-1794685416076</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6740698426?lang=zh-CN"/>
+        <updated>2026-11-14T19:43:36.076Z</updated>
+        <summary type="html"><![CDATA[New Hero: ¥68.00 → ¥22.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6740698426?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/fc/d6/43fcd620-ee36-f1cc-55c9-05142874168e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg" />
+</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
+  <li>
+    <strong>New Hero：</strong><span>¥68.00</span> → <b>
+  <strong>¥22.00</strong>
+</b><span>[¥22.00 ~ ¥68.00]</span>
+  </li>
+</ul><h2>全部价格信息</h2><p>
+  价格：<b>¥18.00</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    Privilege：<b>¥1.00</b>
+  </li><li>
+    New Clan：<b>¥11.00</b>
+  </li><li>
+    New Hero：<b>¥22.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>这是一款以《英雄无敌》玩法为游戏原型，战斗参考了《英雄之时》采用快节奏的自走棋模式的单局存档式回合制策略游戏。游戏以《帝国时代》为游戏背景，游戏内拥有多个种族，每个种族以各个国家的文明特点作为种族风格，如法兰西、华夏、古罗马，等。美术风格采用Q版像素呈现。玩家在单局游戏内，发展家园、培养英雄、建立部队、探索地图，结合各种策略，击败所有对手，获得最终胜利。</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/5d/1d/b85d1d66-1894-28f7-345e-02b657975dd8/IMG_1555.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/23/51/9623513e-a023-7682-e38b-5bed9e7a7a12/IMG_1559.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/29/e0/be29e009-5fde-cd23-c2b0-e535af2240ff/IMG_1551.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/53/3d/1e533d43-9aa4-5d93-646b-32808e9bf265/IMG_9699.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/bb/ee/6cbbee3e-4894-8ab2-f33e-54f5807382d6/IMG_1550.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/0c/7f/d70c7f68-1433-3972-2409-d660944786a5/IMG_1560.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/93/c9/1493c948-fef7-8550-a4a6-9e41867973c4/IMG_1553.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/66/65/64666535-04cc-1a91-e1ca-32b3066c25d3/IMG_9692.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/e0/04/0de00497-5f5d-86d8-6bf6-29dd1e09686c/IMG_1556.PNG/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/15/9b/16159b1d-2319-e651-2515-dd437dc286b4/IMG_1554.PNG/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/83/b1/c783b11b-d7db-6a32-9324-edd126e54808/Screenshot_20260624-155536.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/dc/dc/9fdcdc4e-b918-6408-b71e-128932d79dc5/Screenshot_20260624-160142.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/8b/91/908b91b5-57d3-c01d-2838-eb62f92dfd27/Screenshot_20260624-155754.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/16/63/f51663d2-889a-30ca-8621-74a121dfd9a0/Screenshot_20260624-155704.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/14/52/1314524f-2840-435f-54a7-5de8fd127905/Screenshot_20260624-160533.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/9d/f8/ad9df88a-9587-37db-ef0a-4e7ebd369b7e/Screenshot_20260624-160409.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/54/b2/6f54b2fd-5cf5-2f60-257c-b179a133d703/Screenshot_20260624-160150.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/a0/7c/dda07c42-3983-8f69-f6ed-5ad94707fe36/Screenshot_20260624-160339.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/77/a5/e177a5b3-1615-a7da-3edb-62778a142a17/Screenshot_20260624-155639.png/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chord]]></title>
+        <id>Chord-cn-1794685416076</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1500126852?lang=zh-CN"/>
+        <updated>2026-11-14T19:43:36.076Z</updated>
+        <summary type="html"><![CDATA[价格: ¥22.00 → 免费]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1500126852?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/fa/67/b0fa6706-598a-965b-04c1-b98e42762290/ios-icon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥22.00</span> → <b>
+  <strong>免费</strong>
+</b><span>[免费 ~ ¥22.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>免费</b>
+</p><h2>应用描述</h2><p>
+  这款应用加上您的听觉，等于完全的音乐创作自由！
+
+为所有音乐人准备的全面工具集：
+
+* 和弦进行：极具灵活性地创建优美的和声进行——使用和弦转位、sus2（挂二和弦）、sus4（挂四和弦）、七和弦、九和弦等。您可以享受原声钢琴或合成器的实时回放，或将 MIDI 信号直接发送到您的 macOS 电脑！
+* 吉他和弦：帮助您查找和浏览吉他的和弦指法（Voicings）。
+* MIDI 键盘：将您的手机转变为适用于 macOS 电脑的 MIDI 键盘（兼容 macOS Catalina 及更新版本）。
+* 读谱练习：练习在高音谱号（高音谱表）和低音谱号（低音谱表）上视唱读谱。
+* 和弦推算：帮助您学习如何推算和构建和弦及其和声进行。
+* 音程练习：练习通过听觉识别和比较音乐音程。
+* 声乐与练耳：用于发声练习和视唱练耳（听音训练）的简单有效工具。
+* 调性匹配：在 DJ 混音时，帮助您将曲目进行同调混音（Harmonic mixing）。
+* 吉他调音器：帮助您将吉他调谐至最常用的定弦（调音）。
+* 转调垫: 在使用没有内置弯音和调制控制的紧凑型MIDI键盘时非常有用。还包含一个延音踏板。（兼容 macOS Catalina 及更新版本）
+
+此外，您的购买还免费包含 macOS 版本供您使用！
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/44/16/f6441633-e658-8c03-c7f1-fff0b0b4bb83/81.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/40/2f/a7402f26-d12f-6ca4-2de8-d4b74c2adb02/82.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/ed/45/f8ed4554-be50-7882-23e9-137b2881660e/87.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/e2/eb/90e2ebab-924c-5b19-2f18-40d843ddcb6e/83.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/31/28/40312847-c658-27aa-0f76-04f1d638d9e5/90.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/2a/ad/cb2aad0e-3bab-ed9d-0278-9caf4c76372c/88.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/71/85/7b718529-a454-0d74-13f2-ddc60aabf8b2/ch_s.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/60/53/e46053f2-9118-eed4-77ae-8e1968339ff0/85.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/08/f1/d508f1f1-ea69-d5e6-e172-9f82e577d7bf/84.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/1b/60/ac1b6096-a025-c7dc-d244-918d23e18e91/86.jpg/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/de/d8/50ded81d-74e1-e657-9d2c-cc647f2c9756/61db3b65-ee5c-47ae-bdf3-b16a8dff946a_ipad_1.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/26/67/9926679c-86d1-c697-1235-2ffc49ac915e/c70baaaa-8bf3-4578-9604-591f6b1550fb_ipad_2.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/ae/ee/71aeee4d-baea-9842-f8da-b5a2803a89f9/2c7bd1f6-1164-44b1-9a9e-66ba4727ba1f_ipad_3.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/ba/29/04ba29ad-5ed7-28d8-99db-81a99b6d2c99/5f09d52c-d38a-4f75-97f5-b268b07d91f5_ipad_4.png/552x414bb.png" /><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/86/0c/c3860c4b-928e-7c53-28c2-e8678c9fce24/02b1aac8-36a0-4b63-a063-465c91504b59_ipad_5.png/552x414bb.png" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Easy Text to Speech Reader Pro]]></title>
+        <id>Easy Text to Speech Reader Pro-cn-1794632787864</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6747138769?lang=zh-CN"/>
+        <updated>2026-11-14T05:06:27.864Z</updated>
+        <summary type="html"><![CDATA[价格: ¥98.00 → ¥68.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6747138769?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/6b/8f/0c6b8fe1-fa67-e802-a04e-af331f892939/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥98.00</span> → <b>
+  <strong>¥68.00</strong>
+</b><span>[¥38.00 ~ ¥128.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥68.00</b>
+</p><h2>应用描述</h2><p>
+  Easy Text to Speech Reader Pro has no ads, subscriptions, or in-app purchases.
+Now you can instantly clone a voice using just 5 seconds of audio and use that voice to read your text aloud 100% local on your device. It will save every voice that you cloned in "My Voices" category and it is unlimited.  
+
+Type, paste, or import text and instantly hear it read aloud. You can also export your speech as an audio file.
+
+INSTANT VOICE CLONING
+Clone a voice from just a 5-second audio clip and immediately generate speech in that voice. Voice cloning and speech generation happen directly on your device, without needing to upload your recording to a server.  It saves every voice that you cloned in "My Voices" category and it is unlimited.
+
+TEXT TO SPEECH
+• Read text aloud with 152 voices in 50+ languages
+• Customize playback speed and pitch
+• Follow along as the app centers and highlights the word currently being read
+• Continue listening while using other apps or with your screen locked
+• Your text and reading position are saved when you close and reopen the app
+
+EXPORT AUDIO
+Export your generated speech as an audio file whenever you want.
+
+IMPORT TEXT & DOCUMENTS
+Import 19 different file types:
+.pdf / .txt / .doc / .docx / .pages / .rtf / .md / .epub / .mobi / .azw / .azw3 / .fb2 / .lit / .pdb / .prc / .djvu / .cbr / .cbz / .csv
+READ WEBPAGES
+Paste in a webpage link and Easy Text to Speech Reader Pro will read the webpage for you.
+
+NO ADS. NO SUBSCRIPTIONS. NO IN-APP PURCHASES.
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/79/96/317996f7-5ec6-65c6-2834-fff0470392ed/Pro_Version_includes-Photoroom.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/cd/77/28cd77ef-eb73-acfe-a9b3-e25f21b7d51a/Only_in_Pro_Version-Photoroom.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/85/99/d285993a-2de8-fa11-2133-cb1d10c277eb/Choose_from_152_Voices_NoAds.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/64/6a/06646ac8-5710-fd97-9ecb-fe8269c12099/36_Premium_Voices_included_NoAds.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/b7/8e/98b78e20-0b0a-a7a8-b6d5-61522398bf82/Supports__U00281_U0029-Photoroom.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/a8/6b/98a86be6-13ef-81a0-cf90-b899b43ce0e8/cccImport_text_from_any_webpage-Photoroom.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/2c/d1/002cd195-ee9d-b835-abd8-2cd5c016082e/NEWSearch_through_the_text_and_tap_on_whatever_word_you_want_it_to_read_from.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/d1/63/88d163b3-80b8-8c71-3fc4-93a59ef70587/new_centering-Photoroom.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/d2/d1/abd2d146-f423-561f-8c3d-c4e3d031b9ef/It_saves_your_spot_and_text_when_you_close_and_reopen_again-Photoroom.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/35/28/8235281e-4e74-72d6-cc25-f0cd1608e8b6/NEWControl_playback_from_the_lock_screen__audio_widget.png/320x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[油耗管家-加油记录省油统计车辆里程费用记账工具专用版]]></title>
+        <id>油耗管家-加油记录省油统计车辆里程费用记账工具专用版-cn-1794547025179</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6786557574?lang=zh-CN"/>
+        <updated>2026-11-13T05:17:05.179Z</updated>
+        <summary type="html"><![CDATA[价格: ¥15.00 → 免费]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6786557574?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/12/0b/0e120b07-67cc-eee5-cfca-bebd00a6a6fe/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥15.00</span> → <b>
+  <strong>免费</strong>
+</b><span>[免费 ~ ¥15.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>免费</b>
+</p><h2>应用描述</h2><p>
+  每次加油几秒记清——升数、金额、里程、油耗一目了然，打造专属行车账本。无需注册，数据仅存本机，隐私安心。
+
+想控制油费或对比真实油耗？月度花费、百公里油耗、每公里成本趋势随时查看。多车管理、费用记录、保养提醒，还有油耗计算器和单位换算，离线也能用。
+
+【核心功能】
+· 加油记录：时间、油量、金额、里程、站点
+· 自动油耗：L/100km、MPG、每公里油费
+· 车辆管理：多车切换、自定义名称与单位
+· 费用记录：停车、过路、维修等支出
+· 保养提醒：机油、轮胎、年检等到期提醒
+· 纯本地存储：无需联网，隐私不上传
+
+适合通勤族、自驾游和想养成记账习惯的车主。
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/30/85/0c3085e3-028f-9180-ec4a-f71bd9e60e3a/IPHONE_65-01.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/00/27/67002762-1219-2f4f-df5c-6adeee70b8ff/IPHONE_65-02.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/b3/b1/50b3b1ab-7230-5d3c-7d3b-1b6ead7dd137/IPHONE_65-03.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/7e/d2/4d7ed218-7ed2-211f-c5e2-82a4ce2f1ccb/IPHONE_65-04.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/ec/6a/07ec6a90-1b01-26fb-695c-7e618cdcc0b7/IPHONE_65-05.png/320x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[迷雾北境]]></title>
+        <id>迷雾北境-cn-1794547025179</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/6749542417?lang=zh-CN"/>
+        <updated>2026-11-13T05:17:05.179Z</updated>
+        <summary type="html"><![CDATA[价格: ¥12.00 → ¥9.90]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/6749542417?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/cf/3a/4acf3af9-16f6-f2a9-ea03-f99322b8801a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg" />
+</a><h2>
+  优惠信息（价格：<span>¥12.00</span> → <b>
+  <strong>¥9.90</strong>
+</b><span>[¥9.00 ~ ¥12.00]</span>）
+</h2><h2>全部价格信息</h2><p>
+  价格：<b>¥9.90</b>
+</p><h2>应用描述</h2><p>
+  《迷雾北境》（Bad North）是一款迷人又残酷的实时策略游戏。带领你绝望的子民，捍卫你宁静祥和的岛国，对抗维京部落的入侵者。指挥你忠诚的臣民充分利用每个岛屿的地理优势作为战术优势。一切都危在旦夕：失败，并看着你子民的鲜血染红了土地。
+继续战斗，勇士们。不是为了权力、财富或荣耀，只希望和平再次降临这片绝境。
+
+【游戏特色】
+1.实时战术肉鸽玩法：调兵遣将抵御维京入侵，敌人会随机应变威胁你的布局。谨慎选择战场，周密规划转移路线！指挥官阵亡无法复活，一旦失败将永久失去所有进度！
+
+2.即时战略动态博弈：你坐镇后方运筹帷幄，士兵们则在前线自主应对战局。下达战略指令，观察部队在战场上即时做出临场反应。
+
+3.随机生成奇幻岛屿：每座岛屿皆风景如画且地形迥异。你只有一次拯救家园的机会，必须根据独特地貌制定万全之策。
+
+4.军队养成进阶体系：愈精锐的防守带来越丰厚的战利品。将你的子民从散兵游勇逐步培养成百战雄师，用资源把民兵锻造成传奇勇士。
+
+5.持续更新售后：更多新旗帜、新兵种、新玩法持续加入——免费DLC《宿敌崛起》只是开始。北境的故事，没有终点。
+
+【联系我们】
+Q群：1101589635
+客服QQ：2853302554/3002921159
+若您在游戏过程中，遇到任何问题或有建议反馈，可通过以上任何渠道与我们进行联系。
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/46/67/b7466712-2f28-9626-ec92-fe602186e55e/4.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/05/b8/fc05b88c-a360-2537-6ed7-7a5349130663/5.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/2c/69/5f2c69a7-0d25-5d86-29b3-2b9f01279f82/6.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/9e/1b/d39e1b80-e367-23a5-cf0a-da53873a8634/2.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/39/8a/73398af8-68c9-5189-452e-ac075ca06a06/1.jpg/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/9a/93/369a9314-3fcf-7034-c9a7-8983ad9bb96c/3.jpg/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/cb/e3/f2cbe370-ac4a-18a1-0d58-144926d70ee9/7.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/41/02/dc41023b-232c-63db-0a68-47c3327f3cf6/8.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/da/93/3eda93d1-d1e4-5cb4-385a-68a0af8787d2/1.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/06/66/8706664d-b33b-ea2a-1981-9bac29c86f98/3.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/06/2b/35062bfe-733c-9f93-01d2-45148006040e/5.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/b0/e0/70b0e04e-6845-7e24-fd68-1c00acec3c65/2.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/50/f2/e250f2da-289f-fa04-ce0e-63474bde8eb7/4.jpg/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/4c/76/084c76b6-5476-5843-a583-6a4bf9a86372/6.jpg/360x480bb.jpg" />]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wipr 2]]></title>
+        <id>Wipr 2-cn-1794547025179</id>
+        <link href="https://appstore-discounts.eyelly.me/cn/1662217862?lang=zh-CN"/>
+        <updated>2026-11-13T05:17:05.179Z</updated>
+        <summary type="html"><![CDATA[Filtr: ¥168.00 → ¥38.00]]></summary>
+        <content type="html"><![CDATA[<a href="https://appstore-discounts.eyelly.me/cn/1662217862?lang=zh-CN">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/03/d6/cc03d677-f869-1fd8-c887-8ce6d9542e93/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/60x60bb.jpg" />
+</a><h2>优惠信息</h2><h3>App内购买</h3><ul>
+  <li>
+    <strong>Filtr：</strong><span>¥168.00</span> → <b>
+  <strong>¥38.00</strong>
+</b><span>[¥38.00 ~ ¥168.00]</span>
+  </li>
+</ul><h2>全部价格信息</h2><p>
+  价格：<b>¥38.00</b>
+</p><h3>App内购买</h3><ul>
+  <li>
+    Filtr：<b>¥38.00</b>
+  </li><li>
+    Yearly Recurring Tip：<b>¥68.00</b>
+  </li><li>
+    Monthly Recurring Tip：<b>¥15.00</b>
+  </li><li>
+    Mega Tip：<b>¥148.00</b>
+  </li><li>
+    Tip：<b>¥38.00</b>
+  </li>
+</ul><h2>应用描述</h2><p>
+  Wipr blocks ads, popups, trackers, cookie warnings, and other nasty things that make the web slow and ugly.
+
+Websites in Safari will look clean, load fast, and stop invisibly tracking you. You’ll notice significant improvements to your battery life and data usage. Setup is a snap. Apple featured Wipr in “The Best Safari Extensions”.
+
+The Filtr add-on extends Wipr’s blocking to all apps on your devices. It acts at the network level, but unlike a VPN, it can access none of your data, and can be used in conjunction with VPNs, iCloud Private Relay, and custom DNS.
+
+Wipr’s blocklist is updated twice a week automatically, and has enhanced versions for the following languages: Bosnian, Chinese, Croatian, Czech, Danish, Dutch, Estonian, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Korean, Macedonian, Malay, Montenegrin, Norwegian, Polish, Romanian, Russian, Serbian, Slovak, Spanish, Thai, and Vietnamese.
+
+Wipr is a universal app: install it on all your devices (iPhone, iPad, Mac, Vision Pro) with a single purchase. It’s fully accessible with VoiceOver, Voice Control, and more. Dark, Tinted, and Clear icon variants are included. Family Sharing is supported.
+
+Because it’s developed by a single independent developer and 100% funded by its users, Wipr only answers to you: no one can pay to have their ads unblocked, and there are no “acceptable ads”.
+
+This app was made with love and patience. I hope you’ll enjoy using it as much as I enjoyed designing and building it.
+
+– Kaylee
+
+
+
+Terms & Conditions: https://kaylees.site/terms-and-conditions.html
+EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+</p><h2>应用截屏</h2><h3>iPhone</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/18/19/1b1819da-9ece-7d5b-1efc-5f201813ad28/iphone-1.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/25/4c/08254cd1-4ff7-3142-caa8-f7160d7cfa63/iphone-2.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/bf/81/c9bf817d-ebf5-4622-b98a-c4f4dc27cd0f/iphone-3.png/320x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/b5/97/86b5977f-f444-ea6c-a800-c79f9a5dd61b/iphone-4.png/320x480bb.jpg" /><h3>iPad</h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/8d/b5/c78db52b-2d8e-f4f4-1c95-7e759073e44b/ipad-1.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/a8/c2/fca8c256-ecb9-14cc-6811-b53fe298c318/ipad-2.png/360x480bb.jpg" /><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/0b/59/ca0b59d8-148a-9ead-c9fd-289ca9e65c63/ipad-3.png/360x480bb.jpg" />]]></content>
+    </entry>
+</feed>
