@@ -39,7 +39,7 @@ GitHub Pages 部署 index.html，读取 data/deals.json 展示
 
 ### 1. Fork / 创建仓库并上传本项目
 
-把本目录内容推到你的 GitHub 仓库（默认分支 `main`）。
+把本目录内容推到你的 GitHub 仓库。工作流支持 `main` 和 `master`，并部署仓库的默认分支。
 
 ### 2. 配置通知渠道
 
@@ -66,6 +66,7 @@ GitHub Pages 部署 index.html，读取 data/deals.json 展示
 ### 4. 触发首次运行
 
 进入 **Actions → iOS 限免监控 → Run workflow**。
+选择仓库的默认分支（`main` 或 `master`）运行，等待 `scan` 和 `deploy` 两个任务成功后，再访问 Pages 地址。
 首次运行会**建立价格基线**（不会推送），之后每 30 分钟自动检测新限免并推送。
 
 ---

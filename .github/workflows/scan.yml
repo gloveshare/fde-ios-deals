@@ -6,7 +6,7 @@ on:
     - cron: '*/30 * * * *'
   workflow_dispatch: # 支持在 Actions 页面手动触发
   push:
-    branches: [main]
+    branches: [main, master]
     paths-ignore:
       - 'data/**' # 数据提交不回环触发
 
@@ -54,6 +54,8 @@ jobs:
         run: node scripts/index.js
 
       - name: 提交数据到仓库
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -65,23 +67,24 @@ jobs:
           git commit -m "chore(data): 更新限免数据 $(date -u +'%Y-%m-%d %H:%M UTC')"
           # 防止并发导致 push 失败，重试几次
           for i in 1 2 3; do
-            git pull --rebase --autostash origin main && git push && break
+            git pull --rebase --autostash origin "$TARGET_BRANCH" && git push origin "HEAD:$TARGET_BRANCH" && exit 0
             sleep 5
           done
+          exit 1
 
   # 将仓库部署为 GitHub Pages（静态前端）
   deploy:
     needs: scan
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: 检出
         uses: actions/checkout@v4
-
-      - name: 同步到 scan 刚提交的最新 main
-        run: |
-          git fetch origin main
-          git reset --hard origin/main
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: 配置 Pages
         uses: actions/configure-pages@v5
