@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-06T08:36:05.009Z",
-  "total": 303,
+  "updatedAt": "2026-12-06T12:44:34.515Z",
+  "total": 304,
   "deals": [
+    {
+      "id": "6763367001",
+      "name": "Sleepy Log - 睡眠记录与睡眠监测",
+      "artist": "Martin Le Cue",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/5c/7d/485c7d34-2bd1-8281-b9ba-beac5f601821/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/sleepy-log-%E7%9D%A1%E7%9C%A0%E8%AE%B0%E5%BD%95%E4%B8%8E%E7%9D%A1%E7%9C%A0%E7%9B%91%E6%B5%8B/id6763367001?uo=4",
+      "region": "cn",
+      "originalPrice": 15,
+      "originalPriceLabel": "¥15.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Health & Fitness",
+      "foundAt": "2026-12-06T12:44:34.511Z",
+      "notified": true
+    },
     {
       "id": "6824686276",
       "name": "Wider - Fullscreen Browsing",
