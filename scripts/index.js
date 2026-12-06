@@ -14,7 +14,8 @@ const DEALS_FILE = path.join(DATA_DIR, 'deals.json');
 const META_FILE = path.join(DATA_DIR, 'meta.json');
 
 const MAX_DEALS = Number(process.env.MAX_DEALS) || 500; // 前端保留最近条数
-const MAX_PAID_SEEN = Number(process.env.MAX_PAID_SEEN) || 400; // 每区价格基线保留上限
+// 每区价格基线保留上限：付费总榜+22个分类榜约 2000+ 款，留足余量
+const MAX_PAID_SEEN = Number(process.env.MAX_PAID_SEEN) || 3000;
 const NOTIFY_ON_FIRST_RUN = String(process.env.NOTIFY_ON_FIRST_RUN || 'false') === 'true';
 
 async function readJSON(file, fallback) {

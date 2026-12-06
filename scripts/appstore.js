@@ -7,6 +7,35 @@ const FEED_LIMIT = Number(process.env.FEED_LIMIT) || 100;
 // 每个地区并行抓取，失败可重试
 const FETCH_TIMEOUT = Number(process.env.FETCH_TIMEOUT_MS) || 25000;
 const BATCH_LOOKUP_MAX = 50;
+// 监控的分类榜（iTunes RSS genre ID）。除总榜外，每个分类的付费榜也会纳入价格基线，
+// 大幅扩大限免发现范围（只盯总榜时，绝大多数限免 App 根本不在监控范围内）。
+// 参见 https://itunes.apple.com  RSS genre 编码；缺失的分类会自动跳过。
+export const GENRES = [
+  6000, // 商务
+  6001, // 天气
+  6002, // 工具
+  6003, // 旅游
+  6004, // 体育
+  6005, // 社交
+  6006, // 参考资料
+  6007, // 效率
+  6008, // 摄影与录像
+  6009, // 新闻
+  6010, // 导航
+  6011, // 音乐
+  6012, // 生活
+  6013, // 健康健美
+  6014, // 游戏
+  6015, // 财务
+  6016, // 娱乐
+  6017, // 教育
+  6018, // 图书
+  6020, // 医疗
+  6024, // 购物
+  6027, // 图形与设计
+];
+// 分类榜抓取并发数，避免被 Apple 限流
+const GENRE_CONCURRENCY = Number(process.env.GENRE_CONCURRENCY) || 4;
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
@@ -70,14 +99,44 @@ function parseEntry(entry, region) {
   };
 }
 
-/** 抓取某地区某一榜单（paid/free） */
-export async function fetchFeed(regionCode, kind) {
+/** 抓取某地区某一榜单（paid/free，可带 genre 过滤） */
+export async function fetchFeed(regionCode, kind, genre = null) {
   const region = REGIONS[regionCode];
-  const url = `${ITUNES}/${regionCode}/rss/top${kind}applications/limit=${FEED_LIMIT}/json`;
+  const genrePart = genre ? `/genre=${genre}` : '';
+  const url = `${ITUNES}/${regionCode}/rss/top${kind}applications/limit=${FEED_LIMIT}${genrePart}/json`;
   const data = await fetchJSON(url);
   const entries = data?.feed?.entry || [];
   const arr = Array.isArray(entries) ? entries : [entries];
   return arr.map((e) => parseEntry(e, region)).filter(Boolean);
+}
+
+/** 带并发上限地并行执行任务 */
+async function mapPool(items, limit, fn) {
+  const out = new Array(items.length);
+  let next = 0;
+  async function worker() {
+    while (next < items.length) {
+      const i = next++;
+      out[i] = await fn(items[i], i).catch(() => null);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return out;
+}
+
+/** 抓取付费总榜 + 各分类付费榜，合并去重（免费榜仍用总榜即可，限免最终会落到免费状态） */
+export async function fetchPaidAll(regionCode) {
+  const feeds = [
+    fetchFeed(regionCode, 'paid'),
+    ...GENRES.map((g) => fetchFeed(regionCode, 'paid', g)),
+  ];
+  const results = await mapPool(feeds, GENRE_CONCURRENCY, (p) => p);
+  const merged = new Map();
+  for (const list of results) {
+    if (!list) continue; // 单个分类榜失败不影响整体
+    for (const app of list) if (!merged.has(app.id)) merged.set(app.id, app);
+  }
+  return [...merged.values()];
 }
 
 /** 批量 lookup 获取最新价格/状态，返回 Map<trackId, appObj> */
@@ -132,9 +191,9 @@ export async function detectDeals(regionCode, state) {
   const paidSeen = state.paidSeen?.[regionCode] || {};
   const deals = [];
 
-  // 抓取付费、免费两榜
+  // 抓取付费（总榜+各分类榜）、免费两榜
   const [paid, free] = await Promise.all([
-    fetchFeed(regionCode, 'paid'),
+    fetchPaidAll(regionCode),
     fetchFeed(regionCode, 'free'),
   ]);
 

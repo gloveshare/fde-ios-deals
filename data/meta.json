@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:15:59.981Z",
+  "updatedAt": "2026-12-06T06:43:03.306Z",
   "regions": [
     {
       "code": "cn",
@@ -19,7 +19,7 @@
   ],
   "totalDeals": 0,
   "lastRun": {
-    "at": "2026-12-06T04:15:59.981Z",
+    "at": "2026-12-06T06:43:03.306Z",
     "regions": [
       "cn",
       "hk",
@@ -30,5 +30,5 @@
     "errors": [],
     "channels": []
   },
-  "siteUrl": "https://ice-a.github.io/ios-deals"
+  "siteUrl": ""
 }
