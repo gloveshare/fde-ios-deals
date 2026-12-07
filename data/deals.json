@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-07T02:44:16.835Z",
-  "total": 309,
+  "updatedAt": "2026-12-07T12:22:30.373Z",
+  "total": 311,
   "deals": [
+    {
+      "id": "737479996",
+      "name": "Jingle+",
+      "artist": "Charlie Williams",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/23/2d/73232d70-8543-c6a6-1ad1-9a2fdd8b3f10/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/jingle/id737479996?uo=4",
+      "region": "us",
+      "originalPrice": 0.99,
+      "originalPriceLabel": "$0.99",
+      "rating": 4.48358,
+      "ratingCount": 335,
+      "genre": "Music",
+      "foundAt": "2026-12-07T12:22:30.354Z",
+      "notified": true
+    },
+    {
+      "id": "6804757195",
+      "name": "Warranty Deadline Tracker",
+      "artist": "Makoto Fukuoka",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/8e/bf/118ebfb8-2ed3-1a54-218b-7587f6733851/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/warranty-deadline-tracker/id6804757195?uo=4",
+      "region": "us",
+      "originalPrice": 2.09,
+      "originalPriceLabel": "$2.09",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Shopping",
+      "foundAt": "2026-12-07T12:22:30.354Z",
+      "notified": true
+    },
     {
       "id": "6757536481",
       "name": "WrapsShop",
