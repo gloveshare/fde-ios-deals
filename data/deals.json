@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-06T21:00:48.524Z",
-  "total": 307,
+  "updatedAt": "2026-12-07T02:44:16.835Z",
+  "total": 309,
   "deals": [
+    {
+      "id": "6757536481",
+      "name": "WrapsShop",
+      "artist": "家龙 李",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/0f/b6/000fb660-ce40-1e37-f812-1f6ae3959889/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/wrapsshop/id6757536481?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 3.66667,
+      "ratingCount": 3,
+      "genre": "Graphics & Design",
+      "foundAt": "2026-12-07T02:44:16.831Z",
+      "notified": true
+    },
+    {
+      "id": "6818644922",
+      "name": "TV Jr. – Live TV on HomeView",
+      "artist": "Ben Markowitz",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/53/cd/f153cd79-5cb1-03e6-38bf-22ea3593226b/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/tv-jr-live-tv-on-homeview/id6818644922?uo=4",
+      "region": "us",
+      "originalPrice": 4.99,
+      "originalPriceLabel": "$4.99",
+      "rating": 4.75,
+      "ratingCount": 4,
+      "genre": "Entertainment",
+      "foundAt": "2026-12-07T02:44:16.832Z",
+      "notified": true
+    },
     {
       "id": "6804757195",
       "name": "保修期限追踪",
