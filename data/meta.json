@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:22:30.373Z",
+  "updatedAt": "2026-12-07T16:45:01.452Z",
   "regions": [
     {
       "code": "cn",
@@ -17,22 +17,22 @@
       "flag": "🇺🇸"
     }
   ],
-  "totalDeals": 311,
+  "totalDeals": 316,
   "lastRun": {
-    "at": "2026-12-07T12:22:30.373Z",
+    "at": "2026-12-07T16:45:01.452Z",
     "regions": [
       "cn",
       "hk",
       "us"
     ],
-    "found": 2,
-    "notified": 2,
+    "found": 5,
+    "notified": 5,
     "errors": [],
     "channels": [
       {
         "channel": "Bark",
-        "ok": false,
-        "skipped": true
+        "ok": true,
+        "skipped": false
       },
       {
         "channel": "PushDeer",
@@ -51,5 +51,5 @@
       }
     ]
   },
-  "siteUrl": "https://ice-a.github.io/ios-deals"
+  "siteUrl": ""
 }
