@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-16T16:13:08.658Z",
-  "total": 415,
+  "updatedAt": "2026-12-16T23:11:55.140Z",
+  "total": 416,
   "deals": [
+    {
+      "id": "6748644117",
+      "name": "Pocket Posters",
+      "artist": "James Harrison Burt",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/9c/6c/7f9c6cb7-01b7-4890-0323-0962ae28b6f8/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/pocket-posters/id6748644117?uo=4",
+      "region": "cn",
+      "originalPrice": 58,
+      "originalPriceLabel": "¥58.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Photo & Video",
+      "foundAt": "2026-12-16T23:11:55.102Z",
+      "notified": true
+    },
     {
       "id": "1100594649",
       "name": "Happy Birthday Greeting Wishes",
