@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-17T16:47:32.719Z",
-  "total": 427,
+  "updatedAt": "2026-12-17T20:53:38.164Z",
+  "total": 429,
   "deals": [
+    {
+      "id": "6462827645",
+      "name": "Pool Practice Master",
+      "artist": "Bernie McGuire",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/80/31/be8031ed-a668-b75f-556c-60e4b8e54e7b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/pool-practice-master/id6462827645?uo=4",
+      "region": "us",
+      "originalPrice": 1.99,
+      "originalPriceLabel": "$1.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Sports",
+      "foundAt": "2026-12-17T20:53:38.122Z",
+      "notified": true
+    },
+    {
+      "id": "6816751917",
+      "name": "Putty Buddy",
+      "artist": "Bad Assassin Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/3d/62/d23d62f2-ca55-fe33-5e54-5909797f57ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/putty-buddy/id6816751917?uo=4",
+      "region": "us",
+      "originalPrice": 1.99,
+      "originalPriceLabel": "$1.99",
+      "rating": 4.71429,
+      "ratingCount": 49,
+      "genre": "Graphics & Design",
+      "foundAt": "2026-12-17T20:53:38.122Z",
+      "notified": true
+    },
     {
       "id": "6834208481",
       "name": "新意CRM",
