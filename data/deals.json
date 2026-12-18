@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-18T00:01:08.999Z",
-  "total": 431,
+  "updatedAt": "2026-12-18T03:58:37.084Z",
+  "total": 432,
   "deals": [
+    {
+      "id": "6846601176",
+      "name": "ChargeBand: Energy & Stress",
+      "artist": "Pasika Labs LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/d2/40/96d24081-0371-06a0-6012-b8ebc56a4732/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/chargeband-energy-stress/id6846601176?uo=4",
+      "region": "us",
+      "originalPrice": 2.99,
+      "originalPriceLabel": "$2.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Health & Fitness",
+      "foundAt": "2026-12-18T03:58:37.054Z",
+      "notified": true
+    },
     {
       "id": "6840361302",
       "name": "LivingFish",
