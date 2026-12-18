@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-17T20:53:38.164Z",
-  "total": 429,
+  "updatedAt": "2026-12-18T00:01:08.999Z",
+  "total": 431,
   "deals": [
+    {
+      "id": "6840361302",
+      "name": "LivingFish",
+      "artist": "Shenzhen Anyukang Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/89/6e/7f896eca-b13b-d94c-ab5d-ba0409d391d0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/livingfish/id6840361302?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Utilities",
+      "foundAt": "2026-12-18T00:01:08.955Z",
+      "notified": true
+    },
+    {
+      "id": "6757721236",
+      "name": "YourPods: Podcast Player",
+      "artist": "A Secret Company, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/c1/36/1cc13612-6fcf-5f53-3e3e-8ce724487283/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/yourpods-podcast-player/id6757721236?uo=4",
+      "region": "hk",
+      "originalPrice": 38,
+      "originalPriceLabel": "HK$ 38.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "News",
+      "foundAt": "2026-12-18T00:01:08.955Z",
+      "notified": true
+    },
     {
       "id": "6462827645",
       "name": "Pool Practice Master",
