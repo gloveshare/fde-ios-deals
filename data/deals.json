@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-19T00:00:33.447Z",
-  "total": 454,
+  "updatedAt": "2026-12-19T03:46:39.868Z",
+  "total": 455,
   "deals": [
+    {
+      "id": "6841019321",
+      "name": "CrazyDuo - 屏幕整蛊",
+      "artist": "ZHICHENG CHU",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/52/b3/9552b3ed-b1ed-61b8-c052-7238c12b326c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/crazyduo-%E5%B1%8F%E5%B9%95%E6%95%B4%E8%9B%8A/id6841019321?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Entertainment",
+      "foundAt": "2026-12-19T03:46:39.821Z",
+      "notified": true
+    },
     {
       "id": "6745995956",
       "name": "Video to Photo Sequence",
