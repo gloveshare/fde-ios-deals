@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-19T19:13:53.054Z",
-  "total": 463,
+  "updatedAt": "2026-12-19T22:26:31.455Z",
+  "total": 464,
   "deals": [
+    {
+      "id": "6846852608",
+      "name": "drinks.",
+      "artist": "Klayton Matlock",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/6a/b1/716ab1a0-b146-a80f-599e-ecb25bfee961/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/drinks/id6846852608?uo=4",
+      "region": "us",
+      "originalPrice": 1.99,
+      "originalPriceLabel": "$1.99",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Lifestyle",
+      "foundAt": "2026-12-19T22:26:31.415Z",
+      "notified": true
+    },
     {
       "id": "6747823925",
       "name": "族谱制作",
