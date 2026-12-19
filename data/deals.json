@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-19T03:46:39.868Z",
-  "total": 455,
+  "updatedAt": "2026-12-19T09:45:12.041Z",
+  "total": 456,
   "deals": [
+    {
+      "id": "6821840147",
+      "name": "Vekunel",
+      "artist": "Makoto Fukuoka",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/9b/38/8d9b38f5-c4ea-c643-eed0-b2920371b23b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/vekunel/id6821840147?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Shopping",
+      "foundAt": "2026-12-19T09:45:12.004Z",
+      "notified": true
+    },
+    {
+      "id": "1422605014",
+      "name": "Weather NOW PRO: 3D Rain Radar",
+      "artist": "DeluxeWare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ee/09/01ee0957-4fef-5493-d48c-853c51dba839/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/weather-now-pro-3d-rain-radar/id1422605014?uo=4",
+      "region": "us",
+      "originalPrice": 19.99,
+      "originalPriceLabel": "$19.99",
+      "rating": 4.72631,
+      "ratingCount": 3303,
+      "genre": "Weather",
+      "foundAt": "2026-12-19T09:45:12.004Z",
+      "notified": true
+    },
     {
       "id": "6841019321",
       "name": "CrazyDuo - 屏幕整蛊",
@@ -1634,21 +1664,6 @@
       "rating": 0,
       "ratingCount": 0,
       "genre": "Entertainment",
-      "foundAt": "2026-12-10T22:06:29.199Z",
-      "notified": true
-    },
-    {
-      "id": "6821840147",
-      "name": "Vekunel",
-      "artist": "Makoto Fukuoka",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/9b/38/8d9b38f5-c4ea-c643-eed0-b2920371b23b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/cn/app/vekunel/id6821840147?uo=4",
-      "region": "cn",
-      "originalPrice": 22,
-      "originalPriceLabel": "¥22.00",
-      "rating": 0,
-      "ratingCount": 0,
-      "genre": "Shopping",
       "foundAt": "2026-12-10T22:06:29.199Z",
       "notified": true
     },
