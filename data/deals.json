@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-20T01:15:46.217Z",
-  "total": 464,
+  "updatedAt": "2026-12-20T06:44:57.982Z",
+  "total": 466,
   "deals": [
+    {
+      "id": "6494989453",
+      "name": "Image Resizer.",
+      "artist": "Viet Ho Duc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/f9/d8/1cf9d815-76b7-bbb4-ce1f-404b66c8abbb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/image-resizer/id6494989453?uo=4",
+      "region": "us",
+      "originalPrice": 2.99,
+      "originalPriceLabel": "$2.99",
+      "rating": 4.65591,
+      "ratingCount": 93,
+      "genre": "Graphics & Design",
+      "foundAt": "2026-12-20T06:44:57.951Z",
+      "notified": true
+    },
+    {
+      "id": "6815012431",
+      "name": "Hearing Age",
+      "artist": "Jan Slusarz",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/6f/7a/766f7a5f-baab-1db8-b44b-7c2c2596a9a3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/hearing-age/id6815012431?uo=4",
+      "region": "us",
+      "originalPrice": 1.99,
+      "originalPriceLabel": "$1.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Health & Fitness",
+      "foundAt": "2026-12-20T06:44:57.951Z",
+      "notified": true
+    },
     {
       "id": "6846852608",
       "name": "drinks.",
