@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-20T17:36:30.606Z",
-  "total": 470,
+  "updatedAt": "2026-12-20T20:52:56.006Z",
+  "total": 471,
   "deals": [
+    {
+      "id": "6737703015",
+      "name": "Cipher Chats",
+      "artist": "Cipher Solutions LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/a0/35/63a0357c-2ec5-b57d-4551-bf86b38a5e72/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/cipher-chats/id6737703015?uo=4",
+      "region": "hk",
+      "originalPrice": 8,
+      "originalPriceLabel": "HK$ 8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Social Networking",
+      "foundAt": "2026-12-20T20:52:55.971Z",
+      "notified": true
+    },
     {
       "id": "668273086",
       "name": "自然拼读法",

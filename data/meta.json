@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:36:30.606Z",
+  "updatedAt": "2026-12-20T20:52:56.006Z",
   "regions": [
     {
       "code": "cn",
@@ -17,16 +17,16 @@
       "flag": "🇺🇸"
     }
   ],
-  "totalDeals": 470,
+  "totalDeals": 471,
   "lastRun": {
-    "at": "2026-12-20T17:36:30.606Z",
+    "at": "2026-12-20T20:52:56.006Z",
     "regions": [
       "cn",
       "hk",
       "us"
     ],
-    "found": 3,
-    "notified": 2,
+    "found": 1,
+    "notified": 1,
     "errors": [],
     "channels": [
       {
