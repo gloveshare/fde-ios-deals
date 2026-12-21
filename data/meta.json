@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:52:56.006Z",
+  "updatedAt": "2026-12-21T00:02:39.486Z",
   "regions": [
     {
       "code": "cn",
@@ -19,37 +19,16 @@
   ],
   "totalDeals": 471,
   "lastRun": {
-    "at": "2026-12-20T20:52:56.006Z",
+    "at": "2026-12-21T00:02:39.486Z",
     "regions": [
       "cn",
       "hk",
       "us"
     ],
-    "found": 1,
-    "notified": 1,
+    "found": 2,
+    "notified": 0,
     "errors": [],
-    "channels": [
-      {
-        "channel": "Bark",
-        "ok": true,
-        "skipped": false
-      },
-      {
-        "channel": "PushDeer",
-        "ok": false,
-        "skipped": true
-      },
-      {
-        "channel": "飞书",
-        "ok": false,
-        "skipped": true
-      },
-      {
-        "channel": "Webhook",
-        "ok": false,
-        "skipped": true
-      }
-    ]
+    "channels": []
   },
   "siteUrl": ""
 }
