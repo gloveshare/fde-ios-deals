@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-22T17:48:22.752Z",
-  "total": 493,
+  "updatedAt": "2026-12-22T22:37:43.087Z",
+  "total": 494,
   "deals": [
+    {
+      "id": "6795471605",
+      "name": "BibleGlobe",
+      "artist": "OLIVER ALEXANDER BODIN",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/37/ab/f637abc6-b749-1098-7c56-5baac31d63a1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/bibleglobe/id6795471605?uo=4",
+      "region": "us",
+      "originalPrice": 3.99,
+      "originalPriceLabel": "$3.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Reference",
+      "foundAt": "2026-12-22T22:37:43.051Z",
+      "notified": true
+    },
     {
       "id": "488674899",
       "name": "实时天气雷达Pro - 降雨预报",
