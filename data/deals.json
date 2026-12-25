@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-25T15:57:10.010Z",
+  "updatedAt": "2026-12-25T21:00:48.393Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6753655756",
+      "name": "SleepLoop: Brown Noise Rain",
+      "artist": "WD Studio",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/77/c2/ee77c29e-9238-93f3-e566-bfcbf4b00754/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/sleeploop-brown-noise-rain/id6753655756?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 4.88462,
+      "ratingCount": 26,
+      "genre": "Health & Fitness",
+      "foundAt": "2026-12-25T21:00:48.359Z",
+      "notified": true
+    },
+    {
+      "id": "6834112049",
+      "name": "TravelMedID",
+      "artist": "TravelMedID LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/72/ae/4072ae1d-f0b1-d67b-125a-07ed352c28a7/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/travelmedid/id6834112049?uo=4",
+      "region": "us",
+      "originalPrice": 2.99,
+      "originalPriceLabel": "$2.99",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Medical",
+      "foundAt": "2026-12-25T21:00:48.359Z",
+      "notified": true
+    },
     {
       "id": "587256866",
       "name": "活动监视器 -iDevice Monitor",
@@ -7469,36 +7499,6 @@
       "rating": 4.75904,
       "ratingCount": 166,
       "genre": "Education",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "6743115658",
-      "name": "TABS Pocket Edition",
-      "artist": "Landfall Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/7f/75/dc7f75c6-81f2-e048-d0a2-675fd8e4c875/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/tabs-pocket-edition/id6743115658?uo=4",
-      "region": "us",
-      "originalPrice": 4.99,
-      "originalPriceLabel": "",
-      "rating": 4.04031,
-      "ratingCount": 918,
-      "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1479808939",
-      "name": "孙美琪",
-      "artist": "泽强 全",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/00/b3/c000b322-ef1c-492b-ee30-4301e34492d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/%E5%AD%99%E7%BE%8E%E7%90%AA/id1479808939?uo=4",
-      "region": "us",
-      "originalPrice": 0.99,
-      "originalPriceLabel": "",
-      "rating": 5,
-      "ratingCount": 12,
-      "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
