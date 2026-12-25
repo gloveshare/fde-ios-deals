@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-25T08:32:19.192Z",
+  "updatedAt": "2026-12-25T15:57:10.010Z",
   "total": 500,
   "deals": [
+    {
+      "id": "587256866",
+      "name": "活动监视器 -iDevice Monitor",
+      "artist": "Artem Tselikov",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/76/f2/ce76f236-a942-945f-7c34-90af9f47413b/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E6%B4%BB%E5%8A%A8%E7%9B%91%E8%A7%86%E5%99%A8-idevice-monitor/id587256866?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 5,
+      "ratingCount": 2,
+      "genre": "Utilities",
+      "foundAt": "2026-12-25T15:57:09.950Z",
+      "notified": true
+    },
+    {
+      "id": "6780707108",
+      "name": "简单词典",
+      "artist": "华 管",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/56/b3/ce56b348-f91d-76fb-b38a-2b5fe24ee8d9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E7%AE%80%E5%8D%95%E8%AF%8D%E5%85%B8/id6780707108?uo=4",
+      "region": "cn",
+      "originalPrice": 12,
+      "originalPriceLabel": "¥12.00",
+      "rating": 5,
+      "ratingCount": 2,
+      "genre": "Education",
+      "foundAt": "2026-12-25T15:57:09.950Z",
+      "notified": true
+    },
     {
       "id": "1084207905",
       "name": "YH Tour Guide For Tokyo Pro",
@@ -7469,36 +7499,6 @@
       "rating": 5,
       "ratingCount": 12,
       "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1269488509",
-      "name": "饥荒语音助手",
-      "artist": "SuZhou BeiTian Software .LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/6b/29/f56b2917-75aa-bd20-5d1e-8baa2506a703/AppIcon-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/%E9%A5%A5%E8%8D%92%E8%AF%AD%E9%9F%B3%E5%8A%A9%E6%89%8B/id1269488509?uo=4",
-      "region": "us",
-      "originalPrice": 1.99,
-      "originalPriceLabel": "",
-      "rating": 5,
-      "ratingCount": 2,
-      "genre": "Entertainment",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1672085276",
-      "name": "Aiko",
-      "artist": "Sindre Sorhus",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/7a/df/b67adf6a-68d2-36cd-f8af-6a64ed2f3b73/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/aiko/id1672085276?uo=4",
-      "region": "us",
-      "originalPrice": 24,
-      "originalPriceLabel": "",
-      "rating": 4.68895,
-      "ratingCount": 344,
-      "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
