@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-26T00:54:24.172Z",
+  "updatedAt": "2026-12-26T06:52:49.896Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6784976847",
+      "name": "Do Scan: PDF Scanner & Editor",
+      "artist": "Ammar Ahmad",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/f2/bc/06f2bcdb-b03d-8f53-bc72-0a4d6b56b2c4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/do-scan-pdf-scanner-editor/id6784976847?uo=4",
+      "region": "us",
+      "originalPrice": 14.99,
+      "originalPriceLabel": "$14.99",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Business",
+      "foundAt": "2026-12-26T06:52:49.849Z",
+      "notified": true
+    },
     {
       "id": "6835152477",
       "name": "Splativerse",
@@ -7484,21 +7499,6 @@
       "rating": 4.25196,
       "ratingCount": 1528,
       "genre": "Utilities",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1369179088",
-      "name": "Grimvalor",
-      "artist": "Direlight",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/40/26/514026bd-600a-8677-5a02-9225c944be00/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/grimvalor/id1369179088?uo=4",
-      "region": "us",
-      "originalPrice": 5.99,
-      "originalPriceLabel": "",
-      "rating": 4.85066,
-      "ratingCount": 9803,
-      "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
