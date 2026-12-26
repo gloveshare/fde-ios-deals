@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-25T21:00:48.393Z",
+  "updatedAt": "2026-12-26T00:54:24.172Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6835152477",
+      "name": "Splativerse",
+      "artist": "Christopher Arnold",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/21/bf/1121bf5e-267e-56d3-01dc-06b101a9df18/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/splativerse/id6835152477?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Photo & Video",
+      "foundAt": "2026-12-26T00:54:24.115Z",
+      "notified": true
+    },
+    {
+      "id": "6748545235",
+      "name": "Plant Doctor: AI Identifier",
+      "artist": "Moruk LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/36/64/c03664b3-3543-3241-4dc4-e189b401bc83/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/plant-doctor-ai-identifier/id6748545235?uo=4",
+      "region": "us",
+      "originalPrice": 9.99,
+      "originalPriceLabel": "$9.99",
+      "rating": 4.26316,
+      "ratingCount": 19,
+      "genre": "Education",
+      "foundAt": "2026-12-26T00:54:24.115Z",
+      "notified": true
+    },
     {
       "id": "6753655756",
       "name": "SleepLoop: Brown Noise Rain",
@@ -7469,36 +7499,6 @@
       "rating": 4.85066,
       "ratingCount": 9803,
       "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1549126927",
-      "name": "Posture up",
-      "artist": "天津果实科技有限公司",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/de/8c/75de8cdd-190c-b55a-83aa-37b07c56bfe5/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/posture-up/id1549126927?uo=4",
-      "region": "us",
-      "originalPrice": 4.99,
-      "originalPriceLabel": "",
-      "rating": 0,
-      "ratingCount": 0,
-      "genre": "Health & Fitness",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1236657805",
-      "name": "Cube CFOP: F2L, OLL & PLL",
-      "artist": "Tuan Truong",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/48/62/4a48623b-bcba-d548-5647-b4820b39dd1b/app_icon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/cube-cfop-f2l-oll-pll/id1236657805?uo=4",
-      "region": "us",
-      "originalPrice": 2.99,
-      "originalPriceLabel": "",
-      "rating": 4.75904,
-      "ratingCount": 166,
-      "genre": "Education",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
