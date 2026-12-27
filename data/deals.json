@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-27T09:06:39.084Z",
+  "updatedAt": "2026-12-27T16:27:05.912Z",
   "total": 500,
   "deals": [
+    {
+      "id": "1422605014",
+      "name": "3D全球天气预报与实时降雨雷达，随时查看本地风况和卫星云图",
+      "artist": "DeluxeWare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ee/09/01ee0957-4fef-5493-d48c-853c51dba839/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/3d%E5%85%A8%E7%90%83%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E4%B8%8E%E5%AE%9E%E6%97%B6%E9%99%8D%E9%9B%A8%E9%9B%B7%E8%BE%BE-%E9%9A%8F%E6%97%B6%E6%9F%A5%E7%9C%8B%E6%9C%AC%E5%9C%B0%E9%A3%8E%E5%86%B5%E5%92%8C%E5%8D%AB%E6%98%9F%E4%BA%91%E5%9B%BE/id1422605014?uo=4",
+      "region": "cn",
+      "originalPrice": 268,
+      "originalPriceLabel": "¥268.00",
+      "rating": 4.80035,
+      "ratingCount": 2314,
+      "genre": "Weather",
+      "foundAt": "2026-12-27T16:27:05.850Z",
+      "notified": false
+    },
+    {
+      "id": "1422605014",
+      "name": "即時天氣預報與3D雷達地圖，查看逐小時降雨、風向和衛星雲圖",
+      "artist": "DeluxeWare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ee/09/01ee0957-4fef-5493-d48c-853c51dba839/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/%E5%8D%B3%E6%99%82%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%873d%E9%9B%B7%E9%81%94%E5%9C%B0%E5%9C%96-%E6%9F%A5%E7%9C%8B%E9%80%90%E5%B0%8F%E6%99%82%E9%99%8D%E9%9B%A8-%E9%A2%A8%E5%90%91%E5%92%8C%E8%A1%9B%E6%98%9F%E9%9B%B2%E5%9C%96/id1422605014?uo=4",
+      "region": "hk",
+      "originalPrice": 288,
+      "originalPriceLabel": "HK$ 288.00",
+      "rating": 4.77465,
+      "ratingCount": 71,
+      "genre": "Weather",
+      "foundAt": "2026-12-27T16:27:05.850Z",
+      "notified": false
+    },
     {
       "id": "6844039835",
       "name": "Outbreak Colony: 殭屍生存RTS",
@@ -678,21 +708,6 @@
       "notified": true
     },
     {
-      "id": "1422605014",
-      "name": "3D全球天气预报与实时降雨雷达，随时查看本地风况和卫星云图",
-      "artist": "DeluxeWare",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ee/09/01ee0957-4fef-5493-d48c-853c51dba839/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/cn/app/3d%E5%85%A8%E7%90%83%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E4%B8%8E%E5%AE%9E%E6%97%B6%E9%99%8D%E9%9B%A8%E9%9B%B7%E8%BE%BE-%E9%9A%8F%E6%97%B6%E6%9F%A5%E7%9C%8B%E6%9C%AC%E5%9C%B0%E9%A3%8E%E5%86%B5%E5%92%8C%E5%8D%AB%E6%98%9F%E4%BA%91%E5%9B%BE/id1422605014?uo=4",
-      "region": "cn",
-      "originalPrice": 198,
-      "originalPriceLabel": "¥198.00",
-      "rating": 4.80043,
-      "ratingCount": 2315,
-      "genre": "Weather",
-      "foundAt": "2026-12-23T16:58:06.264Z",
-      "notified": true
-    },
-    {
       "id": "6670440420",
       "name": "Images converter to HEIC",
       "artist": "Aliaksandr Melnikau",
@@ -719,21 +734,6 @@
       "rating": 0,
       "ratingCount": 0,
       "genre": "Shopping",
-      "foundAt": "2026-12-23T16:58:06.264Z",
-      "notified": true
-    },
-    {
-      "id": "1422605014",
-      "name": "即時天氣預報與3D雷達地圖，查看逐小時降雨、風向和衛星雲圖",
-      "artist": "DeluxeWare",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ee/09/01ee0957-4fef-5493-d48c-853c51dba839/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/%E5%8D%B3%E6%99%82%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%873d%E9%9B%B7%E9%81%94%E5%9C%B0%E5%9C%96-%E6%9F%A5%E7%9C%8B%E9%80%90%E5%B0%8F%E6%99%82%E9%99%8D%E9%9B%A8-%E9%A2%A8%E5%90%91%E5%92%8C%E8%A1%9B%E6%98%9F%E9%9B%B2%E5%9C%96/id1422605014?uo=4",
-      "region": "hk",
-      "originalPrice": 228,
-      "originalPriceLabel": "HK$ 228.00",
-      "rating": 4.77465,
-      "ratingCount": 71,
-      "genre": "Weather",
       "foundAt": "2026-12-23T16:58:06.264Z",
       "notified": true
     },
