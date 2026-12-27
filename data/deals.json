@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-26T22:33:58.298Z",
+  "updatedAt": "2026-12-27T02:06:09.279Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6844039835",
+      "name": "Outbreak Colony: 殭屍生存RTS",
+      "artist": "Denys Dertwinkel",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/84/50/b5845039-8948-5307-8640-b5812dc7a81a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/outbreak-colony-%E6%AE%AD%E5%B1%8D%E7%94%9F%E5%AD%98rts/id6844039835?uo=4",
+      "region": "hk",
+      "originalPrice": 38,
+      "originalPriceLabel": "HK$ 38.00",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Games",
+      "foundAt": "2026-12-27T02:06:09.220Z",
+      "notified": true
+    },
     {
       "id": "6814456204",
       "name": "Nerivao: 睡眠与HRV健康追踪",
@@ -7484,21 +7499,6 @@
       "rating": 4.125,
       "ratingCount": 24,
       "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1062022008",
-      "name": "LumaFusion",
-      "artist": "Luma Touch LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/lumafusion/id1062022008?uo=4",
-      "region": "us",
-      "originalPrice": 29.99,
-      "originalPriceLabel": "",
-      "rating": 4.74706,
-      "ratingCount": 24868,
-      "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
