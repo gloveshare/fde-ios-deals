@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-28T18:01:13.320Z",
+  "updatedAt": "2026-12-29T01:31:00.147Z",
   "total": 500,
   "deals": [
+    {
+      "id": "1127680609",
+      "name": "吾龟 — 乌龟成长记录·体重曲线",
+      "artist": "叶祺 顾",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/cd/ac/9dcdac3d-b13d-2360-5737-c1b320907c8d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E5%90%BE%E9%BE%9F-%E4%B9%8C%E9%BE%9F%E6%88%90%E9%95%BF%E8%AE%B0%E5%BD%95-%E4%BD%93%E9%87%8D%E6%9B%B2%E7%BA%BF/id1127680609?uo=4",
+      "region": "cn",
+      "originalPrice": 15,
+      "originalPriceLabel": "¥15.00",
+      "rating": 3.66667,
+      "ratingCount": 33,
+      "genre": "Utilities",
+      "foundAt": "2026-12-29T01:31:00.102Z",
+      "notified": true
+    },
     {
       "id": "423209888",
       "name": "记录生活 - LifeNote",
@@ -7483,21 +7498,6 @@
       "originalPriceLabel": "",
       "rating": 0,
       "ratingCount": 0,
-      "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "6740349855",
-      "name": "Backyard Football '99",
-      "artist": "Playground Productions LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/0d/89/9f0d89ea-0273-bed7-52ce-e4f562dd22d9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/backyard-football-99/id6740349855?uo=4",
-      "region": "us",
-      "originalPrice": 4.99,
-      "originalPriceLabel": "",
-      "rating": 4.14473,
-      "ratingCount": 152,
       "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
