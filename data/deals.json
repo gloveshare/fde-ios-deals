@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-29T16:53:47.443Z",
+  "updatedAt": "2026-12-29T22:32:53.359Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6760912335",
+      "name": "Zcash Tracker: ZEC Price",
+      "artist": "Daniel Gnecco",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/29/ab/cc29ab04-3022-e505-93d2-c88821bcc85a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/zcash-tracker-zec-price/id6760912335?uo=4",
+      "region": "us",
+      "originalPrice": 1.99,
+      "originalPriceLabel": "$1.99",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Finance",
+      "foundAt": "2026-12-29T22:32:53.290Z",
+      "notified": true
+    },
     {
       "id": "1579227424",
       "name": "Padel Score: 网球记分牌 计分器",
@@ -7484,21 +7499,6 @@
       "rating": 4.51014,
       "ratingCount": 1578,
       "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1438243180",
-      "name": "Dark Reader for Safari",
-      "artist": "Dark Reader Ltd",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/b8/21/21b82106-98ee-95eb-394c-5628df961c68/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/dark-reader-for-safari/id1438243180?uo=4",
-      "region": "us",
-      "originalPrice": 4.99,
-      "originalPriceLabel": "",
-      "rating": 4.26042,
-      "ratingCount": 288,
-      "genre": "Productivity",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
