@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-29T22:32:53.359Z",
+  "updatedAt": "2026-12-30T03:09:45.515Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6789409693",
+      "name": "HabitMkr: Habit Tracker",
+      "artist": "Northeastern Software Services LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/9b/68/0b9b68ad-fd3c-10e6-a1cb-604bbe802463/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/habitmkr-habit-tracker/id6789409693?uo=4",
+      "region": "cn",
+      "originalPrice": 15,
+      "originalPriceLabel": "¥15.00",
+      "rating": 5,
+      "ratingCount": 1,
+      "genre": "Productivity",
+      "foundAt": "2026-12-30T03:09:45.480Z",
+      "notified": true
+    },
     {
       "id": "6760912335",
       "name": "Zcash Tracker: ZEC Price",
@@ -7484,21 +7499,6 @@
       "rating": 5,
       "ratingCount": 2,
       "genre": "Utilities",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1448849222",
-      "name": "The Bonfire 2 Uncharted Shores",
-      "artist": "Xigma Games",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/cc/bb/a6/ccbba6e5-15f7-e328-5427-8a7505489843/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/us/app/the-bonfire-2-uncharted-shores/id1448849222?uo=4",
-      "region": "us",
-      "originalPrice": 4.99,
-      "originalPriceLabel": "",
-      "rating": 4.51014,
-      "ratingCount": 1578,
-      "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
