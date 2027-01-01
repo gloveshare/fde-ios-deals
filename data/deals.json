@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-31T20:19:56.329Z",
+  "updatedAt": "2027-01-01T01:31:48.773Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6787959974",
+      "name": "KiraSpark 闪闪相机",
+      "artist": "NEURAL CRAFT LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/ff/9b/95ff9b18-ed7c-db6f-43c2-2c42f29eacb3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/kiraspark-%E9%97%AA%E9%97%AA%E7%9B%B8%E6%9C%BA/id6787959974?uo=4",
+      "region": "cn",
+      "originalPrice": 8,
+      "originalPriceLabel": "¥8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Photo & Video",
+      "foundAt": "2027-01-01T01:31:48.736Z",
+      "notified": true
+    },
+    {
+      "id": "6787959974",
+      "name": "KiraSpark 閃閃相機",
+      "artist": "NEURAL CRAFT LIMITED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/ff/9b/95ff9b18-ed7c-db6f-43c2-2c42f29eacb3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/hk/app/kiraspark-%E9%96%83%E9%96%83%E7%9B%B8%E6%A9%9F/id6787959974?uo=4",
+      "region": "hk",
+      "originalPrice": 8,
+      "originalPriceLabel": "HK$ 8.00",
+      "rating": 0,
+      "ratingCount": 0,
+      "genre": "Photo & Video",
+      "foundAt": "2027-01-01T01:31:48.736Z",
+      "notified": true
+    },
     {
       "id": "373454750",
       "name": "随手记Pro–个人家庭生意记账",
@@ -7469,36 +7499,6 @@
       "rating": 4.50769,
       "ratingCount": 65,
       "genre": "Photo & Video",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "6813841355",
-      "name": "Toastie: grilled cheese game",
-      "artist": "Tomasz Szykulski",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/2e/9f/092e9f2a-263c-bd1b-2d82-265bbe2957e7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/toastie-grilled-cheese-game/id6813841355?uo=4",
-      "region": "hk",
-      "originalPrice": 22,
-      "originalPriceLabel": "",
-      "rating": 5,
-      "ratingCount": 7,
-      "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "1465288147",
-      "name": "ATOM RPG",
-      "artist": "ATENT GAMES LTD",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/f8/8f/77f88f76-5bcc-945d-b7da-32149a2f8b7f/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/atom-rpg/id1465288147?uo=4",
-      "region": "hk",
-      "originalPrice": 88,
-      "originalPriceLabel": "",
-      "rating": 3.88889,
-      "ratingCount": 9,
-      "genre": "Games",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
