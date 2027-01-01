@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2027-01-01T17:00:55.347Z",
+  "updatedAt": "2027-01-01T22:34:11.412Z",
   "total": 500,
   "deals": [
+    {
+      "id": "6816387897",
+      "name": "Movie Editor",
+      "artist": "Mikolaj Adamowicz",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/71/94/1d719455-c2b6-bb3f-b2d0-a4df0bb1fa4c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/movie-editor/id6816387897?uo=4",
+      "region": "cn",
+      "originalPrice": 38,
+      "originalPriceLabel": "¥38.00",
+      "rating": 4,
+      "ratingCount": 1,
+      "genre": "Photo & Video",
+      "foundAt": "2027-01-01T22:34:11.352Z",
+      "notified": true
+    },
     {
       "id": "6798469780",
       "name": "Sayble：手表录音 AI 助理",
@@ -7484,21 +7499,6 @@
       "rating": 4.66667,
       "ratingCount": 3,
       "genre": "Games",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "596026805",
-      "name": "PhotoPills",
-      "artist": "PhotoPills S.L.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/b1/b9/00b1b9b7-758e-932f-2394-605dc119565d/Photopills-liquid-glass-logo-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/photopills/id596026805?uo=4",
-      "region": "hk",
-      "originalPrice": 88,
-      "originalPriceLabel": "",
-      "rating": 5,
-      "ratingCount": 10,
-      "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
