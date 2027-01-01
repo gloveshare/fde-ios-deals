@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2027-01-01T01:31:48.773Z",
+  "updatedAt": "2027-01-01T08:47:21.949Z",
   "total": 500,
   "deals": [
+    {
+      "id": "507828762",
+      "name": "超级坦克大战 (Super Tank Battle)",
+      "artist": "Oscar Tsang",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/24/5c/eb245c84-220a-2920-96f5-71008c3850b4/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/cn/app/%E8%B6%85%E7%BA%A7%E5%9D%A6%E5%85%8B%E5%A4%A7%E6%88%98-super-tank-battle/id507828762?uo=4",
+      "region": "cn",
+      "originalPrice": 38,
+      "originalPriceLabel": "¥38.00",
+      "rating": 4.22259,
+      "ratingCount": 903,
+      "genre": "Entertainment",
+      "foundAt": "2027-01-01T08:47:21.903Z",
+      "notified": true
+    },
     {
       "id": "6787959974",
       "name": "KiraSpark 闪闪相机",
@@ -7484,21 +7499,6 @@
       "rating": 0,
       "ratingCount": 0,
       "genre": "Music",
-      "foundAt": "2026-11-27T12:00:00.000Z",
-      "notified": false
-    },
-    {
-      "id": "342115564",
-      "name": "Hipstamatic 相機",
-      "artist": "Hipstamatic, LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/d9/72/6bd972ea-a45a-5da4-045b-1218921b1079/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg",
-      "url": "https://apps.apple.com/hk/app/hipstamatic-%E7%9B%B8%E6%A9%9F/id342115564?uo=4",
-      "region": "hk",
-      "originalPrice": 18,
-      "originalPriceLabel": "",
-      "rating": 4.50769,
-      "ratingCount": 65,
-      "genre": "Photo & Video",
       "foundAt": "2026-11-27T12:00:00.000Z",
       "notified": false
     }
